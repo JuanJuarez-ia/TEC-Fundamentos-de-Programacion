@@ -7,9 +7,15 @@ def respuestas_user():
     respuestas = []
 
     respuestas.append(int(input("Cuantas horas pasas escuchando musica al dia?: ")))
-    respuestas.append(input("Escuchas musica mientras trabajas o estudias? Yes/No: "))
-    respuestas.append(input("Frecuentemente descubres nueva musica? Yes/No: "))
-    respuestas.append(input("Escuchas musica en idiomas no nativos al tuyo? Yes/No:"))
+
+    escucha_trabajo = input("Escuchas musica mientras trabajas o estudias? Yes/No: ").strip().lower()
+    respuestas.append(1 if escucha_trabajo in ["yes", "y", "si", "s"] else 0)
+    
+    descubre_nueva = input("Frecuentemente descubres nueva musica? Yes/No: ").strip().lower()
+    respuestas.append(1 if descubre_nueva in ["yes", "y", "si", "s"] else 0)
+    
+    idiomas_extra = input("Escuchas musica en idiomas no nativos al tuyo? Yes/No: ").strip().lower()
+    respuestas.append(1 if idiomas_extra in ["yes", "y", "si", "s"] else 0)
 
     print("\nEn las siguientes preguntas podras responder del 1 al 4 siendo 1 'NUNCA' y 4 'Siempre'")
 
@@ -60,7 +66,7 @@ def analiticas(ans, fav_genre):
     indice_ganador = puntajes.index(max(puntajes))
     perfil_ganador = nombres_perfiles[indice_ganador]
     
-    print(f"\n\n  Analizando tu Personalidad Musical ---")
+    print(f"\n\n--- Analisis de tu Matriz de Personalidad Musical ---")
     print(f"Calculando las intersecciones de tus gustos, tu perfil predominante es: {perfil_ganador}!")
 
     if fav_genre > 0 and fav_genre <=16:
