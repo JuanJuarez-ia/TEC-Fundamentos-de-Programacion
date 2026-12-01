@@ -4999,3 +4999,2503 @@ U5996,38,Australia,Deezer,Hip-Hop,225,218,BTS,Premium,Night,17.08,58.23
 U5997,27,Brazil,Amazon Music,Metal,568,277,Taylor Swift,Premium,Night,69.39,51.71
 U5998,58,Canada,Amazon Music,EDM,523,492,Bad Bunny,Premium,Night,43.44,24.53
 U5999,30,South Korea,YouTube,Rock,451,145,Adele,Premium,Night,15.45,79.46
+U6000,15,Canada,Deezer,Pop,404,393,BTS,Free,Morning,12.9,43.99
+U6001,23,Japan,Tidal,Rock,368,12,Adele,Free,Afternoon,34.67,40.14
+U6002,22,India,Amazon Music,Rock,382,13,Drake,Premium,Afternoon,58.73,76.98
+U6003,19,Germany,Spotify,Jazz,600,395,Dua Lipa,Premium,Afternoon,87.0,76.73
+U6004,19,Japan,Spotify,Rock,464,132,Taylor Swift,Premium,Morning,17.28,57.85
+U6005,24,Germany,Apple Music,EDM,452,455,Taylor Swift,Free,Night,66.25,62.0
+U6006,15,UK,YouTube,Hip-Hop,410,464,The Weeknd,Free,Night,65.42,72.42
+U6007,22,Canada,Spotify,Hip-Hop,600,441,Bad Bunny,Free,Afternoon,63.56,77.31
+U6008,17,UK,Spotify,Country,559,499,Taylor Swift,Premium,Night,51.3,11.17
+U6009,16,Germany,Deezer,Hip-Hop,366,412,Drake,Free,Afternoon,87.34,79.79
+U6010,20,Germany,Apple Music,Reggae,409,192,Adele,Free,Night,50.15,57.72
+U6011,25,USA,Tidal,EDM,415,497,The Weeknd,Premium,Night,77.06,49.45
+U6012,23,France,Amazon Music,Pop,449,173,Bad Bunny,Premium,Morning,31.01,35.98
+U6013,23,India,Apple Music,Hip-Hop,368,294,Drake,Premium,Morning,74.5,30.23
+U6014,22,Germany,Amazon Music,Pop,477,3,The Weeknd,Free,Afternoon,89.71,65.31
+U6015,23,USA,Apple Music,Classical,573,482,Adele,Free,Morning,82.8,54.08
+U6016,20,Canada,Tidal,Rock,310,296,Post Malone,Premium,Night,34.34,20.05
+U6017,16,Brazil,Amazon Music,EDM,328,475,Billie Eilish,Free,Night,77.69,50.74
+U6018,24,Germany,Spotify,R&B,389,177,BTS,Premium,Night,17.64,15.59
+U6019,19,France,Amazon Music,R&B,394,157,Bad Bunny,Free,Afternoon,64.22,42.26
+U6020,20,UK,Apple Music,Country,600,262,Adele,Free,Afternoon,37.38,48.75
+U6021,19,Japan,YouTube,Reggae,530,432,Dua Lipa,Free,Night,62.69,52.67
+U6022,17,Australia,Spotify,R&B,525,275,Post Malone,Free,Morning,42.99,15.89
+U6023,25,UK,YouTube,Classical,410,397,Bad Bunny,Free,Night,10.74,12.17
+U6024,23,Japan,Apple Music,Classical,408,108,Ed Sheeran,Free,Night,28.52,24.4
+U6025,22,South Korea,Tidal,Rock,297,388,Post Malone,Premium,Morning,13.41,50.52
+U6026,19,UK,Deezer,Jazz,509,367,Post Malone,Premium,Morning,44.19,74.87
+U6027,24,France,Tidal,Pop,482,449,Ed Sheeran,Free,Night,77.2,63.43
+U6028,20,Japan,Spotify,Jazz,557,29,BTS,Premium,Afternoon,69.04,60.92
+U6029,19,Brazil,Deezer,Reggae,415,193,Billie Eilish,Free,Morning,73.11,29.76
+U6030,19,France,Deezer,Pop,422,45,Billie Eilish,Free,Morning,74.57,13.38
+U6031,17,USA,Apple Music,Metal,451,201,Bad Bunny,Free,Morning,39.76,71.89
+U6032,16,France,YouTube,Country,520,380,The Weeknd,Premium,Morning,50.49,42.56
+U6033,21,Germany,Tidal,Hip-Hop,295,321,Dua Lipa,Premium,Night,50.68,12.54
+U6034,24,USA,Tidal,Rock,505,377,Dua Lipa,Premium,Afternoon,19.07,45.12
+U6035,15,France,Deezer,Country,433,369,Drake,Premium,Afternoon,57.85,55.65
+U6036,24,South Korea,Apple Music,Reggae,334,497,Billie Eilish,Premium,Morning,67.61,28.99
+U6037,24,UK,Amazon Music,Pop,237,440,Ed Sheeran,Free,Night,58.88,5.69
+U6038,18,Brazil,Apple Music,EDM,422,294,BTS,Free,Night,69.67,51.61
+U6039,21,UK,Deezer,Jazz,573,438,Taylor Swift,Free,Night,19.53,8.01
+U6040,16,Australia,YouTube,Hip-Hop,594,24,Post Malone,Free,Morning,70.91,37.46
+U6041,23,France,Tidal,EDM,469,361,Billie Eilish,Premium,Night,26.66,66.85
+U6042,22,France,YouTube,Pop,600,262,Billie Eilish,Free,Afternoon,80.14,79.9
+U6043,18,South Korea,Amazon Music,Pop,431,479,Ed Sheeran,Free,Morning,29.61,32.77
+U6044,15,USA,Spotify,Rock,526,252,Adele,Free,Night,49.36,6.51
+U6045,25,South Korea,YouTube,R&B,392,90,Taylor Swift,Premium,Afternoon,48.99,41.96
+U6046,19,India,Spotify,R&B,386,363,BTS,Premium,Afternoon,31.52,25.72
+U6047,24,Brazil,Amazon Music,Classical,371,476,Taylor Swift,Premium,Night,38.95,71.95
+U6048,22,UK,Deezer,EDM,239,9,Dua Lipa,Premium,Morning,24.86,58.36
+U6049,23,Germany,Apple Music,Hip-Hop,557,33,Billie Eilish,Premium,Afternoon,55.61,35.32
+U6050,23,Canada,YouTube,Pop,374,331,Bad Bunny,Premium,Afternoon,83.03,62.14
+U6051,17,South Korea,Tidal,Hip-Hop,359,278,Post Malone,Premium,Afternoon,35.34,30.59
+U6052,19,Australia,Apple Music,EDM,323,275,BTS,Premium,Afternoon,50.65,44.13
+U6053,20,Germany,Apple Music,Hip-Hop,416,46,Ed Sheeran,Free,Night,78.94,74.2
+U6054,20,France,Tidal,Pop,600,287,Adele,Premium,Afternoon,46.21,20.01
+U6055,15,Germany,Apple Music,Pop,600,285,Bad Bunny,Free,Morning,76.5,28.48
+U6056,21,India,Apple Music,R&B,277,425,Ed Sheeran,Free,Night,45.72,71.41
+U6057,16,USA,Spotify,R&B,401,196,BTS,Free,Night,45.23,39.64
+U6058,23,Japan,Deezer,Country,337,174,Billie Eilish,Premium,Afternoon,22.59,28.84
+U6059,22,Brazil,Amazon Music,Classical,529,41,Drake,Free,Afternoon,20.01,7.8
+U6060,25,Brazil,Amazon Music,Rock,462,284,Billie Eilish,Free,Night,58.92,36.42
+U6061,23,South Korea,Amazon Music,Pop,375,325,BTS,Free,Afternoon,76.18,42.54
+U6062,19,Canada,Amazon Music,Rock,442,141,Drake,Premium,Night,20.85,35.47
+U6063,25,UK,Amazon Music,Pop,390,366,Drake,Free,Night,82.8,25.81
+U6064,19,UK,Amazon Music,EDM,588,470,Taylor Swift,Premium,Night,38.72,32.68
+U6065,18,UK,Spotify,EDM,487,88,Ed Sheeran,Premium,Night,44.03,53.18
+U6066,24,USA,Amazon Music,EDM,499,287,Ed Sheeran,Premium,Morning,81.55,71.84
+U6067,19,Canada,Tidal,Hip-Hop,182,348,The Weeknd,Free,Morning,81.7,53.72
+U6068,15,South Korea,Tidal,R&B,429,10,BTS,Free,Afternoon,51.99,53.46
+U6069,20,France,Apple Music,Metal,600,90,BTS,Premium,Night,32.15,66.26
+U6070,23,USA,Apple Music,Classical,561,198,Taylor Swift,Free,Morning,23.77,17.38
+U6071,17,France,Amazon Music,R&B,260,69,Ed Sheeran,Free,Morning,31.74,27.58
+U6072,20,India,Deezer,Rock,405,178,Ed Sheeran,Free,Afternoon,72.45,8.79
+U6073,16,South Korea,Spotify,Pop,321,74,Ed Sheeran,Free,Morning,35.98,31.22
+U6074,22,India,Tidal,Jazz,598,449,Billie Eilish,Free,Morning,65.56,79.9
+U6075,20,South Korea,YouTube,Rock,458,300,BTS,Free,Night,25.63,29.7
+U6076,18,Australia,Deezer,Hip-Hop,362,165,Ed Sheeran,Free,Morning,48.29,69.47
+U6077,17,UK,Tidal,EDM,438,390,Drake,Premium,Night,38.18,11.43
+U6078,21,France,Spotify,Country,187,10,Dua Lipa,Premium,Morning,50.29,39.47
+U6079,22,Brazil,Amazon Music,R&B,332,299,BTS,Premium,Morning,55.6,31.36
+U6080,25,South Korea,Deezer,Rock,438,342,Taylor Swift,Free,Morning,89.27,20.12
+U6081,19,UK,Amazon Music,R&B,515,405,Adele,Premium,Morning,81.98,32.93
+U6082,16,Australia,Tidal,EDM,251,112,Drake,Free,Morning,65.67,53.84
+U6083,24,Canada,YouTube,Rock,399,296,Bad Bunny,Free,Night,22.31,41.77
+U6084,21,South Korea,Amazon Music,Hip-Hop,531,384,Bad Bunny,Premium,Night,83.51,68.32
+U6085,22,Brazil,YouTube,EDM,297,399,Ed Sheeran,Free,Night,81.4,72.86
+U6086,16,South Korea,Spotify,R&B,457,88,Dua Lipa,Free,Morning,80.93,41.14
+U6087,18,South Korea,Deezer,Pop,441,489,Post Malone,Premium,Night,48.33,78.62
+U6088,23,France,Tidal,Classical,598,137,The Weeknd,Free,Afternoon,23.67,10.4
+U6089,24,South Korea,Amazon Music,Hip-Hop,413,196,Bad Bunny,Free,Morning,70.35,25.72
+U6090,19,Japan,Apple Music,R&B,419,97,Taylor Swift,Premium,Morning,41.09,36.25
+U6091,23,South Korea,YouTube,R&B,516,75,Taylor Swift,Free,Morning,37.58,48.7
+U6092,24,Brazil,Tidal,R&B,309,128,The Weeknd,Premium,Afternoon,41.27,45.94
+U6093,19,Japan,Apple Music,R&B,414,68,Bad Bunny,Free,Morning,54.73,47.59
+U6094,24,South Korea,YouTube,Reggae,392,367,Bad Bunny,Free,Morning,36.69,72.21
+U6095,18,Germany,Deezer,Rock,422,299,Drake,Free,Afternoon,65.19,25.81
+U6096,17,Brazil,Amazon Music,Jazz,516,196,Drake,Free,Afternoon,61.82,66.26
+U6097,22,India,Deezer,Jazz,488,274,BTS,Free,Afternoon,50.71,46.84
+U6098,22,France,Apple Music,Hip-Hop,364,303,Adele,Premium,Morning,14.34,41.78
+U6099,16,South Korea,Deezer,Hip-Hop,448,93,Post Malone,Free,Morning,84.92,27.45
+U6100,24,USA,Amazon Music,EDM,577,149,Taylor Swift,Premium,Night,42.94,27.8
+U6101,17,Australia,Amazon Music,Hip-Hop,356,442,Dua Lipa,Premium,Night,45.96,34.13
+U6102,23,India,Deezer,EDM,449,7,Ed Sheeran,Free,Night,46.49,62.26
+U6103,15,Brazil,YouTube,EDM,417,479,Bad Bunny,Premium,Morning,39.21,40.75
+U6104,23,India,Tidal,R&B,429,483,The Weeknd,Free,Afternoon,63.97,16.54
+U6105,23,India,Amazon Music,Hip-Hop,280,127,Drake,Free,Afternoon,11.13,61.98
+U6106,23,Brazil,Spotify,Classical,569,161,Post Malone,Premium,Afternoon,79.87,54.75
+U6107,22,Australia,Apple Music,EDM,361,104,Dua Lipa,Free,Morning,18.21,76.18
+U6108,20,Brazil,Deezer,Jazz,532,281,Dua Lipa,Premium,Night,89.97,44.7
+U6109,22,USA,Deezer,Pop,376,107,Dua Lipa,Premium,Morning,60.25,54.08
+U6110,18,France,Amazon Music,Rock,376,396,The Weeknd,Premium,Morning,15.32,40.94
+U6111,23,France,Spotify,Pop,550,194,Post Malone,Free,Afternoon,55.0,56.05
+U6112,21,Germany,Apple Music,R&B,529,484,Drake,Premium,Morning,36.51,37.7
+U6113,20,Brazil,Tidal,EDM,455,427,Dua Lipa,Premium,Afternoon,86.23,15.34
+U6114,20,Germany,Deezer,Reggae,507,201,The Weeknd,Free,Morning,70.44,78.99
+U6115,21,Canada,Deezer,EDM,408,298,Drake,Free,Morning,50.57,59.02
+U6116,15,France,Deezer,Rock,434,13,The Weeknd,Free,Morning,44.39,50.64
+U6117,16,Japan,YouTube,Hip-Hop,372,34,Adele,Premium,Afternoon,89.66,41.1
+U6118,17,Canada,Apple Music,R&B,521,254,Adele,Premium,Morning,63.39,58.35
+U6119,16,France,Tidal,Rock,369,237,The Weeknd,Premium,Morning,51.12,14.51
+U6120,19,USA,Spotify,EDM,576,200,BTS,Free,Afternoon,41.84,29.46
+U6121,22,South Korea,Amazon Music,Hip-Hop,405,46,Bad Bunny,Free,Night,35.98,14.35
+U6122,22,Germany,Amazon Music,Pop,437,420,Ed Sheeran,Free,Morning,66.43,14.45
+U6123,20,France,Spotify,Pop,507,204,Billie Eilish,Premium,Night,57.03,6.6
+U6124,24,France,Tidal,Reggae,437,236,Post Malone,Free,Night,77.85,61.68
+U6125,21,Brazil,Spotify,EDM,407,202,The Weeknd,Premium,Afternoon,54.29,22.05
+U6126,15,France,Deezer,Pop,432,249,The Weeknd,Premium,Night,56.59,67.39
+U6127,23,Japan,Amazon Music,Reggae,520,325,Dua Lipa,Premium,Morning,48.19,72.82
+U6128,21,Canada,Spotify,Pop,372,382,Adele,Free,Night,71.01,17.64
+U6129,21,Japan,Amazon Music,EDM,423,275,Adele,Free,Morning,43.21,58.16
+U6130,21,France,Deezer,Jazz,436,83,Billie Eilish,Premium,Morning,78.15,39.52
+U6131,21,Canada,YouTube,Country,517,438,Post Malone,Free,Morning,36.17,73.91
+U6132,15,France,YouTube,Jazz,426,143,Dua Lipa,Premium,Night,65.41,41.33
+U6133,21,Brazil,Tidal,Rock,600,9,Adele,Free,Morning,81.43,33.41
+U6134,23,Japan,Spotify,Reggae,420,20,Adele,Free,Afternoon,71.52,27.09
+U6135,18,Japan,Tidal,Pop,412,387,Ed Sheeran,Premium,Night,37.42,72.76
+U6136,21,South Korea,YouTube,Reggae,419,194,Dua Lipa,Premium,Afternoon,66.51,21.96
+U6137,15,India,Amazon Music,Metal,310,12,Ed Sheeran,Free,Morning,26.57,67.07
+U6138,18,Germany,Tidal,Country,337,406,Post Malone,Premium,Morning,14.67,19.56
+U6139,19,USA,Apple Music,Hip-Hop,385,153,Dua Lipa,Free,Night,73.31,53.25
+U6140,25,Australia,YouTube,Pop,543,489,Post Malone,Free,Night,74.64,38.83
+U6141,17,UK,Tidal,R&B,432,440,Adele,Premium,Night,11.85,12.84
+U6142,18,Australia,Amazon Music,Rock,389,25,Ed Sheeran,Free,Morning,85.82,14.44
+U6143,19,UK,Amazon Music,Rock,552,346,Bad Bunny,Free,Afternoon,45.68,26.11
+U6144,25,UK,Amazon Music,Country,582,302,BTS,Free,Morning,82.41,62.49
+U6145,24,Japan,Spotify,R&B,554,86,Ed Sheeran,Premium,Afternoon,73.05,59.66
+U6146,15,Brazil,YouTube,EDM,354,172,Post Malone,Free,Afternoon,82.05,20.38
+U6147,17,India,Spotify,EDM,388,246,Dua Lipa,Free,Morning,76.67,40.71
+U6148,24,France,YouTube,Pop,600,74,Bad Bunny,Free,Morning,87.91,12.27
+U6149,15,South Korea,Amazon Music,Hip-Hop,458,361,Drake,Premium,Night,60.33,58.69
+U6150,24,USA,Tidal,Pop,410,139,Taylor Swift,Free,Night,28.19,64.49
+U6151,18,USA,Amazon Music,Classical,503,469,Ed Sheeran,Free,Morning,41.17,72.0
+U6152,25,France,Deezer,Jazz,531,401,The Weeknd,Free,Morning,70.15,71.42
+U6153,18,South Korea,Spotify,Rock,381,318,The Weeknd,Free,Morning,22.57,30.34
+U6154,19,USA,Spotify,EDM,456,60,BTS,Free,Morning,84.38,24.09
+U6155,22,Brazil,Apple Music,R&B,523,13,Drake,Premium,Night,26.44,72.24
+U6156,16,Japan,Apple Music,Classical,325,73,Dua Lipa,Free,Afternoon,80.07,15.95
+U6157,21,Australia,Tidal,Metal,436,250,Billie Eilish,Free,Afternoon,48.7,9.45
+U6158,20,Canada,Tidal,Rock,329,391,Post Malone,Premium,Night,77.24,28.57
+U6159,23,Germany,Apple Music,Classical,342,77,Post Malone,Free,Night,86.65,62.01
+U6160,25,UK,YouTube,Rock,382,354,Dua Lipa,Free,Morning,43.78,57.06
+U6161,22,India,Tidal,Rock,480,24,Taylor Swift,Free,Afternoon,65.73,79.02
+U6162,19,Germany,Deezer,Metal,404,133,The Weeknd,Premium,Morning,28.15,31.96
+U6163,19,UK,Apple Music,EDM,373,300,BTS,Premium,Morning,74.06,25.69
+U6164,19,Australia,YouTube,EDM,440,415,BTS,Premium,Morning,75.59,33.36
+U6165,23,Brazil,Tidal,Hip-Hop,326,389,Dua Lipa,Free,Night,33.63,63.66
+U6166,18,Australia,Spotify,Rock,476,267,Bad Bunny,Free,Afternoon,11.95,21.07
+U6167,16,France,Deezer,Rock,542,19,Adele,Free,Night,44.5,76.07
+U6168,18,Japan,YouTube,R&B,427,147,Drake,Premium,Night,23.61,43.44
+U6169,15,France,Tidal,EDM,416,392,Adele,Free,Night,75.48,63.73
+U6170,16,India,Amazon Music,Hip-Hop,470,41,Dua Lipa,Free,Night,30.9,67.04
+U6171,15,USA,YouTube,Metal,242,354,Drake,Free,Night,85.49,40.91
+U6172,23,USA,Apple Music,EDM,486,352,BTS,Premium,Night,87.74,60.6
+U6173,22,Germany,YouTube,Country,600,376,Dua Lipa,Premium,Afternoon,82.7,32.35
+U6174,22,France,Deezer,Hip-Hop,423,109,Drake,Premium,Night,57.97,65.81
+U6175,20,Brazil,Tidal,Rock,424,123,Ed Sheeran,Free,Afternoon,31.41,66.78
+U6176,22,France,Deezer,Rock,506,100,BTS,Premium,Night,74.58,47.46
+U6177,16,USA,YouTube,Metal,591,197,Billie Eilish,Premium,Night,66.13,21.36
+U6178,24,Brazil,Tidal,Pop,528,262,Post Malone,Premium,Morning,88.16,77.76
+U6179,20,South Korea,YouTube,Country,230,60,Bad Bunny,Premium,Morning,40.19,76.01
+U6180,25,Germany,Apple Music,Rock,489,284,Taylor Swift,Premium,Night,14.72,51.48
+U6181,16,Germany,Spotify,R&B,600,120,Adele,Premium,Afternoon,89.86,78.78
+U6182,20,South Korea,Amazon Music,Rock,494,282,Adele,Free,Morning,77.06,42.7
+U6183,22,USA,Apple Music,Pop,325,152,Adele,Premium,Afternoon,27.73,33.16
+U6184,20,Brazil,Spotify,Rock,462,478,The Weeknd,Free,Afternoon,68.05,39.53
+U6185,19,UK,Amazon Music,Hip-Hop,313,160,The Weeknd,Free,Afternoon,10.08,8.44
+U6186,16,Australia,Apple Music,EDM,552,436,Taylor Swift,Free,Morning,54.63,46.18
+U6187,19,Brazil,Tidal,R&B,344,88,BTS,Premium,Night,39.04,54.96
+U6188,17,Canada,Spotify,Rock,442,43,Adele,Premium,Afternoon,40.52,13.21
+U6189,18,France,Deezer,Pop,354,95,The Weeknd,Premium,Afternoon,29.57,24.17
+U6190,22,India,Spotify,Pop,383,210,Taylor Swift,Premium,Night,32.0,59.08
+U6191,21,Canada,Apple Music,Hip-Hop,576,451,Drake,Premium,Morning,46.38,64.51
+U6192,21,France,YouTube,Hip-Hop,445,89,Post Malone,Premium,Night,29.86,78.93
+U6193,18,UK,Tidal,R&B,382,392,Adele,Free,Afternoon,47.32,23.99
+U6194,25,France,YouTube,Hip-Hop,326,349,Ed Sheeran,Free,Night,56.19,68.1
+U6195,15,South Korea,YouTube,Metal,257,173,Dua Lipa,Free,Night,66.89,17.91
+U6196,18,Germany,Apple Music,Hip-Hop,316,169,The Weeknd,Premium,Afternoon,64.17,14.81
+U6197,16,UK,Apple Music,Pop,446,474,Dua Lipa,Premium,Afternoon,29.37,59.68
+U6198,18,Germany,Amazon Music,Metal,528,358,Adele,Premium,Afternoon,13.15,38.44
+U6199,25,Germany,Apple Music,Hip-Hop,382,120,Dua Lipa,Free,Night,76.61,64.54
+U6200,19,USA,YouTube,EDM,584,456,Post Malone,Free,Afternoon,79.78,26.19
+U6201,24,India,YouTube,Reggae,367,204,The Weeknd,Premium,Afternoon,88.3,20.99
+U6202,20,Australia,Apple Music,Reggae,412,40,Adele,Premium,Afternoon,86.77,46.15
+U6203,22,USA,Spotify,Jazz,332,407,Taylor Swift,Free,Morning,60.71,13.65
+U6204,20,Japan,Amazon Music,Pop,529,435,The Weeknd,Free,Night,81.53,25.9
+U6205,17,Australia,YouTube,R&B,600,222,Dua Lipa,Premium,Morning,45.85,17.47
+U6206,23,India,Spotify,Reggae,268,352,Bad Bunny,Free,Night,72.98,29.0
+U6207,25,South Korea,Spotify,Reggae,402,118,Taylor Swift,Free,Afternoon,86.42,62.4
+U6208,17,India,YouTube,Pop,555,426,Ed Sheeran,Free,Afternoon,73.7,14.05
+U6209,23,USA,Tidal,EDM,298,185,Ed Sheeran,Free,Morning,43.27,50.88
+U6210,17,Japan,Tidal,EDM,489,134,Adele,Free,Night,40.23,48.85
+U6211,22,Japan,Tidal,Pop,551,251,Billie Eilish,Free,Afternoon,33.33,45.35
+U6212,23,France,YouTube,Jazz,442,134,Dua Lipa,Free,Night,39.37,41.31
+U6213,19,Brazil,Amazon Music,Hip-Hop,487,311,Dua Lipa,Premium,Night,75.64,54.78
+U6214,23,Brazil,Spotify,EDM,600,374,Billie Eilish,Free,Afternoon,66.12,68.88
+U6215,17,UK,Deezer,Pop,600,203,Billie Eilish,Premium,Morning,30.0,17.15
+U6216,15,UK,Spotify,Rock,429,392,Adele,Free,Afternoon,66.92,66.05
+U6217,16,Canada,Amazon Music,Pop,384,216,Ed Sheeran,Premium,Afternoon,40.36,9.61
+U6218,19,Brazil,Tidal,EDM,348,486,Taylor Swift,Free,Morning,54.63,41.15
+U6219,24,Germany,YouTube,Pop,528,132,Bad Bunny,Premium,Night,39.64,43.35
+U6220,16,Canada,Deezer,Reggae,305,353,Drake,Premium,Afternoon,51.73,19.82
+U6221,20,Canada,Apple Music,Pop,411,268,Bad Bunny,Premium,Afternoon,68.38,11.72
+U6222,22,Germany,Apple Music,Rock,445,472,The Weeknd,Premium,Night,68.49,10.62
+U6223,17,South Korea,Spotify,Hip-Hop,387,110,Drake,Premium,Morning,70.25,7.79
+U6224,22,India,Amazon Music,Pop,462,99,Drake,Premium,Afternoon,41.29,48.01
+U6225,18,Canada,YouTube,Hip-Hop,600,434,Drake,Premium,Night,65.24,16.66
+U6226,23,Germany,Deezer,Pop,423,451,Ed Sheeran,Free,Night,29.11,65.64
+U6227,21,Japan,Spotify,Pop,394,374,Ed Sheeran,Premium,Morning,48.2,72.41
+U6228,21,Brazil,Tidal,Rock,531,238,The Weeknd,Premium,Morning,56.65,26.93
+U6229,16,UK,Deezer,R&B,458,206,Billie Eilish,Premium,Afternoon,64.92,17.33
+U6230,20,France,Tidal,Pop,572,334,Bad Bunny,Premium,Night,82.95,35.72
+U6231,24,Brazil,YouTube,EDM,451,374,Dua Lipa,Free,Morning,34.39,71.11
+U6232,15,France,Deezer,R&B,411,138,Drake,Premium,Night,77.62,34.98
+U6233,23,Australia,Deezer,Hip-Hop,266,4,Drake,Premium,Afternoon,34.9,13.12
+U6234,20,UK,YouTube,EDM,281,37,Bad Bunny,Premium,Afternoon,54.16,78.84
+U6235,22,Germany,Apple Music,Pop,261,173,Ed Sheeran,Free,Night,76.24,42.47
+U6236,22,Brazil,Amazon Music,Hip-Hop,471,341,Post Malone,Premium,Morning,67.85,30.67
+U6237,19,Germany,Spotify,Rock,306,221,Post Malone,Free,Afternoon,79.02,72.01
+U6238,18,UK,Apple Music,Reggae,554,310,Taylor Swift,Free,Afternoon,75.19,74.55
+U6239,21,South Korea,Apple Music,Reggae,438,235,BTS,Premium,Afternoon,32.12,42.26
+U6240,16,Germany,YouTube,Reggae,412,126,The Weeknd,Free,Night,89.43,28.0
+U6241,21,Japan,Apple Music,EDM,355,375,Adele,Premium,Afternoon,84.95,41.19
+U6242,16,Brazil,Apple Music,Pop,494,362,Billie Eilish,Premium,Afternoon,44.42,21.44
+U6243,22,France,Apple Music,EDM,359,482,Taylor Swift,Free,Night,13.8,40.86
+U6244,21,Germany,YouTube,Hip-Hop,341,413,The Weeknd,Free,Morning,34.29,22.21
+U6245,15,UK,Deezer,Pop,548,190,Post Malone,Free,Afternoon,76.89,51.66
+U6246,23,Australia,Amazon Music,Pop,469,353,Billie Eilish,Premium,Night,86.06,61.98
+U6247,19,USA,Apple Music,Rock,413,176,BTS,Premium,Night,76.53,77.7
+U6248,23,UK,Apple Music,EDM,496,437,Billie Eilish,Premium,Morning,41.75,68.18
+U6249,15,France,Amazon Music,Hip-Hop,436,306,Drake,Free,Morning,14.54,11.46
+U6250,16,Australia,Tidal,Jazz,471,418,Dua Lipa,Free,Morning,51.41,20.86
+U6251,20,Japan,YouTube,EDM,357,141,BTS,Free,Afternoon,40.12,44.87
+U6252,17,Brazil,Spotify,Metal,600,8,Drake,Free,Morning,19.85,24.32
+U6253,18,Canada,Amazon Music,Hip-Hop,380,71,Post Malone,Premium,Afternoon,18.49,6.08
+U6254,22,France,YouTube,Rock,583,266,Post Malone,Free,Morning,22.26,61.6
+U6255,16,USA,YouTube,Hip-Hop,417,481,Adele,Premium,Afternoon,26.48,31.83
+U6256,22,USA,Tidal,Rock,512,314,Dua Lipa,Free,Afternoon,70.3,9.96
+U6257,16,Canada,Deezer,Pop,505,405,Adele,Premium,Afternoon,40.54,43.16
+U6258,16,South Korea,Spotify,Hip-Hop,544,235,Taylor Swift,Premium,Afternoon,44.96,78.28
+U6259,21,UK,Deezer,R&B,355,480,Adele,Premium,Night,57.87,55.88
+U6260,23,Germany,Apple Music,Hip-Hop,537,471,BTS,Free,Night,86.8,16.91
+U6261,16,UK,Tidal,Hip-Hop,600,109,Billie Eilish,Free,Morning,70.51,43.57
+U6262,18,South Korea,Amazon Music,Country,410,432,Bad Bunny,Free,Afternoon,61.66,72.62
+U6263,25,Japan,YouTube,Pop,438,9,Dua Lipa,Free,Afternoon,69.5,9.07
+U6264,25,Australia,Spotify,Rock,385,297,Dua Lipa,Free,Afternoon,67.54,52.84
+U6265,21,Brazil,Apple Music,Rock,402,219,Post Malone,Premium,Afternoon,65.22,59.09
+U6266,19,South Korea,Amazon Music,Hip-Hop,598,151,Billie Eilish,Premium,Morning,49.72,57.79
+U6267,18,France,Amazon Music,Rock,340,467,Post Malone,Premium,Night,55.35,16.26
+U6268,21,UK,Spotify,Pop,345,332,Ed Sheeran,Free,Afternoon,46.93,73.04
+U6269,21,France,Amazon Music,Jazz,588,70,Bad Bunny,Free,Afternoon,41.6,29.17
+U6270,18,Canada,Deezer,Hip-Hop,494,70,BTS,Free,Morning,31.67,8.88
+U6271,15,Japan,YouTube,Hip-Hop,600,59,Ed Sheeran,Free,Night,38.43,11.24
+U6272,16,Australia,Deezer,EDM,392,153,BTS,Premium,Afternoon,44.29,39.31
+U6273,25,India,YouTube,Country,447,35,Dua Lipa,Free,Morning,56.35,8.0
+U6274,19,Brazil,Amazon Music,Classical,372,133,Ed Sheeran,Premium,Afternoon,50.0,63.46
+U6275,20,South Korea,Deezer,Reggae,449,383,The Weeknd,Free,Afternoon,18.65,69.93
+U6276,20,Brazil,Deezer,R&B,266,437,Taylor Swift,Free,Morning,37.21,6.0
+U6277,23,France,Spotify,R&B,500,393,Adele,Free,Night,40.1,65.74
+U6278,15,South Korea,YouTube,Rock,466,249,Dua Lipa,Free,Afternoon,66.55,78.58
+U6279,15,Japan,Deezer,Country,430,348,Bad Bunny,Free,Morning,36.64,7.28
+U6280,18,South Korea,Spotify,Rock,398,472,Dua Lipa,Free,Afternoon,10.66,59.37
+U6281,20,France,Spotify,EDM,350,27,Adele,Premium,Morning,16.76,79.92
+U6282,22,India,Spotify,R&B,504,453,The Weeknd,Premium,Night,49.76,64.78
+U6283,20,USA,Spotify,Rock,324,362,BTS,Free,Morning,25.09,42.9
+U6284,19,France,Apple Music,Pop,484,194,Bad Bunny,Free,Morning,49.57,71.35
+U6285,25,Germany,Amazon Music,EDM,600,225,BTS,Premium,Morning,55.94,58.09
+U6286,16,Australia,Deezer,EDM,576,220,Adele,Free,Morning,84.67,26.93
+U6287,21,Japan,Apple Music,Metal,292,79,Drake,Premium,Night,62.45,21.82
+U6288,20,Japan,Deezer,EDM,384,116,Taylor Swift,Free,Afternoon,12.5,43.44
+U6289,20,USA,Deezer,Metal,475,148,BTS,Premium,Night,40.47,32.97
+U6290,23,France,Spotify,EDM,428,3,Drake,Premium,Night,73.47,29.71
+U6291,17,Germany,Apple Music,Jazz,302,251,Taylor Swift,Premium,Morning,30.86,18.34
+U6292,25,India,YouTube,Pop,472,239,Post Malone,Premium,Afternoon,83.99,68.39
+U6293,18,Brazil,Spotify,Country,434,165,The Weeknd,Free,Morning,52.32,57.87
+U6294,20,Japan,Apple Music,Rock,600,89,Billie Eilish,Free,Night,17.41,29.85
+U6295,20,France,Spotify,Hip-Hop,411,485,The Weeknd,Free,Morning,29.35,22.82
+U6296,24,USA,Tidal,Hip-Hop,546,340,BTS,Premium,Night,82.5,14.61
+U6297,19,Brazil,Amazon Music,Hip-Hop,315,238,Taylor Swift,Premium,Night,89.31,13.44
+U6298,18,India,Deezer,EDM,337,362,Ed Sheeran,Free,Afternoon,79.04,51.9
+U6299,15,South Korea,Apple Music,Jazz,504,187,Billie Eilish,Free,Morning,35.66,13.16
+U6300,19,India,Tidal,Reggae,538,108,Adele,Premium,Afternoon,71.5,77.01
+U6301,24,UK,Apple Music,R&B,344,337,Billie Eilish,Free,Afternoon,27.79,25.93
+U6302,15,France,Deezer,Rock,437,386,The Weeknd,Premium,Night,40.77,6.94
+U6303,24,Japan,YouTube,EDM,304,326,Post Malone,Free,Afternoon,65.77,69.14
+U6304,20,Germany,Deezer,Metal,418,284,Bad Bunny,Free,Morning,87.5,32.57
+U6305,16,France,Spotify,Metal,515,2,Post Malone,Premium,Night,45.14,30.72
+U6306,18,Australia,YouTube,Hip-Hop,394,319,Adele,Premium,Afternoon,49.67,13.9
+U6307,21,South Korea,Spotify,Reggae,411,310,Dua Lipa,Free,Afternoon,27.63,54.53
+U6308,18,India,Tidal,EDM,328,207,Taylor Swift,Free,Afternoon,42.27,31.91
+U6309,16,Germany,YouTube,Classical,373,122,Adele,Free,Night,15.06,66.72
+U6310,22,Brazil,Apple Music,Reggae,600,490,The Weeknd,Premium,Night,78.68,52.29
+U6311,22,Australia,Apple Music,Jazz,442,188,The Weeknd,Free,Afternoon,11.89,70.98
+U6312,16,Germany,Deezer,Hip-Hop,340,137,Drake,Premium,Morning,64.68,51.69
+U6313,18,France,YouTube,R&B,405,354,Adele,Premium,Night,31.87,63.44
+U6314,17,Germany,YouTube,Pop,283,241,Adele,Premium,Night,48.09,57.23
+U6315,22,Japan,Amazon Music,Classical,339,279,Billie Eilish,Free,Night,32.54,39.69
+U6316,23,Canada,Amazon Music,Hip-Hop,564,325,Ed Sheeran,Premium,Night,42.01,56.64
+U6317,22,USA,Tidal,Jazz,421,185,Taylor Swift,Premium,Afternoon,53.75,54.76
+U6318,25,Germany,Spotify,Country,600,77,Post Malone,Free,Morning,61.27,5.5
+U6319,23,India,Deezer,Hip-Hop,426,84,Billie Eilish,Premium,Afternoon,85.21,57.39
+U6320,18,Brazil,Deezer,EDM,432,470,Adele,Premium,Afternoon,36.59,24.66
+U6321,16,USA,Apple Music,R&B,496,253,BTS,Free,Night,56.79,45.63
+U6322,21,Germany,Spotify,EDM,181,209,Billie Eilish,Premium,Morning,82.13,13.35
+U6323,25,France,YouTube,Hip-Hop,454,160,Adele,Free,Morning,33.23,6.73
+U6324,25,Canada,Apple Music,Pop,430,361,Post Malone,Free,Afternoon,79.2,6.13
+U6325,17,USA,YouTube,EDM,576,457,Adele,Premium,Night,86.6,16.86
+U6326,17,South Korea,Amazon Music,R&B,527,385,Adele,Free,Night,77.79,6.49
+U6327,15,France,Deezer,Rock,327,268,BTS,Premium,Afternoon,55.59,14.93
+U6328,16,Canada,Deezer,Pop,553,238,The Weeknd,Free,Morning,67.77,46.93
+U6329,21,Germany,YouTube,Rock,410,433,Drake,Free,Afternoon,48.49,35.02
+U6330,21,France,Amazon Music,EDM,349,429,Post Malone,Premium,Afternoon,57.78,78.55
+U6331,19,India,Spotify,Hip-Hop,454,196,Taylor Swift,Free,Afternoon,87.95,65.64
+U6332,18,South Korea,YouTube,Jazz,416,483,BTS,Premium,Morning,30.1,16.01
+U6333,24,Brazil,Apple Music,Hip-Hop,581,414,BTS,Free,Afternoon,73.4,36.26
+U6334,20,South Korea,Amazon Music,Rock,467,424,Drake,Free,Morning,50.5,37.32
+U6335,23,Brazil,Tidal,Country,455,29,Taylor Swift,Free,Morning,24.16,32.16
+U6336,25,France,Spotify,Rock,521,66,Taylor Swift,Free,Afternoon,61.48,42.16
+U6337,18,USA,Amazon Music,R&B,539,150,Taylor Swift,Free,Afternoon,73.39,55.23
+U6338,17,Australia,YouTube,Pop,509,381,The Weeknd,Free,Morning,55.5,53.06
+U6339,25,France,YouTube,Hip-Hop,570,40,Taylor Swift,Free,Afternoon,76.99,31.78
+U6340,21,UK,Deezer,Pop,493,42,Drake,Premium,Night,39.28,57.87
+U6341,18,India,Amazon Music,Classical,451,16,Taylor Swift,Free,Morning,83.09,26.71
+U6342,21,India,Amazon Music,Metal,553,96,BTS,Premium,Afternoon,61.87,67.65
+U6343,20,UK,YouTube,Hip-Hop,426,460,Adele,Premium,Night,74.25,77.32
+U6344,24,UK,Deezer,Hip-Hop,438,361,The Weeknd,Premium,Night,31.85,27.1
+U6345,17,UK,YouTube,EDM,599,359,Adele,Premium,Night,45.7,63.84
+U6346,25,USA,YouTube,R&B,589,147,Ed Sheeran,Premium,Morning,82.76,66.0
+U6347,25,South Korea,YouTube,R&B,434,313,Dua Lipa,Premium,Night,14.09,41.8
+U6348,16,Australia,Deezer,R&B,392,390,The Weeknd,Premium,Afternoon,42.33,11.58
+U6349,16,South Korea,Amazon Music,Country,574,267,Billie Eilish,Premium,Morning,72.42,63.96
+U6350,20,Germany,Deezer,Hip-Hop,511,429,Bad Bunny,Free,Night,69.5,35.56
+U6351,15,South Korea,Amazon Music,R&B,465,285,Taylor Swift,Premium,Afternoon,78.12,20.6
+U6352,18,Germany,Tidal,Rock,404,163,The Weeknd,Free,Night,69.15,51.99
+U6353,19,Japan,YouTube,Hip-Hop,467,320,Dua Lipa,Free,Afternoon,85.76,37.77
+U6354,25,India,Spotify,Country,433,472,Taylor Swift,Premium,Night,49.87,11.57
+U6355,25,Japan,Spotify,Pop,372,414,Post Malone,Premium,Morning,59.94,78.77
+U6356,16,Brazil,Spotify,Jazz,447,250,Drake,Premium,Afternoon,77.81,23.35
+U6357,24,India,Spotify,Jazz,460,299,Taylor Swift,Free,Morning,66.13,43.32
+U6358,16,India,Tidal,Country,399,488,BTS,Premium,Morning,18.18,55.04
+U6359,23,UK,YouTube,Rock,521,375,Post Malone,Premium,Morning,39.37,13.63
+U6360,24,Germany,Amazon Music,EDM,557,252,BTS,Free,Night,54.21,60.45
+U6361,24,France,Spotify,Metal,527,141,Drake,Premium,Afternoon,70.37,53.62
+U6362,17,USA,Amazon Music,Classical,409,453,Adele,Premium,Afternoon,53.49,42.03
+U6363,24,Canada,Apple Music,Rock,507,489,Ed Sheeran,Premium,Morning,72.2,44.62
+U6364,16,Japan,Deezer,Classical,442,36,Billie Eilish,Free,Night,77.0,76.6
+U6365,20,Japan,Tidal,Hip-Hop,318,16,Dua Lipa,Free,Night,31.22,73.31
+U6366,20,South Korea,Tidal,R&B,499,58,Taylor Swift,Free,Morning,59.29,13.4
+U6367,18,Germany,Amazon Music,Metal,449,194,The Weeknd,Premium,Morning,54.57,32.65
+U6368,15,USA,Amazon Music,EDM,600,80,Bad Bunny,Premium,Morning,28.2,43.75
+U6369,23,Australia,Deezer,Rock,573,442,Post Malone,Free,Morning,49.2,73.99
+U6370,18,Australia,Spotify,Reggae,503,458,Dua Lipa,Premium,Morning,53.89,66.23
+U6371,22,France,Spotify,Classical,459,91,Adele,Free,Afternoon,75.38,33.98
+U6372,19,USA,YouTube,Metal,451,415,Post Malone,Premium,Afternoon,46.89,71.46
+U6373,19,Australia,Deezer,EDM,340,71,Post Malone,Free,Afternoon,16.49,33.36
+U6374,24,South Korea,Spotify,Reggae,270,394,Taylor Swift,Premium,Night,48.99,25.34
+U6375,16,Brazil,Spotify,Pop,352,183,Dua Lipa,Free,Night,77.03,50.74
+U6376,23,Canada,Deezer,Rock,430,21,Post Malone,Free,Morning,55.7,31.69
+U6377,23,France,Deezer,Rock,235,215,Dua Lipa,Premium,Morning,35.52,51.67
+U6378,19,USA,YouTube,Classical,383,412,Billie Eilish,Premium,Morning,83.67,35.72
+U6379,17,France,Amazon Music,Country,411,467,Taylor Swift,Free,Afternoon,22.47,64.67
+U6380,15,Japan,Tidal,Jazz,415,61,Bad Bunny,Premium,Morning,36.16,76.56
+U6381,25,Australia,Apple Music,R&B,372,419,Adele,Free,Morning,44.98,25.27
+U6382,25,Brazil,YouTube,EDM,403,147,Drake,Free,Morning,69.04,43.25
+U6383,17,Japan,YouTube,Rock,599,233,Dua Lipa,Premium,Night,76.85,59.33
+U6384,15,South Korea,Tidal,Rock,498,55,Drake,Free,Morning,14.7,16.89
+U6385,16,Germany,Apple Music,Pop,382,487,Adele,Premium,Night,73.36,64.69
+U6386,15,France,Deezer,Rock,429,396,BTS,Free,Afternoon,67.64,48.72
+U6387,24,Japan,Apple Music,Metal,432,322,Bad Bunny,Free,Night,81.57,16.23
+U6388,24,Germany,YouTube,Jazz,362,364,Adele,Premium,Afternoon,82.03,70.11
+U6389,16,Germany,Apple Music,Classical,362,437,Taylor Swift,Premium,Morning,72.2,37.0
+U6390,23,Germany,Deezer,EDM,531,72,Ed Sheeran,Premium,Afternoon,25.23,18.24
+U6391,16,Brazil,Tidal,Rock,395,124,Bad Bunny,Premium,Afternoon,35.12,19.65
+U6392,19,South Korea,Spotify,Pop,331,19,Taylor Swift,Premium,Night,84.9,63.91
+U6393,21,France,Spotify,EDM,431,245,Bad Bunny,Free,Night,57.86,75.17
+U6394,22,Australia,Amazon Music,Rock,446,248,Drake,Premium,Night,53.1,33.36
+U6395,24,Brazil,Tidal,Hip-Hop,248,15,Dua Lipa,Premium,Afternoon,83.25,10.91
+U6396,15,Canada,Apple Music,Pop,431,331,The Weeknd,Premium,Night,79.93,12.56
+U6397,17,Canada,YouTube,Jazz,517,5,BTS,Premium,Morning,68.2,54.08
+U6398,18,India,Apple Music,EDM,478,397,Ed Sheeran,Free,Afternoon,80.57,32.8
+U6399,18,Australia,Apple Music,EDM,600,353,Dua Lipa,Free,Morning,19.12,36.96
+U6400,25,Brazil,Apple Music,Hip-Hop,554,408,Adele,Free,Afternoon,70.6,30.28
+U6401,23,USA,Spotify,Rock,573,60,Drake,Free,Afternoon,87.24,39.91
+U6402,18,USA,Spotify,EDM,600,436,Post Malone,Free,Morning,13.94,53.26
+U6403,25,Canada,Amazon Music,Rock,507,274,The Weeknd,Free,Afternoon,27.86,45.58
+U6404,20,Canada,Tidal,R&B,450,432,The Weeknd,Premium,Night,73.51,17.32
+U6405,20,USA,YouTube,Pop,528,349,Dua Lipa,Premium,Night,51.61,41.84
+U6406,19,Canada,Spotify,Country,382,329,Taylor Swift,Premium,Night,16.95,39.54
+U6407,16,France,Spotify,Pop,445,17,Bad Bunny,Free,Night,31.45,45.92
+U6408,25,Germany,Amazon Music,Rock,373,346,Billie Eilish,Premium,Night,35.94,13.3
+U6409,15,South Korea,Spotify,Hip-Hop,473,225,Drake,Free,Morning,35.7,16.51
+U6410,16,Germany,Tidal,Rock,373,425,Ed Sheeran,Free,Night,80.21,44.76
+U6411,17,Japan,YouTube,Hip-Hop,370,343,Bad Bunny,Premium,Night,62.96,25.65
+U6412,18,UK,Amazon Music,Metal,474,38,Ed Sheeran,Premium,Morning,68.79,52.17
+U6413,16,Australia,Apple Music,EDM,422,445,Adele,Premium,Night,11.11,32.95
+U6414,15,UK,Deezer,R&B,252,32,Adele,Free,Morning,44.21,21.55
+U6415,22,UK,Deezer,Hip-Hop,297,150,Post Malone,Free,Morning,35.44,54.22
+U6416,25,Canada,YouTube,Pop,326,109,Drake,Premium,Morning,78.15,34.54
+U6417,16,France,Deezer,EDM,351,488,Dua Lipa,Free,Night,86.3,16.82
+U6418,18,USA,Amazon Music,Rock,474,77,Taylor Swift,Premium,Night,43.87,65.65
+U6419,20,South Korea,Amazon Music,Rock,456,423,The Weeknd,Free,Afternoon,87.84,37.38
+U6420,25,South Korea,Spotify,Reggae,536,112,Ed Sheeran,Free,Afternoon,11.17,73.62
+U6421,22,India,Apple Music,Jazz,507,326,The Weeknd,Premium,Afternoon,36.07,19.5
+U6422,23,Germany,Tidal,Reggae,537,46,Post Malone,Premium,Night,71.99,70.72
+U6423,21,Brazil,Deezer,Hip-Hop,493,196,Post Malone,Free,Afternoon,38.82,66.19
+U6424,19,UK,Deezer,Classical,455,312,Billie Eilish,Free,Afternoon,83.67,12.79
+U6425,17,Germany,Deezer,Rock,539,356,Taylor Swift,Free,Night,27.49,44.87
+U6426,24,Canada,Spotify,R&B,522,437,Billie Eilish,Premium,Night,73.65,54.02
+U6427,23,South Korea,Tidal,Reggae,471,409,Post Malone,Premium,Afternoon,26.15,42.16
+U6428,15,Germany,Tidal,R&B,556,260,Taylor Swift,Free,Night,25.78,34.27
+U6429,22,Canada,Apple Music,Country,212,152,BTS,Free,Night,45.67,75.78
+U6430,15,Germany,Apple Music,Jazz,407,131,Post Malone,Premium,Afternoon,85.59,57.55
+U6431,23,Canada,Deezer,Pop,406,497,Drake,Free,Afternoon,56.84,77.43
+U6432,24,Germany,Deezer,Jazz,545,305,Drake,Premium,Afternoon,60.8,68.46
+U6433,16,UK,Amazon Music,Rock,584,455,BTS,Premium,Morning,10.8,66.28
+U6434,19,USA,Amazon Music,Country,297,217,Post Malone,Premium,Afternoon,14.55,59.42
+U6435,16,Australia,Apple Music,Classical,569,243,Dua Lipa,Free,Afternoon,15.37,53.45
+U6436,21,India,YouTube,Pop,324,413,The Weeknd,Premium,Afternoon,75.57,71.51
+U6437,25,India,Tidal,Pop,327,362,Ed Sheeran,Premium,Night,28.96,51.0
+U6438,15,France,YouTube,Pop,413,101,Dua Lipa,Free,Morning,36.32,10.65
+U6439,19,Germany,Amazon Music,Rock,405,263,Ed Sheeran,Premium,Afternoon,58.8,48.69
+U6440,25,India,Amazon Music,Pop,287,107,Ed Sheeran,Premium,Morning,56.72,12.71
+U6441,18,France,Amazon Music,Jazz,497,381,Taylor Swift,Free,Afternoon,42.85,76.19
+U6442,16,India,Apple Music,Rock,500,15,Ed Sheeran,Free,Night,10.36,53.49
+U6443,20,Germany,Spotify,Metal,535,414,The Weeknd,Premium,Afternoon,45.97,46.67
+U6444,20,USA,Deezer,Hip-Hop,394,465,The Weeknd,Premium,Afternoon,69.11,19.83
+U6445,22,Germany,YouTube,Rock,431,12,Adele,Premium,Night,28.83,43.68
+U6446,18,Brazil,Spotify,Pop,432,316,Drake,Premium,Night,66.67,30.69
+U6447,25,UK,YouTube,Metal,595,40,Bad Bunny,Premium,Morning,11.23,55.65
+U6448,20,Brazil,YouTube,Hip-Hop,166,181,BTS,Premium,Night,82.63,50.32
+U6449,18,Brazil,Deezer,Pop,344,169,BTS,Premium,Afternoon,85.99,42.44
+U6450,25,Japan,Deezer,Hip-Hop,436,260,Post Malone,Premium,Night,10.22,23.95
+U6451,25,Brazil,Spotify,Classical,332,459,Drake,Free,Morning,46.63,44.43
+U6452,20,France,Apple Music,Pop,410,231,Taylor Swift,Free,Night,43.11,39.62
+U6453,15,UK,Spotify,R&B,423,200,The Weeknd,Free,Night,77.35,68.84
+U6454,21,Australia,Deezer,Jazz,373,47,Taylor Swift,Premium,Night,53.26,72.07
+U6455,21,France,Tidal,Jazz,441,444,Bad Bunny,Premium,Night,58.91,61.94
+U6456,16,Japan,Tidal,Hip-Hop,495,158,BTS,Free,Morning,26.21,28.97
+U6457,21,UK,YouTube,Pop,413,232,Ed Sheeran,Free,Night,16.18,7.86
+U6458,24,Brazil,Amazon Music,EDM,392,47,Dua Lipa,Free,Night,65.39,74.39
+U6459,16,UK,Apple Music,Hip-Hop,419,145,Ed Sheeran,Free,Night,59.66,79.39
+U6460,22,France,Apple Music,Jazz,434,277,Dua Lipa,Premium,Night,76.58,14.53
+U6461,16,UK,Tidal,EDM,270,451,Drake,Free,Morning,77.57,56.41
+U6462,23,France,Spotify,EDM,479,165,Ed Sheeran,Free,Morning,60.48,36.88
+U6463,19,Japan,Deezer,Pop,392,281,Drake,Free,Morning,53.07,16.14
+U6464,15,India,Deezer,Rock,555,438,Post Malone,Premium,Night,83.11,79.85
+U6465,25,Brazil,Amazon Music,Hip-Hop,491,181,The Weeknd,Premium,Morning,74.1,74.98
+U6466,16,Australia,Tidal,R&B,546,148,Billie Eilish,Premium,Afternoon,80.59,78.69
+U6467,21,Australia,YouTube,Pop,339,23,Ed Sheeran,Premium,Afternoon,89.66,15.79
+U6468,16,India,Amazon Music,Reggae,400,454,Ed Sheeran,Premium,Afternoon,42.29,41.89
+U6469,25,Canada,Deezer,R&B,317,56,Dua Lipa,Premium,Night,67.35,72.17
+U6470,23,Canada,Amazon Music,Hip-Hop,368,108,Adele,Premium,Morning,65.04,55.63
+U6471,23,Japan,YouTube,Pop,554,70,Taylor Swift,Free,Afternoon,23.95,37.59
+U6472,19,Brazil,Spotify,EDM,576,354,Billie Eilish,Free,Afternoon,60.92,43.75
+U6473,20,France,Deezer,Pop,326,183,Drake,Free,Night,44.25,7.89
+U6474,21,Japan,Tidal,Hip-Hop,391,353,Drake,Premium,Morning,46.06,50.86
+U6475,23,UK,Amazon Music,Metal,428,304,Dua Lipa,Premium,Afternoon,24.43,69.47
+U6476,24,UK,Deezer,R&B,491,8,Drake,Premium,Morning,69.58,5.21
+U6477,15,USA,Spotify,Hip-Hop,268,154,Adele,Free,Afternoon,65.83,17.0
+U6478,22,Australia,Tidal,Rock,283,3,The Weeknd,Premium,Afternoon,52.59,43.84
+U6479,16,UK,Amazon Music,Hip-Hop,482,33,BTS,Premium,Night,22.55,47.07
+U6480,18,India,Apple Music,Reggae,250,237,The Weeknd,Premium,Morning,54.55,30.75
+U6481,24,Japan,Tidal,Pop,393,133,Taylor Swift,Premium,Morning,18.03,7.09
+U6482,17,USA,Deezer,Jazz,450,45,Drake,Premium,Afternoon,37.16,60.76
+U6483,23,USA,Apple Music,Classical,474,205,The Weeknd,Free,Afternoon,39.8,23.22
+U6484,20,India,Amazon Music,Pop,422,226,Post Malone,Free,Night,80.67,53.34
+U6485,17,Canada,Deezer,Hip-Hop,400,497,Billie Eilish,Free,Night,43.25,46.93
+U6486,18,India,Deezer,EDM,515,331,Drake,Free,Afternoon,57.88,37.31
+U6487,20,India,Spotify,Metal,462,197,Bad Bunny,Premium,Night,79.98,49.27
+U6488,23,France,Apple Music,Rock,374,237,Drake,Free,Afternoon,44.07,57.12
+U6489,21,UK,YouTube,R&B,439,45,Post Malone,Free,Morning,80.69,47.91
+U6490,25,UK,YouTube,Classical,471,194,Post Malone,Free,Afternoon,20.93,46.81
+U6491,24,Canada,Spotify,Metal,598,291,Billie Eilish,Premium,Night,39.2,37.7
+U6492,23,Germany,Deezer,Rock,510,11,The Weeknd,Free,Night,17.6,37.25
+U6493,21,USA,Deezer,Rock,550,460,BTS,Premium,Afternoon,54.88,41.82
+U6494,18,India,Spotify,Jazz,377,258,Bad Bunny,Premium,Night,86.57,38.9
+U6495,19,Canada,Deezer,Hip-Hop,385,394,Billie Eilish,Free,Afternoon,62.56,37.92
+U6496,16,South Korea,Spotify,Metal,413,138,Dua Lipa,Premium,Night,60.09,20.78
+U6497,19,South Korea,YouTube,Pop,421,419,Drake,Premium,Night,32.26,59.36
+U6498,25,UK,Apple Music,Hip-Hop,339,184,The Weeknd,Premium,Afternoon,84.48,14.97
+U6499,19,Canada,Tidal,Classical,555,465,BTS,Free,Afternoon,47.73,73.14
+U6500,16,India,Apple Music,EDM,519,262,Ed Sheeran,Premium,Afternoon,31.37,51.86
+U6501,22,Canada,Deezer,Pop,406,319,Billie Eilish,Free,Morning,89.01,8.67
+U6502,25,France,Tidal,Hip-Hop,496,102,The Weeknd,Free,Afternoon,43.86,54.42
+U6503,24,France,Spotify,Rock,456,498,Ed Sheeran,Premium,Morning,39.73,32.11
+U6504,18,India,Amazon Music,Metal,503,97,Post Malone,Free,Night,12.82,74.72
+U6505,19,South Korea,Apple Music,Pop,307,17,Taylor Swift,Premium,Morning,24.28,75.2
+U6506,20,Brazil,Tidal,Pop,421,220,Ed Sheeran,Premium,Morning,74.73,68.44
+U6507,17,UK,Tidal,Rock,429,418,Ed Sheeran,Premium,Afternoon,48.62,47.58
+U6508,17,Canada,Amazon Music,Reggae,494,461,Adele,Free,Night,86.38,73.93
+U6509,17,USA,Apple Music,Hip-Hop,375,429,Adele,Premium,Morning,16.73,53.73
+U6510,25,South Korea,YouTube,Reggae,198,277,The Weeknd,Premium,Afternoon,59.28,70.63
+U6511,23,Brazil,Spotify,Metal,332,459,The Weeknd,Premium,Night,67.6,17.0
+U6512,24,Japan,Apple Music,Hip-Hop,429,247,BTS,Free,Night,59.7,72.8
+U6513,23,India,Apple Music,Classical,441,240,Billie Eilish,Free,Afternoon,52.39,54.61
+U6514,25,UK,Amazon Music,R&B,595,91,Billie Eilish,Free,Morning,56.27,27.74
+U6515,16,UK,Spotify,Rock,490,394,Bad Bunny,Free,Afternoon,65.16,79.83
+U6516,24,Brazil,Amazon Music,EDM,443,159,Post Malone,Free,Morning,79.06,56.51
+U6517,15,Australia,Spotify,Classical,432,98,Taylor Swift,Free,Afternoon,36.92,73.12
+U6518,20,Brazil,Amazon Music,Classical,540,185,Adele,Premium,Night,46.78,5.42
+U6519,21,India,Amazon Music,Jazz,379,302,Drake,Free,Night,60.87,46.42
+U6520,18,South Korea,YouTube,Reggae,422,136,Dua Lipa,Premium,Morning,35.15,58.43
+U6521,16,Germany,Amazon Music,Rock,332,180,Dua Lipa,Free,Morning,24.32,6.03
+U6522,17,South Korea,Spotify,Classical,570,166,Ed Sheeran,Premium,Morning,87.28,62.18
+U6523,24,Germany,Apple Music,Metal,472,299,Billie Eilish,Premium,Morning,25.59,53.85
+U6524,18,South Korea,Amazon Music,Hip-Hop,368,358,Dua Lipa,Free,Morning,28.63,25.6
+U6525,18,Canada,Tidal,Pop,424,338,Bad Bunny,Free,Afternoon,59.5,56.66
+U6526,25,Germany,Amazon Music,EDM,483,71,Ed Sheeran,Premium,Morning,16.21,14.82
+U6527,16,India,Deezer,Metal,411,174,The Weeknd,Premium,Night,12.74,66.79
+U6528,25,Australia,Tidal,Hip-Hop,384,325,Bad Bunny,Free,Night,15.14,69.96
+U6529,25,USA,Tidal,Jazz,373,109,Drake,Premium,Afternoon,19.88,41.41
+U6530,21,India,Amazon Music,Pop,467,35,Taylor Swift,Free,Morning,44.34,43.05
+U6531,16,Australia,Apple Music,EDM,401,161,Billie Eilish,Premium,Afternoon,76.34,35.15
+U6532,16,Brazil,Amazon Music,R&B,392,340,Drake,Premium,Night,37.37,30.9
+U6533,18,Germany,YouTube,Pop,308,332,Post Malone,Free,Afternoon,44.21,70.46
+U6534,21,Japan,Tidal,Country,442,65,Drake,Free,Night,58.02,27.86
+U6535,16,France,Spotify,Pop,418,339,Billie Eilish,Premium,Night,34.18,35.21
+U6536,20,USA,Tidal,Country,404,98,Dua Lipa,Premium,Night,44.61,27.49
+U6537,16,Germany,Apple Music,Hip-Hop,454,371,Post Malone,Premium,Night,40.91,54.25
+U6538,20,Australia,Spotify,Reggae,506,284,Billie Eilish,Premium,Morning,37.36,66.06
+U6539,15,Germany,Apple Music,R&B,502,64,Adele,Free,Morning,41.08,17.32
+U6540,22,South Korea,Deezer,Pop,488,176,Taylor Swift,Premium,Night,10.91,24.1
+U6541,15,Australia,Tidal,Pop,412,410,Post Malone,Free,Morning,80.89,12.81
+U6542,17,South Korea,Deezer,Pop,381,217,Dua Lipa,Premium,Morning,88.18,17.01
+U6543,16,Brazil,Spotify,R&B,336,345,Ed Sheeran,Free,Afternoon,78.99,35.51
+U6544,24,Germany,Deezer,Classical,379,375,The Weeknd,Free,Night,10.48,63.18
+U6545,15,USA,Apple Music,EDM,437,16,Dua Lipa,Premium,Morning,70.07,45.62
+U6546,19,India,Tidal,EDM,360,466,Ed Sheeran,Premium,Night,55.85,9.0
+U6547,21,India,Tidal,R&B,444,168,Drake,Premium,Afternoon,17.55,51.88
+U6548,20,Germany,Deezer,Rock,343,397,Taylor Swift,Free,Night,84.62,64.64
+U6549,22,India,Spotify,R&B,277,234,Dua Lipa,Free,Night,72.09,34.51
+U6550,23,USA,Amazon Music,Rock,513,289,Adele,Premium,Morning,21.64,23.37
+U6551,19,Germany,YouTube,Jazz,390,181,Drake,Premium,Night,87.11,62.29
+U6552,24,India,Amazon Music,Reggae,355,427,BTS,Premium,Afternoon,20.11,6.79
+U6553,18,South Korea,Amazon Music,EDM,331,59,Billie Eilish,Free,Afternoon,46.38,66.16
+U6554,25,India,Amazon Music,Pop,475,449,BTS,Premium,Afternoon,22.73,65.31
+U6555,20,UK,Amazon Music,Pop,566,104,Adele,Free,Afternoon,22.03,71.59
+U6556,23,USA,Tidal,Rock,397,442,The Weeknd,Premium,Morning,87.42,11.71
+U6557,24,Germany,Deezer,EDM,415,13,Ed Sheeran,Premium,Afternoon,55.77,13.08
+U6558,23,South Korea,Amazon Music,Country,537,7,BTS,Free,Night,30.75,70.45
+U6559,24,Australia,Tidal,R&B,263,47,Bad Bunny,Premium,Afternoon,72.11,40.64
+U6560,20,Australia,YouTube,Rock,600,274,Billie Eilish,Premium,Night,80.01,34.42
+U6561,15,South Korea,Tidal,Classical,600,134,BTS,Premium,Morning,83.4,47.99
+U6562,20,South Korea,Spotify,Hip-Hop,178,299,BTS,Premium,Night,84.63,9.39
+U6563,16,Germany,Tidal,Classical,426,410,Bad Bunny,Free,Afternoon,82.44,53.27
+U6564,24,India,Tidal,Pop,367,14,Adele,Premium,Morning,61.12,75.87
+U6565,17,Brazil,Amazon Music,R&B,410,264,Dua Lipa,Free,Night,37.41,55.67
+U6566,17,USA,Deezer,Country,395,370,Post Malone,Premium,Afternoon,84.04,39.84
+U6567,17,India,YouTube,Classical,512,213,Taylor Swift,Free,Morning,19.82,77.06
+U6568,22,Germany,Deezer,Metal,424,463,The Weeknd,Premium,Morning,23.52,56.63
+U6569,21,Japan,Deezer,EDM,348,332,Taylor Swift,Free,Night,44.71,9.27
+U6570,25,UK,Spotify,Metal,419,18,The Weeknd,Free,Afternoon,32.7,55.25
+U6571,19,UK,Spotify,Rock,484,271,Bad Bunny,Free,Night,59.26,9.48
+U6572,18,Australia,Deezer,R&B,323,192,Taylor Swift,Free,Night,82.42,28.04
+U6573,15,India,Spotify,Pop,279,66,Adele,Premium,Morning,49.29,51.17
+U6574,15,Brazil,Spotify,Hip-Hop,600,476,Bad Bunny,Premium,Morning,54.31,21.17
+U6575,19,India,Amazon Music,Rock,374,112,Bad Bunny,Premium,Afternoon,43.86,7.86
+U6576,25,Germany,Amazon Music,Pop,422,42,Adele,Premium,Night,66.6,51.34
+U6577,20,USA,Apple Music,Jazz,397,112,Dua Lipa,Free,Afternoon,18.07,26.44
+U6578,24,Australia,YouTube,Metal,487,412,Bad Bunny,Premium,Night,13.91,44.97
+U6579,16,UK,YouTube,Country,600,300,Drake,Free,Night,61.31,24.58
+U6580,16,UK,Amazon Music,Pop,490,410,The Weeknd,Premium,Night,52.79,56.48
+U6581,24,USA,Apple Music,Country,291,231,Billie Eilish,Free,Night,42.6,72.17
+U6582,16,Australia,Spotify,Pop,304,59,Adele,Free,Night,36.73,11.49
+U6583,15,Australia,Tidal,Rock,397,194,Billie Eilish,Free,Morning,14.16,63.97
+U6584,19,South Korea,YouTube,Metal,410,100,BTS,Premium,Night,64.44,16.71
+U6585,25,South Korea,Spotify,Pop,271,279,Dua Lipa,Premium,Afternoon,43.72,29.7
+U6586,22,Germany,Deezer,Pop,513,135,Dua Lipa,Premium,Morning,45.63,31.8
+U6587,16,Germany,Apple Music,Pop,332,486,Drake,Free,Night,81.47,20.47
+U6588,24,Australia,Spotify,Rock,577,189,The Weeknd,Free,Morning,69.0,10.64
+U6589,24,UK,Apple Music,Classical,600,158,Post Malone,Premium,Morning,27.57,62.63
+U6590,23,South Korea,Tidal,Pop,411,493,Dua Lipa,Premium,Afternoon,62.57,64.51
+U6591,24,South Korea,Amazon Music,Pop,477,261,The Weeknd,Free,Morning,20.6,79.75
+U6592,17,India,Amazon Music,Rock,318,86,Post Malone,Premium,Morning,25.54,75.09
+U6593,25,Australia,Amazon Music,Hip-Hop,494,241,Billie Eilish,Free,Afternoon,67.13,37.59
+U6594,18,France,Apple Music,Jazz,388,128,Drake,Premium,Afternoon,20.09,15.0
+U6595,23,India,YouTube,Reggae,332,359,Taylor Swift,Premium,Afternoon,32.43,5.8
+U6596,21,Germany,Amazon Music,Classical,408,287,Post Malone,Premium,Morning,81.84,44.86
+U6597,23,South Korea,Spotify,Metal,391,366,The Weeknd,Free,Morning,69.06,69.53
+U6598,21,Germany,Spotify,Rock,404,471,Billie Eilish,Premium,Afternoon,84.35,25.09
+U6599,22,Australia,Spotify,Metal,525,365,BTS,Free,Night,80.54,19.92
+U6600,21,South Korea,YouTube,Hip-Hop,360,171,Taylor Swift,Free,Afternoon,35.02,37.92
+U6601,23,Germany,Apple Music,Pop,600,101,The Weeknd,Premium,Afternoon,60.59,72.01
+U6602,23,Japan,Tidal,R&B,309,265,Dua Lipa,Free,Afternoon,40.3,38.87
+U6603,16,UK,YouTube,Pop,588,225,BTS,Free,Afternoon,65.77,59.2
+U6604,24,India,Amazon Music,Country,338,157,Ed Sheeran,Premium,Morning,37.89,39.68
+U6605,20,South Korea,Tidal,Jazz,435,406,BTS,Free,Morning,10.13,32.97
+U6606,18,USA,YouTube,Reggae,388,455,Drake,Free,Afternoon,17.53,38.06
+U6607,20,South Korea,Amazon Music,EDM,402,191,Taylor Swift,Free,Night,71.68,62.62
+U6608,25,France,Amazon Music,Rock,511,341,The Weeknd,Premium,Afternoon,16.74,61.57
+U6609,24,Australia,Tidal,Jazz,577,493,Drake,Free,Night,57.96,37.38
+U6610,24,Brazil,Deezer,Hip-Hop,548,6,Billie Eilish,Free,Morning,78.62,25.07
+U6611,20,India,Deezer,Rock,397,183,Billie Eilish,Premium,Morning,69.29,15.43
+U6612,23,Japan,Amazon Music,R&B,453,369,Drake,Free,Morning,43.08,5.1
+U6613,19,France,Deezer,Reggae,361,249,Ed Sheeran,Free,Afternoon,26.7,13.49
+U6614,22,South Korea,Amazon Music,Jazz,341,396,Taylor Swift,Premium,Afternoon,83.8,17.35
+U6615,22,UK,Spotify,Pop,326,238,BTS,Premium,Afternoon,55.31,56.74
+U6616,17,Canada,Spotify,Rock,393,33,Billie Eilish,Free,Afternoon,42.44,66.34
+U6617,17,Canada,Deezer,R&B,459,217,Adele,Premium,Night,85.36,60.26
+U6618,15,Japan,Apple Music,Pop,253,203,Taylor Swift,Free,Night,27.21,59.24
+U6619,16,USA,Tidal,EDM,431,423,Post Malone,Free,Morning,45.39,79.56
+U6620,19,Canada,Tidal,Hip-Hop,579,74,Drake,Premium,Afternoon,18.71,77.19
+U6621,20,France,Tidal,Pop,542,78,Taylor Swift,Free,Afternoon,20.01,25.16
+U6622,16,UK,Deezer,Rock,379,71,Dua Lipa,Free,Morning,41.9,15.88
+U6623,19,Canada,Apple Music,Hip-Hop,302,284,The Weeknd,Free,Morning,65.97,16.5
+U6624,21,UK,Deezer,R&B,479,498,Adele,Premium,Night,37.12,72.16
+U6625,17,USA,Spotify,Hip-Hop,215,310,The Weeknd,Free,Afternoon,65.17,12.67
+U6626,18,USA,YouTube,Jazz,540,409,Adele,Premium,Night,74.41,30.51
+U6627,19,France,Tidal,Hip-Hop,415,426,Bad Bunny,Free,Afternoon,80.2,44.77
+U6628,20,Brazil,YouTube,Country,600,301,BTS,Premium,Night,13.6,51.0
+U6629,19,India,Tidal,Pop,271,305,Post Malone,Premium,Morning,71.9,49.67
+U6630,23,South Korea,YouTube,Rock,522,122,Drake,Premium,Afternoon,21.79,63.97
+U6631,18,UK,Amazon Music,EDM,425,481,Adele,Free,Afternoon,65.86,47.87
+U6632,19,India,Amazon Music,Hip-Hop,404,394,Billie Eilish,Premium,Morning,39.74,68.82
+U6633,19,Japan,Deezer,Rock,305,437,Ed Sheeran,Free,Afternoon,66.62,11.35
+U6634,17,India,Spotify,Metal,492,492,Adele,Premium,Morning,27.12,69.41
+U6635,22,Japan,Amazon Music,Country,499,175,Post Malone,Premium,Morning,61.6,49.24
+U6636,17,Brazil,Deezer,Hip-Hop,600,72,Post Malone,Free,Night,20.06,21.72
+U6637,18,UK,YouTube,Pop,531,430,Taylor Swift,Premium,Night,23.59,78.32
+U6638,23,UK,Tidal,Jazz,379,237,Drake,Free,Night,59.16,75.47
+U6639,25,UK,Apple Music,R&B,340,480,Taylor Swift,Free,Night,36.95,68.42
+U6640,22,UK,Spotify,Hip-Hop,305,348,Taylor Swift,Free,Morning,66.3,73.36
+U6641,25,UK,Deezer,Classical,575,129,Billie Eilish,Free,Morning,64.81,33.66
+U6642,24,UK,Spotify,Rock,361,178,Dua Lipa,Premium,Afternoon,59.73,22.08
+U6643,20,Brazil,Spotify,R&B,576,306,Post Malone,Premium,Afternoon,68.44,18.72
+U6644,23,India,Amazon Music,EDM,485,198,Bad Bunny,Free,Night,73.51,70.52
+U6645,18,Brazil,Tidal,EDM,466,141,Billie Eilish,Free,Night,82.91,66.99
+U6646,20,Canada,Apple Music,Hip-Hop,406,105,Billie Eilish,Free,Morning,16.46,78.56
+U6647,20,USA,Apple Music,Jazz,498,325,Adele,Premium,Afternoon,55.73,68.61
+U6648,25,France,Apple Music,Pop,434,18,The Weeknd,Premium,Night,69.9,52.42
+U6649,24,Germany,Apple Music,Classical,400,47,BTS,Premium,Afternoon,27.37,15.67
+U6650,20,India,Apple Music,Classical,501,22,The Weeknd,Free,Night,31.1,17.36
+U6651,22,Australia,Spotify,Jazz,421,368,BTS,Premium,Morning,31.37,40.52
+U6652,17,Germany,Tidal,Pop,359,15,Drake,Free,Afternoon,55.79,62.58
+U6653,23,India,YouTube,Hip-Hop,492,210,Adele,Free,Afternoon,39.3,17.99
+U6654,21,Japan,Deezer,Rock,429,61,Bad Bunny,Premium,Night,63.29,73.65
+U6655,20,USA,Deezer,R&B,481,294,Drake,Free,Morning,58.82,56.28
+U6656,23,India,Spotify,Country,392,18,The Weeknd,Free,Night,62.57,28.42
+U6657,21,France,Spotify,EDM,320,13,Taylor Swift,Free,Morning,30.2,71.42
+U6658,15,Canada,Amazon Music,Metal,600,206,Adele,Premium,Afternoon,71.39,49.89
+U6659,18,USA,Spotify,Hip-Hop,582,348,Dua Lipa,Premium,Morning,63.12,59.98
+U6660,16,Germany,Tidal,EDM,519,55,Ed Sheeran,Free,Afternoon,20.47,33.9
+U6661,23,USA,Deezer,Pop,398,248,BTS,Premium,Afternoon,26.03,34.51
+U6662,15,Germany,Apple Music,Jazz,406,406,Drake,Free,Night,34.09,5.95
+U6663,17,South Korea,YouTube,Pop,566,313,BTS,Premium,Afternoon,84.88,45.34
+U6664,21,Germany,Amazon Music,Hip-Hop,401,376,Taylor Swift,Free,Morning,36.12,62.05
+U6665,22,UK,YouTube,Classical,375,158,Ed Sheeran,Premium,Morning,11.61,77.65
+U6666,20,India,Deezer,Rock,600,472,Bad Bunny,Free,Night,21.35,71.91
+U6667,24,Australia,Spotify,Pop,430,73,Ed Sheeran,Premium,Night,12.59,11.52
+U6668,25,USA,Spotify,Pop,600,303,Billie Eilish,Free,Morning,42.24,78.53
+U6669,16,Canada,Spotify,Rock,302,218,BTS,Premium,Morning,73.77,16.21
+U6670,25,Canada,YouTube,Hip-Hop,484,16,Drake,Premium,Night,46.04,8.08
+U6671,21,France,Amazon Music,Hip-Hop,600,472,Bad Bunny,Free,Morning,77.11,61.16
+U6672,21,UK,Apple Music,R&B,438,352,Billie Eilish,Free,Afternoon,13.82,72.93
+U6673,16,South Korea,Amazon Music,Hip-Hop,410,114,Billie Eilish,Free,Afternoon,47.58,76.22
+U6674,21,France,YouTube,R&B,324,27,The Weeknd,Free,Afternoon,72.96,66.86
+U6675,22,Brazil,Deezer,EDM,538,338,Billie Eilish,Premium,Afternoon,63.98,20.37
+U6676,21,Canada,Amazon Music,Hip-Hop,362,273,BTS,Free,Afternoon,78.22,16.55
+U6677,15,Australia,YouTube,Pop,426,25,BTS,Premium,Night,31.92,9.42
+U6678,20,Australia,Amazon Music,Hip-Hop,318,494,Billie Eilish,Free,Morning,50.07,48.64
+U6679,25,Germany,Tidal,Pop,583,360,The Weeknd,Free,Night,64.15,41.54
+U6680,22,Australia,Deezer,Hip-Hop,545,232,Ed Sheeran,Free,Night,23.49,13.2
+U6681,16,Germany,Spotify,Country,432,120,Adele,Premium,Afternoon,75.26,39.86
+U6682,25,India,YouTube,Metal,325,136,The Weeknd,Free,Afternoon,34.93,47.54
+U6683,25,Japan,YouTube,EDM,581,226,Dua Lipa,Free,Night,17.48,59.21
+U6684,16,Canada,Amazon Music,Rock,400,29,BTS,Free,Afternoon,71.25,36.06
+U6685,23,France,YouTube,Rock,330,184,Bad Bunny,Free,Morning,66.4,28.87
+U6686,19,India,Spotify,Metal,268,109,Taylor Swift,Free,Night,80.69,54.92
+U6687,21,UK,Deezer,Hip-Hop,374,57,Drake,Premium,Night,81.36,56.31
+U6688,19,Japan,Spotify,Hip-Hop,297,63,Billie Eilish,Premium,Afternoon,32.29,25.28
+U6689,23,USA,Deezer,Hip-Hop,376,173,Bad Bunny,Free,Afternoon,61.31,6.49
+U6690,25,Japan,YouTube,Pop,506,192,Bad Bunny,Premium,Afternoon,89.92,75.92
+U6691,23,Canada,Amazon Music,EDM,399,176,Ed Sheeran,Premium,Morning,29.52,61.64
+U6692,25,Canada,Apple Music,Metal,469,345,BTS,Premium,Night,47.84,20.08
+U6693,25,Germany,Deezer,Country,366,262,Billie Eilish,Premium,Morning,82.81,47.42
+U6694,15,India,Amazon Music,Pop,441,97,Bad Bunny,Free,Night,18.26,49.62
+U6695,17,Germany,Tidal,Rock,600,487,Billie Eilish,Premium,Morning,84.25,14.45
+U6696,22,Australia,Tidal,EDM,402,366,Adele,Premium,Morning,49.06,19.37
+U6697,21,USA,Spotify,Rock,472,236,Post Malone,Free,Afternoon,81.44,76.74
+U6698,15,France,Spotify,Rock,286,25,Ed Sheeran,Free,Afternoon,59.71,43.1
+U6699,16,Australia,YouTube,Pop,579,458,Post Malone,Premium,Morning,63.71,19.36
+U6700,20,France,Amazon Music,Metal,390,373,Adele,Premium,Afternoon,71.84,64.81
+U6701,21,France,YouTube,Reggae,535,231,Taylor Swift,Free,Morning,15.39,40.29
+U6702,16,India,Deezer,R&B,423,81,The Weeknd,Premium,Night,60.22,52.87
+U6703,16,Germany,YouTube,R&B,493,54,BTS,Premium,Morning,83.91,27.31
+U6704,16,Australia,Deezer,Rock,499,145,Bad Bunny,Premium,Afternoon,86.48,9.34
+U6705,21,Canada,Spotify,EDM,392,116,BTS,Free,Afternoon,87.46,17.37
+U6706,15,France,YouTube,Pop,539,105,The Weeknd,Free,Night,61.67,77.97
+U6707,21,USA,Deezer,R&B,363,204,Post Malone,Premium,Afternoon,60.66,51.76
+U6708,20,UK,Amazon Music,Pop,509,24,Taylor Swift,Premium,Afternoon,54.2,67.32
+U6709,20,Australia,Spotify,Metal,398,163,Billie Eilish,Premium,Night,58.61,6.61
+U6710,22,France,Deezer,EDM,468,436,Taylor Swift,Free,Afternoon,58.97,62.4
+U6711,20,Australia,Apple Music,EDM,391,433,Adele,Free,Afternoon,13.41,41.37
+U6712,23,South Korea,YouTube,EDM,440,5,Ed Sheeran,Free,Morning,17.13,54.89
+U6713,23,France,Amazon Music,Reggae,333,340,Ed Sheeran,Free,Afternoon,59.55,31.86
+U6714,25,Brazil,Apple Music,Hip-Hop,459,496,BTS,Premium,Morning,35.15,51.56
+U6715,23,Australia,YouTube,Pop,439,290,Billie Eilish,Free,Morning,34.12,7.67
+U6716,20,Japan,Deezer,Hip-Hop,384,196,Dua Lipa,Free,Morning,25.49,8.42
+U6717,20,UK,Spotify,R&B,430,246,Dua Lipa,Premium,Afternoon,74.08,64.9
+U6718,17,France,Tidal,Reggae,448,107,BTS,Premium,Afternoon,87.14,14.33
+U6719,21,UK,YouTube,Hip-Hop,376,199,Bad Bunny,Premium,Morning,60.22,6.05
+U6720,16,Canada,Apple Music,Country,423,469,Bad Bunny,Premium,Afternoon,85.63,73.43
+U6721,25,Australia,YouTube,Hip-Hop,339,307,The Weeknd,Premium,Night,80.7,24.91
+U6722,24,India,Spotify,R&B,600,216,BTS,Premium,Night,27.45,48.67
+U6723,16,India,Amazon Music,Pop,536,63,Adele,Premium,Morning,22.3,67.91
+U6724,23,Canada,Deezer,Rock,461,454,Bad Bunny,Free,Morning,26.94,60.94
+U6725,16,India,Deezer,R&B,546,82,Adele,Free,Afternoon,17.71,8.5
+U6726,22,Brazil,Amazon Music,Rock,247,361,Dua Lipa,Premium,Night,56.63,47.07
+U6727,15,South Korea,Tidal,Hip-Hop,192,152,Taylor Swift,Premium,Night,32.62,45.63
+U6728,20,India,YouTube,Metal,397,140,Bad Bunny,Free,Morning,83.03,31.25
+U6729,22,USA,YouTube,Reggae,304,86,Ed Sheeran,Free,Night,59.07,61.51
+U6730,23,USA,Apple Music,Rock,413,188,BTS,Free,Afternoon,38.78,77.29
+U6731,19,Australia,Tidal,R&B,455,339,Ed Sheeran,Premium,Morning,88.76,16.04
+U6732,25,Canada,Apple Music,Classical,522,209,Adele,Free,Night,86.25,15.89
+U6733,23,Japan,YouTube,Hip-Hop,327,13,The Weeknd,Free,Afternoon,72.29,60.1
+U6734,17,Brazil,Amazon Music,Metal,473,133,Billie Eilish,Free,Afternoon,73.33,39.08
+U6735,22,Brazil,Amazon Music,Hip-Hop,436,81,Post Malone,Premium,Afternoon,88.17,64.63
+U6736,23,South Korea,Deezer,Classical,468,201,Bad Bunny,Free,Morning,58.04,15.58
+U6737,18,France,Apple Music,Pop,386,452,BTS,Free,Morning,80.4,7.99
+U6738,23,USA,Deezer,Hip-Hop,566,482,The Weeknd,Premium,Night,15.2,57.34
+U6739,24,Japan,Tidal,Rock,425,499,The Weeknd,Free,Afternoon,54.33,79.59
+U6740,23,Australia,Spotify,Rock,600,57,The Weeknd,Free,Morning,50.21,12.11
+U6741,23,Australia,Amazon Music,Metal,360,244,Ed Sheeran,Free,Night,13.04,69.82
+U6742,21,USA,Apple Music,Reggae,506,23,BTS,Free,Night,16.97,33.89
+U6743,17,Brazil,YouTube,Pop,429,248,Taylor Swift,Premium,Afternoon,11.77,6.26
+U6744,23,India,Tidal,Hip-Hop,404,289,The Weeknd,Free,Morning,33.53,43.25
+U6745,19,USA,Tidal,EDM,495,387,The Weeknd,Premium,Afternoon,14.3,25.91
+U6746,20,India,YouTube,Rock,407,169,Bad Bunny,Premium,Night,43.86,57.0
+U6747,18,Japan,Deezer,Rock,182,19,BTS,Free,Night,75.02,26.58
+U6748,18,Germany,Apple Music,Metal,150,228,Post Malone,Premium,Night,59.11,41.12
+U6749,16,South Korea,Tidal,Classical,556,214,Adele,Free,Night,63.9,20.04
+U6750,25,South Korea,Apple Music,Pop,552,313,Drake,Premium,Night,12.54,67.1
+U6751,16,India,Deezer,Rock,600,50,BTS,Free,Night,77.16,74.4
+U6752,15,Germany,Tidal,R&B,433,307,BTS,Free,Night,21.71,35.25
+U6753,25,South Korea,Deezer,Rock,312,201,Post Malone,Premium,Night,34.22,38.66
+U6754,21,Australia,Tidal,Pop,395,370,Ed Sheeran,Premium,Morning,51.35,78.69
+U6755,19,Germany,YouTube,EDM,436,492,The Weeknd,Premium,Morning,84.39,15.66
+U6756,23,Germany,Deezer,EDM,339,114,Taylor Swift,Free,Afternoon,89.84,65.64
+U6757,19,Germany,Amazon Music,Hip-Hop,592,377,Post Malone,Premium,Morning,72.61,47.54
+U6758,16,Brazil,Amazon Music,Jazz,600,64,Billie Eilish,Free,Afternoon,68.34,71.05
+U6759,23,UK,Tidal,EDM,480,493,Bad Bunny,Premium,Afternoon,52.22,26.93
+U6760,16,UK,Tidal,R&B,434,241,Post Malone,Premium,Night,63.25,27.21
+U6761,21,UK,Tidal,Rock,312,374,Post Malone,Free,Afternoon,21.57,29.43
+U6762,25,India,Deezer,Metal,582,389,Post Malone,Free,Night,31.55,6.25
+U6763,25,USA,Tidal,Pop,442,305,Bad Bunny,Free,Afternoon,88.76,17.74
+U6764,18,Brazil,Deezer,Pop,408,193,Billie Eilish,Free,Night,88.36,79.58
+U6765,23,Canada,Amazon Music,Hip-Hop,481,378,Bad Bunny,Premium,Morning,35.85,23.67
+U6766,21,India,Deezer,EDM,379,239,Bad Bunny,Free,Morning,29.3,6.49
+U6767,20,Canada,Deezer,Hip-Hop,449,330,The Weeknd,Premium,Night,28.37,25.89
+U6768,16,Germany,YouTube,Classical,298,307,Adele,Premium,Afternoon,48.79,35.63
+U6769,19,France,Amazon Music,Hip-Hop,538,233,Dua Lipa,Free,Morning,27.91,46.08
+U6770,22,Germany,Deezer,Pop,425,59,Billie Eilish,Free,Afternoon,61.88,10.14
+U6771,25,UK,Deezer,EDM,545,147,Dua Lipa,Premium,Night,16.0,64.27
+U6772,15,Canada,YouTube,Classical,416,469,Adele,Free,Afternoon,18.31,66.9
+U6773,22,UK,Tidal,Metal,422,261,Bad Bunny,Free,Night,32.17,20.98
+U6774,24,Australia,YouTube,Jazz,320,319,Dua Lipa,Premium,Afternoon,72.19,64.87
+U6775,25,France,Apple Music,Rock,507,130,BTS,Free,Morning,35.87,32.1
+U6776,19,Japan,YouTube,Jazz,352,353,Bad Bunny,Free,Afternoon,47.67,36.73
+U6777,16,Australia,Tidal,R&B,389,244,Billie Eilish,Free,Night,62.53,75.22
+U6778,17,France,Spotify,Hip-Hop,435,110,BTS,Premium,Night,73.08,71.88
+U6779,24,India,Tidal,Rock,447,74,Adele,Premium,Night,34.58,33.13
+U6780,24,Japan,Deezer,Classical,273,198,BTS,Premium,Night,68.48,41.6
+U6781,22,India,Tidal,EDM,413,283,Drake,Premium,Afternoon,32.9,26.49
+U6782,16,France,Apple Music,R&B,511,141,Bad Bunny,Premium,Morning,61.56,43.65
+U6783,16,Japan,Apple Music,Rock,399,123,Adele,Premium,Night,46.08,56.14
+U6784,20,UK,Amazon Music,Rock,414,135,Post Malone,Free,Afternoon,84.12,11.95
+U6785,21,UK,Amazon Music,Pop,450,147,Adele,Premium,Afternoon,88.56,73.98
+U6786,15,Germany,Amazon Music,R&B,423,370,Bad Bunny,Free,Night,71.93,58.91
+U6787,22,Australia,Amazon Music,Metal,337,250,Post Malone,Premium,Morning,83.23,12.26
+U6788,20,Germany,Amazon Music,Pop,432,235,Billie Eilish,Premium,Morning,20.94,70.17
+U6789,15,Germany,Apple Music,EDM,529,82,The Weeknd,Free,Night,62.36,60.77
+U6790,16,UK,Spotify,Pop,335,273,BTS,Premium,Night,25.88,28.48
+U6791,19,UK,Tidal,Pop,399,482,Drake,Premium,Afternoon,32.17,44.1
+U6792,22,Australia,YouTube,Reggae,304,373,Dua Lipa,Premium,Night,51.83,69.5
+U6793,24,Australia,Apple Music,Rock,524,224,Taylor Swift,Free,Afternoon,69.36,77.6
+U6794,19,Germany,YouTube,EDM,426,154,Post Malone,Premium,Morning,67.72,26.08
+U6795,18,India,Deezer,Hip-Hop,354,177,Ed Sheeran,Premium,Night,79.55,53.79
+U6796,25,Australia,Apple Music,Reggae,444,14,Ed Sheeran,Free,Afternoon,54.75,69.51
+U6797,20,France,Amazon Music,Hip-Hop,321,15,Dua Lipa,Free,Morning,84.1,79.1
+U6798,18,Brazil,Amazon Music,Jazz,337,389,Billie Eilish,Premium,Morning,81.02,10.3
+U6799,19,USA,YouTube,Hip-Hop,296,422,Taylor Swift,Free,Afternoon,77.92,42.77
+U6800,15,Canada,Tidal,Pop,334,485,Drake,Free,Afternoon,28.37,70.52
+U6801,18,Australia,YouTube,R&B,564,313,Billie Eilish,Premium,Afternoon,52.52,5.24
+U6802,20,Canada,YouTube,Pop,365,465,The Weeknd,Premium,Night,68.9,37.79
+U6803,25,Australia,Apple Music,R&B,479,209,Ed Sheeran,Free,Night,88.08,48.81
+U6804,23,Germany,Deezer,Hip-Hop,356,128,Bad Bunny,Free,Morning,10.95,44.48
+U6805,23,Australia,Tidal,Jazz,507,123,Dua Lipa,Free,Morning,36.18,59.95
+U6806,20,Australia,YouTube,Classical,338,119,Taylor Swift,Premium,Morning,37.4,9.91
+U6807,16,Germany,Apple Music,Jazz,439,373,BTS,Premium,Morning,33.09,63.9
+U6808,19,Japan,YouTube,Pop,440,5,Bad Bunny,Free,Afternoon,75.39,26.23
+U6809,25,France,YouTube,Jazz,600,473,Bad Bunny,Premium,Afternoon,13.62,66.81
+U6810,15,Brazil,Spotify,Reggae,495,388,Taylor Swift,Premium,Morning,38.76,36.46
+U6811,24,UK,Amazon Music,Hip-Hop,379,191,BTS,Free,Night,66.93,8.22
+U6812,22,France,Deezer,Hip-Hop,500,351,Ed Sheeran,Premium,Afternoon,42.55,77.28
+U6813,18,Australia,Apple Music,Classical,600,68,Adele,Free,Morning,21.54,63.53
+U6814,23,UK,Amazon Music,Hip-Hop,280,216,Billie Eilish,Premium,Afternoon,58.87,31.08
+U6815,24,USA,Tidal,R&B,355,55,Taylor Swift,Free,Morning,51.81,25.25
+U6816,15,Canada,YouTube,Jazz,412,57,Taylor Swift,Premium,Morning,88.54,49.17
+U6817,16,South Korea,Apple Music,Pop,395,4,Post Malone,Premium,Night,69.88,79.04
+U6818,22,Australia,YouTube,Rock,403,398,Billie Eilish,Premium,Night,88.88,26.76
+U6819,25,Japan,Amazon Music,Rock,311,372,Drake,Premium,Morning,24.92,76.11
+U6820,15,Japan,Amazon Music,Hip-Hop,568,447,Adele,Premium,Morning,70.92,29.78
+U6821,22,Germany,Spotify,Metal,300,491,Dua Lipa,Free,Night,54.13,57.8
+U6822,16,India,Apple Music,Hip-Hop,416,483,Bad Bunny,Free,Afternoon,67.0,33.63
+U6823,22,Canada,Tidal,EDM,534,497,Ed Sheeran,Premium,Afternoon,47.41,11.38
+U6824,21,UK,Amazon Music,Metal,432,8,Dua Lipa,Free,Night,27.0,75.2
+U6825,15,India,Amazon Music,Hip-Hop,342,393,The Weeknd,Premium,Afternoon,13.68,17.29
+U6826,22,Germany,Tidal,Metal,307,362,BTS,Premium,Morning,77.06,75.84
+U6827,24,Australia,Spotify,Pop,413,82,Post Malone,Premium,Night,75.18,12.75
+U6828,24,South Korea,Tidal,Rock,363,69,Taylor Swift,Free,Morning,23.02,25.02
+U6829,15,France,YouTube,Pop,454,489,Post Malone,Free,Afternoon,61.62,74.06
+U6830,17,Canada,Deezer,R&B,302,442,Dua Lipa,Free,Afternoon,69.02,54.38
+U6831,17,USA,Tidal,Classical,512,164,Billie Eilish,Premium,Night,54.61,19.21
+U6832,19,Australia,Spotify,Metal,446,38,Adele,Premium,Afternoon,35.39,49.4
+U6833,16,USA,Deezer,Reggae,453,167,Taylor Swift,Premium,Morning,80.47,18.53
+U6834,24,Japan,Deezer,R&B,572,3,BTS,Free,Night,61.4,70.57
+U6835,23,Australia,Apple Music,Classical,393,344,Drake,Free,Morning,67.62,8.74
+U6836,23,Brazil,Apple Music,Rock,366,191,Post Malone,Free,Morning,62.17,44.73
+U6837,17,Japan,Tidal,Country,383,25,Dua Lipa,Free,Afternoon,67.7,9.76
+U6838,15,USA,Deezer,R&B,417,490,Drake,Premium,Morning,21.62,57.12
+U6839,25,USA,Spotify,Metal,426,413,Adele,Free,Afternoon,83.8,75.18
+U6840,18,Brazil,Spotify,Hip-Hop,356,453,The Weeknd,Premium,Morning,32.88,67.32
+U6841,22,South Korea,Apple Music,Rock,243,499,The Weeknd,Free,Morning,76.92,32.88
+U6842,25,Japan,Amazon Music,Jazz,382,8,The Weeknd,Premium,Morning,81.46,22.77
+U6843,15,Canada,Tidal,Hip-Hop,469,388,The Weeknd,Premium,Night,62.1,14.08
+U6844,15,Brazil,Apple Music,Hip-Hop,448,394,Taylor Swift,Free,Afternoon,57.87,70.51
+U6845,15,India,Tidal,Reggae,549,391,Ed Sheeran,Premium,Afternoon,18.74,11.08
+U6846,16,Canada,Tidal,EDM,600,133,Drake,Free,Afternoon,44.9,52.16
+U6847,15,Germany,Spotify,Hip-Hop,507,196,Drake,Free,Morning,58.93,32.54
+U6848,24,Germany,Amazon Music,EDM,566,465,Ed Sheeran,Free,Night,16.57,79.67
+U6849,21,India,Tidal,EDM,508,33,Bad Bunny,Premium,Afternoon,18.93,43.16
+U6850,25,Germany,Deezer,R&B,597,321,Post Malone,Premium,Afternoon,89.47,46.15
+U6851,23,France,Amazon Music,Country,600,397,Adele,Free,Afternoon,36.59,73.83
+U6852,25,Germany,Deezer,Reggae,525,400,Dua Lipa,Free,Afternoon,37.99,77.71
+U6853,17,India,Spotify,R&B,502,299,Taylor Swift,Premium,Morning,30.13,48.77
+U6854,18,France,YouTube,Jazz,416,384,Drake,Premium,Morning,61.68,64.71
+U6855,24,UK,Amazon Music,EDM,431,455,BTS,Free,Night,47.85,52.6
+U6856,17,Japan,YouTube,Metal,403,383,Drake,Free,Morning,73.23,37.05
+U6857,15,USA,YouTube,Hip-Hop,494,58,Post Malone,Premium,Night,51.0,9.3
+U6858,22,Germany,YouTube,Pop,367,123,Drake,Premium,Afternoon,11.25,58.82
+U6859,23,Brazil,Spotify,Reggae,417,153,BTS,Premium,Morning,48.62,57.51
+U6860,25,France,Amazon Music,Metal,211,172,Ed Sheeran,Free,Afternoon,14.43,13.75
+U6861,25,India,Amazon Music,Hip-Hop,599,181,Ed Sheeran,Premium,Morning,76.14,22.25
+U6862,16,Japan,Amazon Music,R&B,414,110,Post Malone,Free,Morning,19.11,59.9
+U6863,23,USA,Deezer,Rock,478,342,Adele,Premium,Afternoon,27.37,16.23
+U6864,24,Germany,Apple Music,EDM,573,56,Post Malone,Premium,Afternoon,46.8,56.81
+U6865,22,India,Amazon Music,Hip-Hop,464,394,Bad Bunny,Free,Night,25.63,58.84
+U6866,24,Canada,Spotify,Pop,572,330,Post Malone,Free,Morning,53.14,31.5
+U6867,24,Australia,Apple Music,Rock,317,481,BTS,Premium,Afternoon,46.86,24.36
+U6868,19,UK,Apple Music,EDM,600,4,Bad Bunny,Free,Morning,86.19,32.97
+U6869,15,Germany,Spotify,Rock,538,148,Post Malone,Premium,Night,17.09,31.94
+U6870,20,France,Spotify,Hip-Hop,455,450,BTS,Free,Morning,56.14,50.52
+U6871,17,Australia,YouTube,Country,570,247,The Weeknd,Free,Night,67.63,60.78
+U6872,16,South Korea,Spotify,R&B,324,281,Post Malone,Premium,Night,20.23,69.62
+U6873,16,Brazil,Deezer,Country,408,15,Bad Bunny,Premium,Night,60.92,7.25
+U6874,22,Canada,Spotify,Pop,572,382,BTS,Free,Afternoon,79.13,59.48
+U6875,20,Brazil,Tidal,R&B,258,127,The Weeknd,Free,Afternoon,73.0,28.56
+U6876,20,Brazil,Apple Music,Metal,488,482,Drake,Premium,Afternoon,84.81,67.89
+U6877,23,Brazil,Deezer,EDM,486,188,Bad Bunny,Free,Morning,67.65,10.68
+U6878,21,USA,Amazon Music,Hip-Hop,600,95,Taylor Swift,Free,Night,41.53,46.33
+U6879,21,South Korea,Tidal,Hip-Hop,285,297,Drake,Premium,Night,83.63,46.15
+U6880,15,USA,Tidal,Hip-Hop,588,239,Dua Lipa,Premium,Morning,28.04,29.49
+U6881,24,India,Apple Music,EDM,382,236,Dua Lipa,Free,Morning,56.7,77.76
+U6882,19,France,Apple Music,EDM,393,475,Post Malone,Free,Afternoon,71.25,13.02
+U6883,16,France,Deezer,Hip-Hop,319,183,BTS,Free,Night,79.78,15.23
+U6884,23,India,Tidal,R&B,332,199,Drake,Premium,Night,83.32,53.31
+U6885,23,Australia,Spotify,Pop,473,313,BTS,Free,Morning,16.82,43.57
+U6886,15,India,Apple Music,EDM,329,86,Billie Eilish,Premium,Morning,68.08,24.83
+U6887,17,India,Deezer,R&B,505,415,Taylor Swift,Premium,Night,26.34,27.82
+U6888,15,Australia,Amazon Music,Hip-Hop,372,115,Ed Sheeran,Free,Afternoon,72.33,16.78
+U6889,17,Canada,Deezer,Hip-Hop,320,121,Dua Lipa,Premium,Night,66.05,70.07
+U6890,16,Australia,Spotify,Hip-Hop,385,6,Taylor Swift,Free,Afternoon,24.52,47.71
+U6891,22,Brazil,YouTube,Pop,467,172,Adele,Free,Morning,76.62,23.36
+U6892,20,India,Tidal,Rock,409,292,Bad Bunny,Premium,Morning,46.95,34.5
+U6893,25,Germany,Deezer,Pop,438,353,Ed Sheeran,Premium,Morning,53.51,72.99
+U6894,23,South Korea,Amazon Music,Hip-Hop,501,450,Taylor Swift,Premium,Afternoon,87.7,71.5
+U6895,21,India,Spotify,Reggae,538,389,BTS,Premium,Night,62.53,10.18
+U6896,20,UK,Tidal,Country,406,161,Drake,Free,Morning,57.09,54.05
+U6897,15,France,Apple Music,Hip-Hop,336,413,Taylor Swift,Premium,Night,11.36,16.47
+U6898,15,Japan,Amazon Music,EDM,442,98,Billie Eilish,Premium,Morning,25.95,20.81
+U6899,21,India,Apple Music,Rock,480,105,Taylor Swift,Premium,Night,12.14,69.81
+U6900,15,USA,Apple Music,Metal,296,180,Dua Lipa,Free,Night,36.67,72.13
+U6901,15,France,Tidal,Classical,350,270,Billie Eilish,Premium,Night,37.57,11.2
+U6902,17,Germany,Tidal,Pop,367,102,Bad Bunny,Free,Afternoon,52.43,70.54
+U6903,24,France,Spotify,Pop,415,451,Adele,Free,Night,65.18,59.63
+U6904,20,South Korea,Deezer,EDM,363,136,Dua Lipa,Free,Afternoon,24.36,63.17
+U6905,22,South Korea,Tidal,Metal,502,196,Adele,Free,Morning,58.13,64.38
+U6906,19,South Korea,YouTube,Metal,283,303,Billie Eilish,Free,Night,83.35,43.04
+U6907,16,Canada,Apple Music,Pop,285,215,Taylor Swift,Premium,Night,24.82,76.01
+U6908,19,Canada,Spotify,Rock,403,202,Adele,Premium,Morning,62.73,20.02
+U6909,16,UK,Amazon Music,Pop,418,493,Billie Eilish,Free,Night,13.67,42.87
+U6910,23,Japan,Deezer,R&B,297,218,The Weeknd,Premium,Morning,52.5,28.89
+U6911,17,France,YouTube,Country,377,57,Taylor Swift,Free,Night,69.32,66.67
+U6912,19,Australia,Spotify,Rock,397,366,Post Malone,Free,Morning,12.74,11.2
+U6913,25,Japan,Tidal,Pop,398,353,Ed Sheeran,Free,Morning,36.7,37.52
+U6914,21,Brazil,Amazon Music,Rock,449,110,Adele,Premium,Afternoon,80.23,63.0
+U6915,20,UK,Tidal,EDM,372,426,The Weeknd,Free,Afternoon,28.05,28.42
+U6916,20,Canada,Deezer,Classical,575,196,The Weeknd,Free,Morning,67.83,23.03
+U6917,23,USA,Deezer,EDM,481,76,Bad Bunny,Premium,Afternoon,58.98,24.69
+U6918,17,Japan,Spotify,Metal,358,87,The Weeknd,Premium,Morning,23.11,58.51
+U6919,22,Australia,Apple Music,Hip-Hop,444,358,Ed Sheeran,Free,Afternoon,69.33,26.51
+U6920,24,Brazil,Tidal,Pop,447,109,BTS,Free,Morning,52.57,35.2
+U6921,21,India,Spotify,Hip-Hop,550,235,Adele,Premium,Morning,18.98,45.92
+U6922,19,Canada,Amazon Music,Pop,378,368,Dua Lipa,Free,Night,85.94,75.55
+U6923,16,South Korea,Apple Music,Hip-Hop,508,427,BTS,Premium,Night,49.36,64.57
+U6924,17,Canada,Apple Music,R&B,439,245,Post Malone,Premium,Night,69.6,18.89
+U6925,25,France,Tidal,Pop,577,454,Billie Eilish,Free,Night,27.43,71.22
+U6926,20,UK,Spotify,Pop,558,152,The Weeknd,Premium,Night,20.99,68.35
+U6927,18,USA,Amazon Music,Pop,454,437,Bad Bunny,Free,Afternoon,69.3,60.88
+U6928,19,India,Tidal,Pop,410,126,Post Malone,Premium,Afternoon,63.91,43.76
+U6929,21,South Korea,Deezer,Metal,483,33,Bad Bunny,Free,Morning,31.94,10.24
+U6930,20,Australia,Apple Music,Reggae,418,363,BTS,Free,Morning,69.7,58.36
+U6931,22,India,Amazon Music,Pop,595,379,Taylor Swift,Premium,Night,50.4,43.87
+U6932,17,Australia,YouTube,Classical,442,464,Ed Sheeran,Free,Morning,37.9,28.23
+U6933,22,South Korea,Deezer,Jazz,396,461,Adele,Free,Night,72.95,5.75
+U6934,19,Australia,Apple Music,Reggae,391,52,Taylor Swift,Premium,Night,59.34,22.33
+U6935,25,Canada,Deezer,EDM,320,311,The Weeknd,Premium,Afternoon,50.59,50.42
+U6936,16,Australia,Tidal,Hip-Hop,488,353,Dua Lipa,Free,Night,71.85,13.42
+U6937,16,Canada,Amazon Music,Rock,357,301,Drake,Free,Afternoon,53.59,54.15
+U6938,20,France,Apple Music,Metal,539,10,Dua Lipa,Premium,Morning,85.07,66.47
+U6939,20,USA,Deezer,Jazz,312,23,The Weeknd,Free,Afternoon,75.44,28.86
+U6940,22,France,Deezer,Rock,447,336,Taylor Swift,Premium,Night,38.66,11.15
+U6941,19,Japan,YouTube,Hip-Hop,544,429,Bad Bunny,Free,Night,47.2,15.48
+U6942,25,UK,Deezer,Jazz,231,90,Drake,Premium,Afternoon,86.58,31.84
+U6943,20,Australia,Amazon Music,Metal,600,24,BTS,Free,Night,81.61,66.0
+U6944,16,France,Deezer,EDM,395,203,Ed Sheeran,Premium,Afternoon,25.31,52.56
+U6945,16,India,Tidal,R&B,448,157,Ed Sheeran,Free,Afternoon,31.96,70.08
+U6946,25,South Korea,Deezer,EDM,489,492,BTS,Free,Morning,39.16,79.57
+U6947,16,Brazil,Apple Music,Rock,504,463,Billie Eilish,Premium,Night,80.38,20.19
+U6948,25,Canada,Apple Music,Rock,461,280,Ed Sheeran,Premium,Night,84.19,57.1
+U6949,18,UK,Amazon Music,Classical,530,475,BTS,Free,Afternoon,74.18,39.98
+U6950,16,UK,YouTube,Reggae,484,115,Bad Bunny,Free,Afternoon,32.07,42.01
+U6951,18,Japan,Spotify,EDM,600,496,Adele,Premium,Night,80.96,29.42
+U6952,21,UK,Deezer,EDM,485,224,Drake,Premium,Morning,12.65,30.68
+U6953,19,South Korea,Amazon Music,EDM,600,239,Dua Lipa,Premium,Afternoon,43.83,55.71
+U6954,23,USA,Spotify,Pop,521,26,Dua Lipa,Free,Morning,40.22,51.55
+U6955,21,USA,Spotify,Hip-Hop,263,89,Taylor Swift,Premium,Afternoon,52.82,28.88
+U6956,19,India,Deezer,Pop,600,98,Post Malone,Free,Night,54.85,13.89
+U6957,21,Japan,Spotify,EDM,380,244,Ed Sheeran,Premium,Afternoon,28.05,48.36
+U6958,25,USA,Amazon Music,Hip-Hop,577,95,Bad Bunny,Free,Morning,26.38,60.45
+U6959,19,South Korea,Apple Music,EDM,438,52,Dua Lipa,Free,Morning,74.28,46.89
+U6960,16,UK,Deezer,Classical,536,303,Ed Sheeran,Free,Morning,16.11,5.27
+U6961,19,France,Amazon Music,Hip-Hop,370,437,BTS,Premium,Morning,49.47,26.17
+U6962,24,USA,Spotify,R&B,494,35,Post Malone,Premium,Morning,25.35,63.39
+U6963,17,Japan,Deezer,Country,411,281,Taylor Swift,Free,Night,35.58,60.68
+U6964,25,South Korea,Spotify,Rock,585,481,Adele,Free,Morning,32.2,5.78
+U6965,21,India,Tidal,Hip-Hop,477,203,Billie Eilish,Premium,Afternoon,66.68,40.27
+U6966,21,Brazil,Spotify,EDM,524,92,The Weeknd,Free,Night,46.49,37.79
+U6967,18,Australia,Amazon Music,R&B,229,40,Bad Bunny,Free,Morning,33.97,53.91
+U6968,25,Brazil,Deezer,Rock,427,469,Billie Eilish,Free,Night,76.5,14.37
+U6969,15,USA,Tidal,Pop,474,203,Bad Bunny,Premium,Morning,16.88,51.6
+U6970,18,Australia,Spotify,EDM,456,53,Post Malone,Premium,Night,71.31,76.01
+U6971,19,India,Deezer,Rock,526,434,The Weeknd,Premium,Night,29.88,32.88
+U6972,20,India,YouTube,Hip-Hop,400,402,Drake,Premium,Afternoon,83.43,30.3
+U6973,20,USA,Tidal,R&B,440,352,Ed Sheeran,Premium,Afternoon,10.46,7.12
+U6974,16,Australia,Apple Music,Pop,547,43,Bad Bunny,Premium,Morning,54.54,9.3
+U6975,17,Australia,Amazon Music,EDM,219,42,Taylor Swift,Free,Morning,59.78,74.86
+U6976,16,Brazil,Apple Music,Classical,491,110,BTS,Free,Night,56.19,78.15
+U6977,21,Brazil,Tidal,Hip-Hop,403,80,Post Malone,Premium,Morning,75.2,5.42
+U6978,18,UK,Deezer,R&B,348,266,Drake,Premium,Afternoon,18.99,72.54
+U6979,21,India,Amazon Music,EDM,467,197,Drake,Premium,Morning,43.25,18.05
+U6980,21,India,Amazon Music,EDM,552,383,Post Malone,Free,Night,79.09,47.1
+U6981,22,Australia,Spotify,Country,534,51,Billie Eilish,Free,Night,81.09,55.85
+U6982,21,India,Apple Music,EDM,422,364,Adele,Free,Afternoon,49.87,31.93
+U6983,22,Australia,Spotify,Hip-Hop,518,468,Dua Lipa,Free,Night,54.64,44.67
+U6984,21,UK,Tidal,Country,517,66,Ed Sheeran,Premium,Morning,71.11,52.06
+U6985,22,Japan,Deezer,Jazz,427,327,Billie Eilish,Free,Morning,72.37,19.54
+U6986,21,South Korea,Apple Music,R&B,369,255,Billie Eilish,Free,Night,81.04,79.56
+U6987,18,France,Amazon Music,Pop,375,48,Billie Eilish,Free,Afternoon,77.5,20.29
+U6988,17,UK,Apple Music,Pop,515,147,BTS,Free,Afternoon,43.16,5.78
+U6989,23,India,Amazon Music,R&B,431,395,Bad Bunny,Premium,Afternoon,61.98,75.81
+U6990,18,Germany,Tidal,Hip-Hop,336,435,Ed Sheeran,Premium,Afternoon,48.66,37.18
+U6991,21,Canada,YouTube,Hip-Hop,275,185,Post Malone,Free,Morning,19.45,34.89
+U6992,17,South Korea,Spotify,Classical,514,54,Post Malone,Premium,Afternoon,75.73,25.67
+U6993,19,India,Amazon Music,Hip-Hop,383,123,Bad Bunny,Premium,Afternoon,58.14,6.94
+U6994,20,France,Tidal,Pop,466,422,Adele,Premium,Afternoon,14.66,24.84
+U6995,21,Brazil,Deezer,Pop,553,285,Adele,Premium,Night,64.15,34.49
+U6996,20,Germany,Apple Music,EDM,311,216,Ed Sheeran,Premium,Night,32.66,44.02
+U6997,18,UK,Apple Music,R&B,431,7,Taylor Swift,Premium,Afternoon,15.56,39.32
+U6998,25,Germany,Spotify,Metal,419,392,Billie Eilish,Free,Night,58.53,70.92
+U6999,20,UK,Tidal,Pop,471,233,Bad Bunny,Premium,Afternoon,68.57,73.34
+U7000,23,Japan,Amazon Music,Hip-Hop,553,273,Post Malone,Premium,Morning,51.39,28.78
+U7001,23,Canada,Spotify,Rock,309,422,Dua Lipa,Premium,Afternoon,10.47,76.96
+U7002,21,South Korea,Amazon Music,EDM,489,282,Billie Eilish,Free,Afternoon,56.15,69.86
+U7003,24,Australia,Amazon Music,Rock,533,465,Adele,Premium,Night,10.55,74.56
+U7004,16,Japan,YouTube,Country,417,280,Bad Bunny,Premium,Morning,84.1,57.97
+U7005,25,USA,Deezer,Rock,422,172,Drake,Free,Night,31.4,19.87
+U7006,24,USA,Deezer,EDM,475,462,Ed Sheeran,Premium,Afternoon,79.67,19.64
+U7007,20,USA,Spotify,Reggae,468,322,Drake,Premium,Night,10.99,73.14
+U7008,23,Japan,Tidal,Pop,490,381,The Weeknd,Premium,Afternoon,17.79,43.02
+U7009,20,South Korea,Tidal,Country,488,114,Dua Lipa,Premium,Afternoon,46.12,71.78
+U7010,17,France,YouTube,Rock,342,336,Bad Bunny,Premium,Morning,70.69,59.03
+U7011,23,Brazil,Spotify,Rock,529,281,Billie Eilish,Free,Morning,85.4,20.94
+U7012,17,Germany,Amazon Music,Country,546,53,Post Malone,Premium,Afternoon,51.69,33.85
+U7013,18,Germany,Amazon Music,Rock,453,128,Drake,Premium,Night,38.45,77.58
+U7014,20,Australia,Amazon Music,EDM,293,456,Taylor Swift,Free,Night,13.58,6.47
+U7015,24,France,Tidal,Hip-Hop,424,286,Ed Sheeran,Premium,Morning,56.7,58.59
+U7016,19,Germany,Deezer,R&B,453,388,BTS,Free,Morning,40.41,78.4
+U7017,20,France,Tidal,Rock,326,86,BTS,Free,Night,82.72,12.81
+U7018,15,Canada,Spotify,Hip-Hop,401,109,Post Malone,Premium,Afternoon,48.41,25.4
+U7019,16,France,Spotify,Jazz,301,471,The Weeknd,Premium,Afternoon,71.23,46.02
+U7020,15,USA,Deezer,R&B,493,211,Drake,Free,Afternoon,77.85,68.27
+U7021,15,South Korea,Deezer,EDM,451,444,Ed Sheeran,Premium,Morning,17.88,42.98
+U7022,24,USA,Deezer,Pop,279,405,Taylor Swift,Free,Morning,45.27,9.47
+U7023,24,Germany,Apple Music,EDM,468,169,Drake,Free,Morning,81.49,14.54
+U7024,24,Australia,YouTube,Pop,430,475,Bad Bunny,Premium,Afternoon,43.96,33.19
+U7025,15,Australia,Spotify,Pop,484,389,Dua Lipa,Free,Afternoon,55.22,29.19
+U7026,15,Germany,YouTube,EDM,398,64,Post Malone,Premium,Afternoon,79.84,21.47
+U7027,18,Japan,Spotify,Pop,359,48,Bad Bunny,Free,Night,28.62,68.0
+U7028,21,Germany,Amazon Music,Hip-Hop,362,64,The Weeknd,Free,Afternoon,81.56,7.02
+U7029,18,Germany,Deezer,R&B,384,371,Billie Eilish,Premium,Night,41.77,67.19
+U7030,20,South Korea,Apple Music,Hip-Hop,437,72,Billie Eilish,Free,Morning,57.44,74.12
+U7031,16,Japan,Spotify,Reggae,449,142,Billie Eilish,Free,Afternoon,36.25,52.25
+U7032,23,Japan,Spotify,Country,417,218,BTS,Free,Morning,52.17,51.9
+U7033,18,France,Apple Music,R&B,395,68,The Weeknd,Premium,Night,13.96,16.17
+U7034,15,Japan,Deezer,Reggae,402,166,Dua Lipa,Free,Morning,15.24,47.62
+U7035,23,Japan,Tidal,Metal,600,340,The Weeknd,Premium,Afternoon,43.19,33.13
+U7036,24,Japan,Amazon Music,EDM,362,487,BTS,Free,Afternoon,36.81,22.18
+U7037,15,Germany,Deezer,Jazz,382,235,Drake,Premium,Afternoon,59.26,48.74
+U7038,19,Brazil,YouTube,Pop,600,374,Billie Eilish,Premium,Morning,13.05,5.09
+U7039,24,USA,Deezer,R&B,475,266,BTS,Free,Morning,23.43,25.73
+U7040,22,India,YouTube,Rock,304,234,The Weeknd,Premium,Afternoon,26.78,54.2
+U7041,24,Brazil,YouTube,Pop,515,261,Taylor Swift,Free,Night,45.25,39.12
+U7042,19,Japan,YouTube,Hip-Hop,349,480,Dua Lipa,Premium,Morning,29.76,15.92
+U7043,19,India,Spotify,Reggae,521,30,The Weeknd,Free,Morning,21.03,5.1
+U7044,22,Japan,Amazon Music,EDM,415,257,Adele,Premium,Morning,57.81,25.28
+U7045,16,Canada,YouTube,Hip-Hop,393,26,Post Malone,Free,Morning,69.51,46.17
+U7046,17,UK,Tidal,Hip-Hop,588,438,Taylor Swift,Premium,Morning,64.82,45.09
+U7047,21,USA,Amazon Music,Rock,489,301,Adele,Free,Morning,32.11,14.83
+U7048,22,South Korea,Deezer,Metal,527,24,Post Malone,Free,Morning,78.35,51.02
+U7049,16,Canada,Deezer,Jazz,476,312,Taylor Swift,Free,Night,58.95,79.91
+U7050,20,UK,YouTube,EDM,393,218,Drake,Premium,Night,59.17,48.86
+U7051,19,Brazil,Tidal,Hip-Hop,493,24,The Weeknd,Free,Night,27.04,44.57
+U7052,20,France,YouTube,Pop,550,490,The Weeknd,Premium,Morning,29.39,51.69
+U7053,25,India,Deezer,Rock,448,190,Billie Eilish,Premium,Afternoon,47.99,70.97
+U7054,15,UK,Apple Music,Classical,600,12,Taylor Swift,Free,Morning,29.04,75.94
+U7055,25,UK,Apple Music,Jazz,516,307,The Weeknd,Free,Night,65.05,8.08
+U7056,19,India,Tidal,EDM,455,188,Ed Sheeran,Free,Afternoon,34.7,20.37
+U7057,23,South Korea,Amazon Music,R&B,459,329,The Weeknd,Free,Night,22.17,13.68
+U7058,19,Germany,Amazon Music,EDM,448,82,Post Malone,Premium,Afternoon,22.14,62.92
+U7059,18,UK,YouTube,Rock,316,415,BTS,Premium,Morning,20.19,8.42
+U7060,23,Japan,YouTube,Rock,426,211,Ed Sheeran,Premium,Night,45.19,72.69
+U7061,22,Germany,Spotify,R&B,456,211,BTS,Premium,Night,10.26,6.54
+U7062,16,UK,YouTube,Rock,395,402,Ed Sheeran,Premium,Afternoon,53.39,50.18
+U7063,22,India,Tidal,Reggae,467,275,Bad Bunny,Premium,Afternoon,33.88,25.67
+U7064,23,India,YouTube,EDM,437,1,BTS,Free,Morning,54.2,40.29
+U7065,19,Australia,Deezer,Pop,509,290,Ed Sheeran,Premium,Morning,84.83,38.14
+U7066,25,UK,YouTube,Hip-Hop,498,323,Bad Bunny,Premium,Afternoon,79.52,61.16
+U7067,22,Germany,Deezer,Rock,451,157,Billie Eilish,Free,Morning,56.12,42.24
+U7068,18,India,Tidal,Rock,305,91,BTS,Premium,Night,43.45,36.59
+U7069,15,Australia,Apple Music,Rock,600,27,Adele,Premium,Night,65.87,59.76
+U7070,22,India,Tidal,Jazz,422,424,Ed Sheeran,Free,Night,83.84,74.43
+U7071,17,USA,Spotify,Hip-Hop,427,3,Drake,Premium,Morning,49.17,64.54
+U7072,23,Canada,Spotify,R&B,402,292,The Weeknd,Premium,Morning,17.96,60.25
+U7073,20,South Korea,Amazon Music,Jazz,389,419,BTS,Premium,Night,71.28,41.57
+U7074,20,France,Apple Music,EDM,582,177,Bad Bunny,Premium,Night,10.86,72.51
+U7075,16,Canada,Tidal,EDM,567,101,The Weeknd,Premium,Morning,71.17,41.47
+U7076,22,Canada,Deezer,Hip-Hop,477,358,Dua Lipa,Free,Night,16.81,74.76
+U7077,16,USA,Deezer,EDM,425,316,Drake,Free,Night,18.55,65.21
+U7078,19,USA,Amazon Music,Classical,494,8,Adele,Premium,Night,72.53,16.27
+U7079,24,Japan,Amazon Music,Country,442,289,The Weeknd,Free,Night,65.16,8.52
+U7080,25,USA,Apple Music,R&B,417,1,Drake,Premium,Afternoon,54.96,60.56
+U7081,25,India,YouTube,Hip-Hop,467,200,Post Malone,Premium,Afternoon,75.64,56.43
+U7082,25,Australia,Deezer,R&B,393,153,Dua Lipa,Free,Night,78.1,50.15
+U7083,21,South Korea,Apple Music,Jazz,459,417,The Weeknd,Premium,Afternoon,46.61,78.21
+U7084,17,India,Spotify,EDM,454,489,Adele,Free,Night,89.69,45.9
+U7085,24,Australia,Spotify,Metal,492,350,Adele,Free,Morning,38.62,31.09
+U7086,23,UK,YouTube,Pop,376,368,Post Malone,Free,Afternoon,23.74,47.37
+U7087,25,Canada,YouTube,Pop,502,12,Drake,Free,Night,77.67,7.13
+U7088,22,Canada,YouTube,Pop,349,32,Post Malone,Premium,Morning,43.25,48.44
+U7089,16,France,Spotify,Pop,381,389,Taylor Swift,Free,Afternoon,79.95,72.67
+U7090,20,Germany,Deezer,Metal,385,215,The Weeknd,Free,Morning,14.91,5.32
+U7091,19,Australia,Apple Music,EDM,333,254,Taylor Swift,Free,Afternoon,18.9,68.39
+U7092,24,France,Deezer,Hip-Hop,531,346,Dua Lipa,Free,Morning,13.24,65.14
+U7093,19,Brazil,YouTube,EDM,343,174,Drake,Free,Night,58.16,12.96
+U7094,18,Australia,Deezer,EDM,369,341,Dua Lipa,Premium,Afternoon,76.54,68.5
+U7095,15,Australia,Amazon Music,Hip-Hop,554,364,Taylor Swift,Premium,Morning,42.22,62.26
+U7096,24,South Korea,Spotify,Pop,381,121,Drake,Free,Afternoon,17.27,41.82
+U7097,23,Brazil,Apple Music,R&B,417,344,The Weeknd,Free,Night,39.89,23.39
+U7098,15,Australia,Spotify,Pop,339,85,BTS,Free,Night,37.85,26.6
+U7099,19,Canada,Deezer,Classical,514,156,Ed Sheeran,Free,Morning,61.48,50.91
+U7100,20,UK,Deezer,Hip-Hop,515,391,The Weeknd,Premium,Night,62.17,23.47
+U7101,20,Canada,Apple Music,Jazz,505,492,Dua Lipa,Free,Morning,18.26,29.4
+U7102,25,Germany,YouTube,Classical,486,33,Bad Bunny,Free,Night,43.62,74.8
+U7103,16,Canada,Tidal,Pop,442,325,Bad Bunny,Premium,Night,61.4,59.69
+U7104,18,France,Spotify,Pop,385,285,Taylor Swift,Free,Night,30.72,60.2
+U7105,16,Germany,Amazon Music,Reggae,358,303,Bad Bunny,Premium,Morning,42.57,76.69
+U7106,17,South Korea,Tidal,Rock,558,394,Bad Bunny,Premium,Night,59.1,5.43
+U7107,24,Canada,Spotify,R&B,508,35,Taylor Swift,Premium,Afternoon,42.24,23.33
+U7108,25,Canada,Amazon Music,Pop,369,370,Billie Eilish,Free,Morning,12.49,54.34
+U7109,15,Canada,Amazon Music,Hip-Hop,439,140,Post Malone,Premium,Night,27.82,37.87
+U7110,21,Brazil,Apple Music,Rock,406,78,Drake,Premium,Night,72.08,13.46
+U7111,17,Canada,YouTube,Metal,328,224,Ed Sheeran,Premium,Afternoon,29.89,63.58
+U7112,17,Canada,YouTube,Hip-Hop,452,14,Ed Sheeran,Free,Morning,75.41,8.53
+U7113,18,Japan,Amazon Music,Classical,396,316,Drake,Premium,Afternoon,47.36,45.78
+U7114,17,India,Deezer,R&B,345,283,Ed Sheeran,Premium,Morning,47.84,47.18
+U7115,20,UK,Tidal,Pop,294,257,Ed Sheeran,Premium,Afternoon,71.64,52.69
+U7116,25,Japan,Apple Music,Hip-Hop,286,16,Billie Eilish,Premium,Night,40.67,28.67
+U7117,21,UK,Deezer,Hip-Hop,400,382,Billie Eilish,Free,Afternoon,29.09,6.77
+U7118,22,UK,Amazon Music,EDM,427,18,Adele,Premium,Night,18.42,71.66
+U7119,20,Japan,Deezer,R&B,352,132,Dua Lipa,Premium,Morning,63.75,74.68
+U7120,15,France,Deezer,EDM,497,198,Post Malone,Premium,Night,47.6,41.14
+U7121,15,Australia,Amazon Music,Hip-Hop,429,352,Dua Lipa,Free,Night,74.75,6.55
+U7122,17,South Korea,Spotify,Jazz,490,204,Ed Sheeran,Premium,Afternoon,46.62,48.56
+U7123,17,UK,YouTube,R&B,418,409,BTS,Premium,Morning,43.19,28.69
+U7124,24,USA,Tidal,Rock,360,468,The Weeknd,Premium,Night,33.92,18.68
+U7125,24,India,Deezer,Rock,446,383,Bad Bunny,Free,Night,25.97,17.67
+U7126,24,India,Tidal,Hip-Hop,315,20,Adele,Premium,Morning,76.43,18.44
+U7127,22,Australia,Apple Music,R&B,486,386,Taylor Swift,Free,Night,17.63,29.81
+U7128,21,USA,Deezer,EDM,346,104,Bad Bunny,Premium,Morning,82.16,26.04
+U7129,22,USA,YouTube,EDM,522,445,The Weeknd,Free,Afternoon,12.17,67.72
+U7130,19,UK,Tidal,Pop,403,490,BTS,Free,Night,51.78,42.14
+U7131,22,Brazil,YouTube,R&B,536,43,The Weeknd,Premium,Night,14.68,37.07
+U7132,23,Japan,Apple Music,R&B,328,50,Billie Eilish,Premium,Afternoon,72.37,15.94
+U7133,23,India,YouTube,EDM,371,349,Bad Bunny,Premium,Night,26.93,70.68
+U7134,21,France,Amazon Music,Metal,471,72,Billie Eilish,Free,Morning,55.28,9.11
+U7135,15,UK,Deezer,Metal,546,485,Billie Eilish,Free,Morning,83.31,22.96
+U7136,22,Brazil,Tidal,Pop,593,271,Bad Bunny,Premium,Morning,61.94,51.6
+U7137,19,UK,Spotify,Jazz,439,287,The Weeknd,Premium,Morning,24.28,57.67
+U7138,23,Japan,Tidal,EDM,600,431,Ed Sheeran,Premium,Morning,73.73,65.08
+U7139,20,Canada,YouTube,Reggae,407,109,BTS,Free,Afternoon,45.33,35.77
+U7140,24,India,Deezer,Hip-Hop,539,278,BTS,Premium,Morning,11.07,31.0
+U7141,18,France,Tidal,Hip-Hop,345,500,Post Malone,Premium,Night,48.95,26.64
+U7142,25,France,Amazon Music,EDM,475,12,Taylor Swift,Free,Morning,74.99,47.6
+U7143,24,UK,Apple Music,Hip-Hop,213,88,Adele,Free,Night,44.4,31.14
+U7144,18,France,Tidal,Jazz,328,74,Dua Lipa,Free,Afternoon,70.67,29.6
+U7145,20,Brazil,Spotify,Rock,479,168,Drake,Free,Night,66.44,6.27
+U7146,20,Canada,Amazon Music,Hip-Hop,310,65,BTS,Premium,Morning,46.56,76.11
+U7147,23,Canada,Spotify,Rock,476,87,BTS,Premium,Afternoon,35.87,9.54
+U7148,22,France,Tidal,Metal,521,427,BTS,Free,Night,68.12,25.31
+U7149,24,India,Apple Music,Classical,387,233,Ed Sheeran,Premium,Night,39.52,74.1
+U7150,19,Germany,Tidal,Rock,343,180,Bad Bunny,Premium,Night,23.62,60.14
+U7151,20,Japan,Apple Music,Hip-Hop,390,210,Post Malone,Premium,Morning,35.68,48.35
+U7152,19,UK,Amazon Music,Hip-Hop,343,486,Taylor Swift,Free,Afternoon,80.14,54.55
+U7153,25,Brazil,YouTube,Metal,425,246,Bad Bunny,Premium,Night,32.68,12.28
+U7154,18,Canada,Tidal,Jazz,445,235,Post Malone,Premium,Morning,28.81,65.64
+U7155,21,UK,Amazon Music,Rock,406,464,BTS,Premium,Night,20.69,23.76
+U7156,16,Brazil,Tidal,Metal,594,19,Adele,Premium,Afternoon,14.43,76.71
+U7157,24,France,Amazon Music,Pop,367,240,BTS,Free,Afternoon,88.13,22.35
+U7158,19,South Korea,Spotify,R&B,567,375,The Weeknd,Premium,Night,52.95,51.9
+U7159,18,UK,Deezer,Hip-Hop,336,258,Adele,Free,Morning,68.37,45.89
+U7160,21,Brazil,Deezer,Pop,442,435,BTS,Premium,Afternoon,71.83,15.73
+U7161,20,UK,Deezer,Rock,547,444,Bad Bunny,Premium,Afternoon,38.19,32.22
+U7162,24,France,Deezer,EDM,542,169,Adele,Premium,Night,73.91,63.59
+U7163,20,France,Tidal,Reggae,395,409,Drake,Free,Afternoon,86.91,20.94
+U7164,20,Brazil,Deezer,EDM,488,122,Drake,Free,Afternoon,69.34,77.2
+U7165,16,UK,Amazon Music,Classical,475,120,Billie Eilish,Premium,Afternoon,66.94,27.16
+U7166,15,Brazil,Deezer,Jazz,384,489,Bad Bunny,Free,Night,44.59,52.0
+U7167,19,Germany,Spotify,R&B,494,7,Dua Lipa,Free,Morning,77.3,51.41
+U7168,25,UK,Spotify,Country,600,177,Taylor Swift,Free,Afternoon,17.12,40.3
+U7169,25,Australia,Spotify,EDM,480,315,BTS,Free,Morning,69.97,54.15
+U7170,21,Germany,Amazon Music,EDM,489,207,Billie Eilish,Free,Morning,38.97,60.76
+U7171,21,Japan,Deezer,Hip-Hop,499,423,Drake,Free,Afternoon,55.28,51.42
+U7172,19,Brazil,Apple Music,Hip-Hop,296,126,Drake,Free,Morning,81.43,46.99
+U7173,16,Japan,Deezer,Metal,479,277,Taylor Swift,Premium,Afternoon,58.4,50.49
+U7174,15,Canada,YouTube,Rock,338,63,Billie Eilish,Premium,Morning,12.07,35.14
+U7175,18,UK,YouTube,EDM,379,106,Bad Bunny,Premium,Morning,67.81,10.31
+U7176,18,South Korea,Spotify,Hip-Hop,600,87,Billie Eilish,Premium,Morning,84.31,16.98
+U7177,17,India,Amazon Music,Rock,411,371,BTS,Free,Night,61.36,50.5
+U7178,17,Brazil,Spotify,Jazz,365,102,Ed Sheeran,Premium,Night,78.91,74.53
+U7179,15,India,Apple Music,Hip-Hop,544,335,Dua Lipa,Free,Afternoon,76.02,6.93
+U7180,21,India,YouTube,Jazz,345,173,Bad Bunny,Free,Night,78.9,45.8
+U7181,25,Japan,Apple Music,R&B,392,283,The Weeknd,Free,Morning,37.54,23.9
+U7182,22,Australia,Deezer,Classical,554,437,Billie Eilish,Premium,Afternoon,47.94,47.12
+U7183,19,Brazil,Apple Music,Hip-Hop,439,432,Drake,Free,Afternoon,77.84,61.22
+U7184,19,France,Deezer,R&B,287,6,Dua Lipa,Premium,Morning,82.82,60.15
+U7185,18,Germany,Apple Music,Pop,487,393,Post Malone,Free,Night,21.76,59.36
+U7186,16,Germany,YouTube,EDM,397,478,Adele,Premium,Night,24.54,63.41
+U7187,21,France,Apple Music,Jazz,581,334,Post Malone,Premium,Afternoon,37.76,10.45
+U7188,21,France,Tidal,R&B,377,94,Billie Eilish,Premium,Afternoon,71.62,43.21
+U7189,15,Germany,YouTube,Hip-Hop,535,333,Taylor Swift,Free,Morning,79.99,24.63
+U7190,19,UK,Apple Music,Metal,600,319,Dua Lipa,Premium,Night,56.42,74.09
+U7191,18,Canada,Tidal,Pop,354,332,The Weeknd,Free,Morning,19.08,63.71
+U7192,16,Germany,Deezer,R&B,417,215,Post Malone,Free,Night,34.31,13.06
+U7193,22,South Korea,Tidal,Reggae,472,263,Drake,Free,Night,78.56,23.24
+U7194,20,South Korea,Deezer,Rock,354,326,Billie Eilish,Free,Afternoon,37.81,39.14
+U7195,21,Canada,YouTube,Classical,461,232,Ed Sheeran,Free,Night,18.24,77.21
+U7196,22,South Korea,Amazon Music,R&B,414,387,BTS,Premium,Afternoon,34.18,13.22
+U7197,25,UK,Deezer,Classical,412,355,Dua Lipa,Free,Morning,74.53,47.59
+U7198,23,Australia,Tidal,R&B,440,152,Drake,Free,Night,49.48,30.59
+U7199,21,India,Deezer,Jazz,442,306,Post Malone,Premium,Morning,23.74,53.47
+U7200,24,Germany,Apple Music,Hip-Hop,451,379,Drake,Free,Night,35.02,53.65
+U7201,20,Australia,Apple Music,Jazz,378,245,BTS,Premium,Night,86.28,23.04
+U7202,25,Australia,Deezer,Hip-Hop,382,358,Ed Sheeran,Premium,Night,44.56,63.93
+U7203,23,France,Deezer,Reggae,424,64,Taylor Swift,Premium,Night,45.33,11.84
+U7204,22,France,Tidal,Hip-Hop,431,194,Taylor Swift,Free,Night,22.26,66.35
+U7205,24,Brazil,Apple Music,Hip-Hop,393,351,The Weeknd,Free,Morning,34.38,20.9
+U7206,20,Germany,Spotify,Metal,466,448,Ed Sheeran,Free,Morning,75.17,49.21
+U7207,22,India,Spotify,Hip-Hop,263,323,The Weeknd,Premium,Afternoon,72.89,31.04
+U7208,18,UK,Deezer,EDM,366,332,BTS,Free,Afternoon,44.85,50.73
+U7209,25,USA,Amazon Music,Jazz,408,172,Ed Sheeran,Premium,Afternoon,81.49,25.05
+U7210,21,South Korea,Tidal,Pop,354,351,Dua Lipa,Free,Morning,40.43,47.67
+U7211,23,France,Spotify,Pop,590,179,Taylor Swift,Premium,Afternoon,79.14,5.61
+U7212,20,USA,Amazon Music,Rock,437,27,Billie Eilish,Free,Night,12.54,33.08
+U7213,24,Australia,Deezer,Hip-Hop,452,124,Bad Bunny,Premium,Morning,37.79,66.97
+U7214,15,India,Spotify,Hip-Hop,389,306,Post Malone,Free,Afternoon,78.4,39.72
+U7215,16,Australia,Amazon Music,Pop,434,481,Taylor Swift,Free,Afternoon,82.1,42.44
+U7216,20,South Korea,YouTube,EDM,320,248,The Weeknd,Free,Afternoon,70.51,51.61
+U7217,23,Australia,Deezer,EDM,419,431,Post Malone,Premium,Afternoon,63.59,37.56
+U7218,23,Canada,Tidal,Pop,346,390,Bad Bunny,Premium,Afternoon,75.24,70.02
+U7219,19,Australia,Apple Music,R&B,409,281,BTS,Premium,Night,66.6,35.25
+U7220,22,Canada,Deezer,R&B,192,403,Billie Eilish,Premium,Morning,30.35,75.68
+U7221,21,Brazil,Deezer,Pop,328,201,Post Malone,Premium,Afternoon,47.3,70.76
+U7222,25,India,Spotify,EDM,574,222,Drake,Premium,Night,62.86,36.58
+U7223,22,France,Deezer,Metal,514,369,Adele,Premium,Afternoon,57.03,32.43
+U7224,19,Japan,YouTube,R&B,560,320,Ed Sheeran,Premium,Afternoon,80.8,55.74
+U7225,25,France,Spotify,EDM,567,264,Ed Sheeran,Premium,Night,47.91,61.64
+U7226,16,Germany,Amazon Music,Rock,499,217,BTS,Premium,Morning,24.25,18.94
+U7227,25,Brazil,Amazon Music,Hip-Hop,392,488,Ed Sheeran,Free,Afternoon,27.18,23.08
+U7228,16,South Korea,Tidal,Classical,336,33,Taylor Swift,Premium,Morning,77.68,15.97
+U7229,18,Canada,YouTube,Country,544,28,Ed Sheeran,Premium,Morning,10.72,62.04
+U7230,24,India,YouTube,Country,441,240,BTS,Premium,Afternoon,79.52,58.57
+U7231,23,USA,Amazon Music,Hip-Hop,600,18,Taylor Swift,Premium,Afternoon,14.47,19.18
+U7232,25,UK,Tidal,EDM,400,171,Drake,Premium,Afternoon,41.34,45.26
+U7233,23,France,Tidal,Hip-Hop,600,285,Post Malone,Premium,Morning,74.01,62.31
+U7234,22,South Korea,Spotify,Hip-Hop,420,203,Adele,Premium,Afternoon,42.62,76.02
+U7235,18,Australia,Spotify,EDM,562,102,Taylor Swift,Premium,Night,75.78,18.39
+U7236,15,South Korea,Spotify,R&B,596,143,The Weeknd,Premium,Night,18.04,27.82
+U7237,16,Brazil,Deezer,Hip-Hop,338,303,Bad Bunny,Free,Afternoon,50.93,31.12
+U7238,18,Canada,Apple Music,Country,389,476,Ed Sheeran,Premium,Afternoon,56.6,51.87
+U7239,15,USA,Deezer,Pop,337,391,Billie Eilish,Free,Afternoon,81.26,15.23
+U7240,20,Australia,Amazon Music,Pop,318,274,Ed Sheeran,Premium,Afternoon,17.51,19.51
+U7241,23,South Korea,Tidal,Metal,498,70,The Weeknd,Free,Night,37.1,63.52
+U7242,25,France,Apple Music,Jazz,416,122,Adele,Free,Morning,62.75,45.65
+U7243,20,UK,Deezer,EDM,440,221,Taylor Swift,Premium,Night,88.39,17.03
+U7244,24,Australia,Spotify,R&B,488,124,BTS,Premium,Afternoon,77.86,34.13
+U7245,25,France,Deezer,Hip-Hop,259,345,Adele,Premium,Afternoon,77.71,15.09
+U7246,24,UK,Spotify,Hip-Hop,557,184,The Weeknd,Free,Morning,51.38,32.2
+U7247,20,France,YouTube,Rock,402,417,The Weeknd,Premium,Morning,55.15,35.01
+U7248,18,France,Tidal,EDM,486,135,BTS,Free,Night,78.68,13.41
+U7249,25,France,Deezer,R&B,494,249,The Weeknd,Premium,Night,79.56,9.49
+U7250,17,Brazil,Spotify,Hip-Hop,565,358,The Weeknd,Free,Afternoon,74.18,71.11
+U7251,19,India,Deezer,R&B,425,104,Drake,Premium,Morning,75.48,71.56
+U7252,15,France,Deezer,Classical,233,381,Billie Eilish,Premium,Afternoon,80.36,5.19
+U7253,23,Australia,Amazon Music,Hip-Hop,440,293,Drake,Free,Afternoon,19.12,53.08
+U7254,22,Japan,Deezer,Pop,454,324,Drake,Free,Morning,33.42,12.02
+U7255,15,South Korea,Tidal,EDM,337,228,Drake,Premium,Afternoon,88.08,65.75
+U7256,17,Canada,Amazon Music,Classical,449,468,Bad Bunny,Premium,Afternoon,53.59,70.96
+U7257,21,Brazil,Spotify,R&B,401,386,BTS,Premium,Night,24.13,51.24
+U7258,20,Japan,Spotify,Jazz,307,97,Billie Eilish,Free,Afternoon,50.25,50.98
+U7259,23,Brazil,Apple Music,EDM,499,278,Billie Eilish,Premium,Afternoon,61.66,32.86
+U7260,17,Germany,Tidal,Hip-Hop,381,452,Post Malone,Free,Night,76.25,23.71
+U7261,25,Brazil,YouTube,Rock,396,140,Drake,Premium,Afternoon,74.97,42.44
+U7262,19,Brazil,Deezer,Hip-Hop,391,269,BTS,Premium,Morning,13.96,15.03
+U7263,24,Canada,Apple Music,Jazz,552,378,Drake,Premium,Afternoon,46.29,55.41
+U7264,17,UK,Amazon Music,Hip-Hop,431,137,Taylor Swift,Free,Night,11.66,40.25
+U7265,15,UK,Tidal,Hip-Hop,443,259,The Weeknd,Free,Afternoon,81.05,18.32
+U7266,15,Canada,Spotify,Rock,393,277,Post Malone,Premium,Morning,23.93,49.12
+U7267,19,India,Tidal,Rock,479,89,Bad Bunny,Premium,Morning,59.99,64.64
+U7268,25,USA,Deezer,R&B,563,89,Taylor Swift,Free,Morning,55.65,49.15
+U7269,15,South Korea,Spotify,EDM,497,282,Drake,Premium,Afternoon,60.04,44.72
+U7270,19,UK,Amazon Music,Country,500,90,Billie Eilish,Premium,Afternoon,55.08,68.57
+U7271,16,South Korea,Spotify,Metal,493,475,Billie Eilish,Free,Morning,67.25,5.81
+U7272,25,Brazil,Amazon Music,Metal,304,262,Adele,Free,Morning,60.09,51.25
+U7273,22,Germany,Apple Music,R&B,352,353,Adele,Free,Afternoon,17.24,35.72
+U7274,23,UK,Amazon Music,R&B,416,199,Taylor Swift,Free,Afternoon,39.35,19.52
+U7275,22,Germany,Tidal,R&B,366,150,Post Malone,Free,Night,53.73,78.46
+U7276,22,Brazil,Tidal,EDM,334,244,Adele,Free,Night,36.03,35.28
+U7277,23,USA,Spotify,EDM,257,356,Taylor Swift,Free,Night,70.82,30.14
+U7278,15,France,Tidal,R&B,307,199,BTS,Free,Morning,35.44,17.67
+U7279,24,UK,YouTube,Pop,411,142,Ed Sheeran,Premium,Night,76.29,79.82
+U7280,23,Japan,Tidal,Pop,428,72,The Weeknd,Free,Morning,21.75,69.2
+U7281,23,Australia,Deezer,Metal,360,272,The Weeknd,Free,Morning,71.55,10.25
+U7282,19,Germany,Amazon Music,Pop,442,340,Adele,Premium,Night,24.69,47.43
+U7283,23,India,Deezer,Rock,394,264,BTS,Free,Morning,52.25,16.05
+U7284,19,France,YouTube,R&B,539,128,Dua Lipa,Premium,Night,35.65,58.68
+U7285,15,Brazil,Apple Music,Hip-Hop,420,124,Drake,Premium,Afternoon,60.99,41.3
+U7286,24,Germany,Tidal,Country,501,189,Ed Sheeran,Premium,Afternoon,27.03,13.28
+U7287,17,Japan,Tidal,Hip-Hop,454,174,Drake,Free,Night,73.63,46.77
+U7288,16,France,Deezer,Metal,302,102,Adele,Premium,Morning,55.89,73.29
+U7289,21,South Korea,Spotify,Classical,426,472,Taylor Swift,Premium,Morning,86.57,30.59
+U7290,17,Germany,YouTube,Hip-Hop,318,165,Taylor Swift,Premium,Afternoon,66.94,8.81
+U7291,24,Germany,Amazon Music,Pop,425,126,The Weeknd,Free,Afternoon,58.59,75.88
+U7292,19,Australia,Tidal,EDM,364,304,Post Malone,Free,Night,76.33,15.63
+U7293,15,Canada,Spotify,EDM,471,401,Ed Sheeran,Free,Night,27.59,40.62
+U7294,25,USA,Tidal,Hip-Hop,307,233,Dua Lipa,Free,Morning,60.62,45.85
+U7295,20,Australia,Spotify,Reggae,436,334,BTS,Premium,Afternoon,41.24,22.78
+U7296,17,Canada,Tidal,Hip-Hop,489,48,Taylor Swift,Free,Morning,69.5,18.3
+U7297,22,Japan,Apple Music,Metal,521,267,Ed Sheeran,Premium,Night,11.98,13.48
+U7298,20,Japan,Deezer,Pop,362,34,Adele,Premium,Night,44.22,10.25
+U7299,15,Japan,Deezer,Reggae,437,69,Billie Eilish,Premium,Night,62.14,43.1
+U7300,23,France,YouTube,Hip-Hop,452,296,Billie Eilish,Premium,Morning,46.86,68.14
+U7301,19,Brazil,Tidal,EDM,582,103,Bad Bunny,Premium,Night,29.05,14.51
+U7302,22,USA,Tidal,Rock,294,19,Taylor Swift,Free,Night,47.15,57.54
+U7303,24,Japan,Amazon Music,Pop,348,90,Billie Eilish,Free,Morning,77.97,35.94
+U7304,21,Japan,Deezer,Classical,600,387,Billie Eilish,Free,Afternoon,26.56,7.64
+U7305,22,USA,YouTube,Hip-Hop,409,294,BTS,Premium,Night,39.38,45.19
+U7306,17,Germany,Spotify,Rock,255,191,The Weeknd,Free,Morning,89.22,23.9
+U7307,17,Germany,Tidal,Rock,380,487,BTS,Free,Morning,83.02,50.39
+U7308,19,Brazil,YouTube,R&B,172,193,Ed Sheeran,Free,Afternoon,12.74,31.2
+U7309,24,Canada,Deezer,Pop,458,439,Drake,Free,Morning,52.43,54.98
+U7310,20,Australia,YouTube,Hip-Hop,512,173,Drake,Free,Morning,15.25,73.88
+U7311,18,UK,Deezer,Hip-Hop,348,13,The Weeknd,Free,Night,83.9,23.34
+U7312,23,Canada,Tidal,Hip-Hop,390,56,The Weeknd,Free,Morning,45.33,75.48
+U7313,24,UK,Tidal,Pop,523,137,The Weeknd,Premium,Night,43.48,20.32
+U7314,24,South Korea,Apple Music,Country,269,94,Drake,Premium,Night,31.85,10.3
+U7315,18,Japan,Tidal,Rock,309,79,Ed Sheeran,Free,Night,55.51,19.45
+U7316,22,UK,Spotify,R&B,413,192,Dua Lipa,Free,Afternoon,21.62,66.11
+U7317,21,USA,Apple Music,EDM,364,488,BTS,Free,Morning,73.91,55.81
+U7318,19,Canada,YouTube,Hip-Hop,407,101,BTS,Free,Afternoon,49.3,77.8
+U7319,19,USA,Deezer,Rock,315,118,Post Malone,Free,Afternoon,55.32,58.23
+U7320,16,Germany,Spotify,Hip-Hop,455,498,Ed Sheeran,Premium,Morning,77.26,35.94
+U7321,18,Japan,Apple Music,EDM,421,101,Billie Eilish,Premium,Morning,24.83,71.92
+U7322,21,Brazil,Tidal,Rock,487,416,BTS,Premium,Night,24.03,76.85
+U7323,24,Germany,Apple Music,Rock,454,311,Taylor Swift,Free,Night,43.67,64.37
+U7324,24,Brazil,Apple Music,Reggae,455,464,Adele,Premium,Night,72.89,46.74
+U7325,17,France,Tidal,Hip-Hop,298,279,Adele,Premium,Night,14.7,66.92
+U7326,22,South Korea,Tidal,Rock,482,297,Dua Lipa,Free,Night,73.61,18.43
+U7327,15,Brazil,Spotify,Pop,404,113,Billie Eilish,Free,Night,50.07,72.52
+U7328,22,Canada,Tidal,EDM,419,288,Adele,Premium,Night,54.94,79.96
+U7329,18,Germany,Amazon Music,Jazz,535,336,Ed Sheeran,Premium,Night,55.15,54.88
+U7330,19,USA,Tidal,Hip-Hop,367,494,The Weeknd,Premium,Morning,14.51,19.69
+U7331,22,Australia,Spotify,R&B,563,49,Post Malone,Free,Morning,29.99,15.83
+U7332,19,USA,Deezer,EDM,572,79,Taylor Swift,Premium,Night,70.42,76.95
+U7333,23,Canada,Tidal,Pop,507,10,Adele,Premium,Night,42.99,70.34
+U7334,20,Germany,Tidal,Country,342,396,Drake,Free,Afternoon,54.84,61.14
+U7335,25,India,Deezer,EDM,227,42,Ed Sheeran,Free,Afternoon,85.58,76.17
+U7336,22,Germany,Amazon Music,Classical,537,458,The Weeknd,Free,Morning,13.72,42.75
+U7337,18,Brazil,Tidal,EDM,446,183,Bad Bunny,Free,Night,45.98,71.57
+U7338,23,France,Spotify,Country,364,145,BTS,Premium,Afternoon,38.91,17.21
+U7339,19,France,Amazon Music,Hip-Hop,546,488,Bad Bunny,Free,Night,18.53,18.71
+U7340,20,USA,Deezer,EDM,353,361,Adele,Free,Morning,86.06,43.42
+U7341,16,UK,Apple Music,Jazz,395,274,Taylor Swift,Free,Night,86.91,29.93
+U7342,16,Brazil,Amazon Music,EDM,485,445,Adele,Premium,Morning,34.93,37.43
+U7343,21,South Korea,Spotify,EDM,329,378,BTS,Free,Night,85.73,64.86
+U7344,17,France,Deezer,Reggae,425,319,Dua Lipa,Premium,Afternoon,12.83,9.01
+U7345,25,UK,Spotify,Rock,538,161,Taylor Swift,Free,Afternoon,88.46,59.06
+U7346,24,India,Amazon Music,R&B,455,494,Ed Sheeran,Premium,Afternoon,76.87,11.62
+U7347,22,South Korea,Apple Music,R&B,554,360,Drake,Premium,Morning,27.16,68.55
+U7348,23,India,YouTube,Metal,543,473,The Weeknd,Premium,Morning,57.97,20.14
+U7349,21,Australia,Spotify,Metal,436,484,Billie Eilish,Premium,Night,73.86,60.11
+U7350,15,India,YouTube,Rock,213,275,Billie Eilish,Free,Morning,35.55,49.39
+U7351,19,Japan,Tidal,Hip-Hop,330,179,Adele,Free,Night,38.31,33.92
+U7352,20,Germany,Tidal,Pop,508,474,Dua Lipa,Premium,Morning,60.32,25.06
+U7353,25,South Korea,Apple Music,R&B,288,500,Taylor Swift,Free,Morning,21.78,9.31
+U7354,17,UK,Spotify,Metal,404,61,Bad Bunny,Free,Night,19.47,31.5
+U7355,20,India,YouTube,Rock,467,320,Bad Bunny,Free,Night,30.0,20.04
+U7356,18,South Korea,Spotify,Hip-Hop,575,302,Billie Eilish,Free,Afternoon,69.3,15.19
+U7357,16,Japan,Tidal,Hip-Hop,380,375,Post Malone,Free,Morning,39.34,60.38
+U7358,16,South Korea,Tidal,Rock,374,488,The Weeknd,Premium,Morning,50.59,20.94
+U7359,19,UK,Amazon Music,Metal,430,127,The Weeknd,Free,Afternoon,25.65,21.73
+U7360,15,Brazil,Amazon Music,Hip-Hop,468,488,Dua Lipa,Free,Morning,25.54,30.53
+U7361,15,Canada,Apple Music,R&B,420,322,Dua Lipa,Free,Afternoon,62.04,39.69
+U7362,18,Australia,Spotify,Jazz,535,42,Drake,Premium,Night,18.69,43.52
+U7363,17,Canada,Deezer,Country,359,256,Dua Lipa,Free,Morning,63.43,54.83
+U7364,21,Canada,Spotify,Pop,446,67,Adele,Premium,Afternoon,42.06,49.13
+U7365,15,India,YouTube,Country,477,479,Taylor Swift,Premium,Afternoon,63.7,41.12
+U7366,18,Brazil,Spotify,R&B,397,382,BTS,Premium,Night,40.55,34.54
+U7367,19,USA,Deezer,Classical,515,453,Dua Lipa,Premium,Afternoon,77.68,24.93
+U7368,25,Australia,Tidal,Pop,449,302,BTS,Premium,Night,14.46,58.24
+U7369,21,India,Tidal,Rock,510,199,Bad Bunny,Premium,Afternoon,81.46,28.81
+U7370,24,Japan,Apple Music,R&B,453,215,Bad Bunny,Premium,Afternoon,31.5,68.71
+U7371,18,Germany,Tidal,Hip-Hop,471,474,Taylor Swift,Free,Afternoon,13.42,48.96
+U7372,19,USA,Apple Music,EDM,375,76,Billie Eilish,Premium,Morning,55.0,52.54
+U7373,19,UK,Spotify,Rock,375,443,Adele,Premium,Morning,27.96,43.15
+U7374,24,Canada,Tidal,Rock,551,212,Billie Eilish,Premium,Afternoon,46.74,74.63
+U7375,25,Canada,Apple Music,Pop,495,296,Drake,Free,Afternoon,74.18,36.62
+U7376,25,Canada,Tidal,EDM,338,334,Drake,Free,Morning,73.32,37.02
+U7377,23,Australia,Tidal,Hip-Hop,452,42,Taylor Swift,Free,Afternoon,58.03,71.97
+U7378,20,Germany,Amazon Music,Country,209,75,Bad Bunny,Free,Night,88.22,50.36
+U7379,20,Japan,Deezer,Reggae,380,81,Billie Eilish,Premium,Morning,47.11,38.68
+U7380,25,USA,Deezer,Hip-Hop,526,390,Ed Sheeran,Premium,Afternoon,13.17,24.66
+U7381,18,Australia,Deezer,Hip-Hop,423,39,The Weeknd,Free,Morning,75.55,23.38
+U7382,18,Brazil,Amazon Music,Hip-Hop,446,306,Dua Lipa,Premium,Afternoon,27.72,65.1
+U7383,24,UK,Tidal,Rock,150,54,Drake,Free,Afternoon,24.11,25.96
+U7384,19,Germany,Deezer,Metal,398,384,Taylor Swift,Free,Night,15.62,5.43
+U7385,17,UK,Amazon Music,Rock,467,489,The Weeknd,Premium,Morning,36.24,6.46
+U7386,21,Japan,YouTube,Pop,479,208,Dua Lipa,Free,Night,36.1,78.37
+U7387,18,Germany,Spotify,Pop,526,107,Ed Sheeran,Premium,Afternoon,34.23,46.98
+U7388,24,Germany,Deezer,Hip-Hop,415,223,Adele,Premium,Afternoon,57.46,41.67
+U7389,24,USA,Amazon Music,Metal,419,346,Dua Lipa,Premium,Morning,70.12,73.83
+U7390,18,Brazil,Spotify,R&B,308,364,Post Malone,Premium,Night,85.01,31.37
+U7391,20,France,YouTube,Rock,416,319,Post Malone,Free,Afternoon,17.54,64.62
+U7392,25,UK,Deezer,EDM,315,291,Bad Bunny,Premium,Night,22.05,59.13
+U7393,23,Australia,Amazon Music,Country,259,316,BTS,Free,Night,57.19,40.78
+U7394,17,Canada,Amazon Music,EDM,332,109,Billie Eilish,Free,Afternoon,17.87,63.09
+U7395,21,France,Tidal,Metal,578,104,Ed Sheeran,Premium,Afternoon,39.67,77.42
+U7396,21,Brazil,Amazon Music,Country,409,466,Drake,Free,Morning,59.97,20.04
+U7397,22,Japan,Tidal,Rock,456,290,BTS,Free,Morning,72.44,6.31
+U7398,15,South Korea,Amazon Music,Country,386,431,Billie Eilish,Free,Afternoon,27.42,66.6
+U7399,18,France,Apple Music,Hip-Hop,265,313,The Weeknd,Free,Afternoon,63.44,35.26
+U7400,24,Brazil,Amazon Music,R&B,524,228,Billie Eilish,Premium,Night,61.67,45.82
+U7401,17,France,Spotify,Pop,229,286,Drake,Free,Night,78.76,21.68
+U7402,18,Brazil,Deezer,Rock,382,346,Taylor Swift,Free,Night,35.11,68.13
+U7403,18,Japan,Apple Music,Hip-Hop,430,94,The Weeknd,Premium,Morning,70.0,59.08
+U7404,16,USA,Spotify,Pop,457,232,BTS,Free,Afternoon,70.16,76.49
+U7405,16,India,Apple Music,Pop,366,362,Bad Bunny,Premium,Afternoon,29.15,40.64
+U7406,18,India,Spotify,EDM,260,44,Dua Lipa,Free,Morning,59.69,78.23
+U7407,24,France,Amazon Music,R&B,359,37,Bad Bunny,Free,Morning,64.01,43.31
+U7408,15,Germany,Amazon Music,Rock,364,81,BTS,Premium,Afternoon,31.97,51.6
+U7409,18,France,Apple Music,Hip-Hop,362,296,Ed Sheeran,Premium,Night,46.15,55.55
+U7410,15,Australia,Apple Music,Reggae,527,120,Bad Bunny,Free,Night,44.87,41.73
+U7411,21,France,YouTube,Country,320,219,BTS,Free,Afternoon,71.88,47.2
+U7412,17,Germany,Tidal,Pop,464,67,Dua Lipa,Premium,Morning,10.08,21.75
+U7413,23,Brazil,Tidal,EDM,450,126,Post Malone,Premium,Afternoon,50.09,32.17
+U7414,21,India,Deezer,R&B,526,9,Bad Bunny,Premium,Night,24.76,57.64
+U7415,23,Japan,Tidal,Jazz,422,404,Drake,Free,Night,61.75,7.92
+U7416,21,Japan,Deezer,EDM,510,234,Adele,Premium,Morning,64.43,57.52
+U7417,19,USA,Tidal,Jazz,419,88,BTS,Free,Afternoon,50.1,27.78
+U7418,24,Japan,Apple Music,Pop,476,264,Ed Sheeran,Free,Afternoon,53.37,25.38
+U7419,20,Canada,Tidal,EDM,292,467,Post Malone,Free,Night,35.22,57.0
+U7420,25,France,Amazon Music,Jazz,184,413,Billie Eilish,Free,Morning,35.08,21.12
+U7421,25,Canada,YouTube,R&B,471,443,Post Malone,Premium,Night,69.61,77.12
+U7422,21,UK,Deezer,Metal,476,204,Billie Eilish,Free,Morning,20.55,79.29
+U7423,22,UK,Spotify,Pop,480,181,The Weeknd,Premium,Night,71.72,39.35
+U7424,17,Canada,Apple Music,Hip-Hop,385,159,Billie Eilish,Premium,Afternoon,62.4,35.1
+U7425,23,Brazil,Spotify,Pop,577,153,Drake,Premium,Night,80.75,10.93
+U7426,22,Brazil,Apple Music,Hip-Hop,391,460,Ed Sheeran,Premium,Morning,30.82,63.36
+U7427,24,Germany,Amazon Music,Pop,475,69,Taylor Swift,Free,Morning,50.5,17.2
+U7428,17,Canada,Spotify,Rock,491,426,Post Malone,Premium,Morning,13.14,74.97
+U7429,23,India,Tidal,Rock,598,459,Adele,Free,Afternoon,82.99,79.28
+U7430,20,India,Apple Music,R&B,405,423,The Weeknd,Free,Night,64.03,14.18
+U7431,17,Japan,Spotify,EDM,373,314,Dua Lipa,Free,Night,59.83,56.22
+U7432,16,India,Deezer,Pop,293,428,Ed Sheeran,Premium,Night,68.61,39.94
+U7433,21,India,YouTube,R&B,582,16,The Weeknd,Free,Morning,32.76,45.58
+U7434,18,Germany,Amazon Music,Pop,475,409,Drake,Premium,Morning,58.31,18.47
+U7435,16,USA,Tidal,Metal,478,256,Billie Eilish,Free,Afternoon,74.07,59.26
+U7436,19,Brazil,Spotify,Pop,600,480,Taylor Swift,Premium,Afternoon,17.24,17.49
+U7437,22,UK,Deezer,Rock,466,43,Ed Sheeran,Premium,Night,86.7,71.39
+U7438,18,India,Tidal,Country,311,466,Adele,Premium,Morning,81.34,39.04
+U7439,25,Brazil,Deezer,Rock,416,287,Dua Lipa,Premium,Morning,87.03,52.61
+U7440,23,Brazil,Apple Music,R&B,342,52,Taylor Swift,Premium,Night,74.66,74.13
+U7441,20,South Korea,Deezer,R&B,397,255,Drake,Premium,Night,33.56,60.34
+U7442,25,France,Amazon Music,Pop,397,19,Ed Sheeran,Free,Morning,56.53,45.56
+U7443,19,France,Spotify,R&B,379,42,The Weeknd,Free,Morning,19.63,35.2
+U7444,16,Germany,Tidal,Metal,303,266,Dua Lipa,Premium,Afternoon,70.33,39.66
+U7445,15,India,Spotify,Reggae,586,408,Taylor Swift,Free,Afternoon,22.31,30.62
+U7446,25,Japan,Deezer,EDM,463,55,Post Malone,Premium,Night,79.34,75.95
+U7447,25,South Korea,Spotify,EDM,414,132,The Weeknd,Premium,Night,29.26,23.96
+U7448,23,France,Deezer,Jazz,507,196,Drake,Premium,Afternoon,22.85,35.7
+U7449,16,Germany,Tidal,Rock,480,271,The Weeknd,Free,Afternoon,15.69,63.36
+U7450,18,South Korea,Spotify,Hip-Hop,461,1,Taylor Swift,Free,Afternoon,66.91,32.32
+U7451,15,Australia,Spotify,Hip-Hop,500,320,BTS,Premium,Afternoon,24.91,71.49
+U7452,15,India,Apple Music,Hip-Hop,448,249,Billie Eilish,Free,Night,25.83,23.23
+U7453,17,UK,Spotify,Rock,499,482,Post Malone,Premium,Morning,23.59,7.35
+U7454,21,Brazil,YouTube,Hip-Hop,507,151,Bad Bunny,Free,Afternoon,34.47,52.15
+U7455,15,France,Deezer,Pop,450,247,Post Malone,Free,Afternoon,85.29,43.11
+U7456,25,Brazil,Deezer,Pop,414,41,Bad Bunny,Free,Afternoon,48.94,74.97
+U7457,20,India,Amazon Music,Country,580,459,Bad Bunny,Free,Morning,30.88,36.73
+U7458,17,Japan,YouTube,Pop,390,417,Billie Eilish,Premium,Night,23.65,15.17
+U7459,20,Australia,YouTube,Pop,472,178,Drake,Premium,Night,11.53,29.73
+U7460,23,France,Deezer,Rock,474,231,Taylor Swift,Free,Afternoon,39.21,34.49
+U7461,18,USA,YouTube,Hip-Hop,377,429,Taylor Swift,Premium,Morning,18.82,48.73
+U7462,15,Canada,Deezer,Reggae,358,148,Adele,Free,Afternoon,12.18,25.58
+U7463,15,South Korea,Tidal,Country,401,118,Ed Sheeran,Premium,Morning,18.26,46.27
+U7464,24,Germany,Tidal,EDM,388,121,Adele,Premium,Morning,35.49,73.09
+U7465,16,USA,Amazon Music,EDM,296,354,Adele,Premium,Night,70.07,36.78
+U7466,21,India,YouTube,EDM,373,106,Drake,Premium,Morning,15.38,53.86
+U7467,19,Australia,Tidal,Pop,460,45,Ed Sheeran,Premium,Morning,64.29,22.17
+U7468,23,Brazil,Amazon Music,Hip-Hop,555,83,Adele,Free,Night,59.64,65.09
+U7469,15,Canada,Tidal,Pop,488,494,Bad Bunny,Free,Morning,80.55,25.22
+U7470,24,UK,Tidal,Pop,188,437,Post Malone,Premium,Night,24.73,48.48
+U7471,22,France,Tidal,Rock,496,477,Drake,Premium,Night,73.54,27.52
+U7472,19,Germany,YouTube,Pop,382,139,Bad Bunny,Premium,Night,79.18,10.05
+U7473,17,Australia,Apple Music,Pop,478,222,Billie Eilish,Premium,Night,88.11,28.97
+U7474,25,Japan,Deezer,Rock,434,246,Bad Bunny,Free,Afternoon,74.68,20.9
+U7475,18,Canada,Deezer,EDM,417,262,Bad Bunny,Free,Afternoon,19.92,71.94
+U7476,20,Canada,Deezer,Pop,425,14,Ed Sheeran,Premium,Afternoon,85.76,24.96
+U7477,19,France,YouTube,Pop,433,299,Ed Sheeran,Free,Afternoon,75.19,78.07
+U7478,17,Brazil,Spotify,Hip-Hop,563,20,Dua Lipa,Free,Morning,27.0,41.92
+U7479,19,Germany,Deezer,Hip-Hop,433,138,Billie Eilish,Premium,Afternoon,23.23,21.58
+U7480,16,UK,Amazon Music,Classical,538,147,Taylor Swift,Free,Morning,84.91,34.35
+U7481,15,Japan,Apple Music,Country,524,338,Ed Sheeran,Premium,Night,22.47,18.76
+U7482,18,Canada,Apple Music,EDM,498,449,Ed Sheeran,Premium,Night,72.16,67.52
+U7483,16,Canada,Amazon Music,EDM,265,350,Dua Lipa,Free,Afternoon,42.43,14.0
+U7484,19,USA,Spotify,Jazz,541,218,Post Malone,Premium,Morning,67.9,70.51
+U7485,24,South Korea,Apple Music,R&B,391,263,Bad Bunny,Premium,Night,17.37,8.44
+U7486,16,South Korea,Spotify,Hip-Hop,503,257,Dua Lipa,Premium,Night,68.0,27.47
+U7487,15,Japan,Deezer,Pop,343,74,Drake,Premium,Night,50.96,15.49
+U7488,16,UK,Tidal,EDM,322,479,Adele,Free,Morning,82.02,56.39
+U7489,20,UK,Tidal,Rock,600,460,Ed Sheeran,Premium,Night,25.09,43.42
+U7490,18,India,Apple Music,Pop,344,121,Drake,Premium,Night,18.77,75.44
+U7491,20,India,Amazon Music,Hip-Hop,544,58,Post Malone,Free,Morning,25.71,32.46
+U7492,15,Germany,Deezer,Hip-Hop,446,83,Adele,Free,Morning,16.3,8.06
+U7493,18,Australia,YouTube,Hip-Hop,395,315,Billie Eilish,Free,Morning,88.4,62.12
+U7494,19,Brazil,Deezer,Rock,431,15,Ed Sheeran,Free,Afternoon,19.84,48.46
+U7495,19,South Korea,Spotify,R&B,311,52,Adele,Free,Morning,26.08,67.05
+U7496,21,Japan,Amazon Music,Rock,434,325,The Weeknd,Premium,Afternoon,74.77,36.96
+U7497,23,USA,Apple Music,Hip-Hop,332,74,Billie Eilish,Premium,Night,29.75,60.36
+U7498,20,India,Deezer,Pop,397,35,Billie Eilish,Premium,Night,27.8,17.83
+U7499,24,Brazil,YouTube,Metal,523,11,Billie Eilish,Premium,Afternoon,63.78,79.95
+U7500,20,South Korea,Tidal,Rock,459,353,Adele,Free,Afternoon,41.91,18.02
+U7501,17,USA,Apple Music,Pop,294,182,Post Malone,Free,Morning,76.83,67.23
+U7502,17,Japan,Amazon Music,Hip-Hop,516,143,Dua Lipa,Premium,Morning,61.06,20.93
+U7503,18,UK,Amazon Music,Classical,434,320,Post Malone,Premium,Afternoon,33.07,63.68
+U7504,21,USA,YouTube,Jazz,383,86,Billie Eilish,Premium,Night,57.84,69.59
+U7505,17,France,Deezer,Metal,506,261,Post Malone,Free,Afternoon,79.31,70.74
+U7506,25,Australia,Apple Music,R&B,419,242,BTS,Free,Night,39.17,40.67
+U7507,20,Canada,YouTube,EDM,324,338,Bad Bunny,Premium,Afternoon,68.92,37.16
+U7508,24,Germany,Spotify,EDM,600,312,BTS,Free,Morning,43.27,67.53
+U7509,22,Germany,Tidal,Hip-Hop,433,338,Dua Lipa,Free,Night,53.45,48.46
+U7510,18,South Korea,Deezer,R&B,427,107,The Weeknd,Free,Night,68.69,51.59
+U7511,17,USA,Spotify,R&B,397,71,Billie Eilish,Premium,Morning,14.86,22.7
+U7512,23,Canada,Tidal,Pop,547,267,Taylor Swift,Free,Night,46.4,38.46
+U7513,18,UK,Tidal,Metal,385,29,Dua Lipa,Premium,Afternoon,17.63,32.7
+U7514,17,Australia,Spotify,EDM,288,228,Adele,Free,Night,68.0,54.89
+U7515,25,Germany,Deezer,Pop,371,313,Taylor Swift,Premium,Morning,58.63,19.73
+U7516,20,Australia,Deezer,EDM,561,411,BTS,Free,Night,36.16,35.43
+U7517,15,Germany,Amazon Music,Metal,514,327,Ed Sheeran,Free,Afternoon,16.12,68.65
+U7518,20,Germany,Deezer,Country,411,498,BTS,Free,Afternoon,84.06,45.98
+U7519,20,Canada,Tidal,Rock,565,279,Adele,Free,Afternoon,35.21,72.19
+U7520,24,Germany,Tidal,Reggae,506,224,BTS,Premium,Morning,32.04,22.44
+U7521,22,Japan,Tidal,Metal,410,123,Taylor Swift,Free,Afternoon,18.1,37.99
+U7522,17,Brazil,Tidal,Metal,419,337,Adele,Premium,Morning,56.19,42.53
+U7523,16,Australia,Spotify,Metal,466,406,Taylor Swift,Premium,Afternoon,31.26,35.04
+U7524,21,UK,Deezer,EDM,356,161,Ed Sheeran,Free,Night,77.42,56.33
+U7525,15,Germany,Tidal,Jazz,435,38,Post Malone,Free,Morning,64.62,16.15
+U7526,18,Australia,Tidal,Rock,464,6,Taylor Swift,Premium,Night,10.33,43.95
+U7527,16,UK,YouTube,Jazz,275,317,Dua Lipa,Premium,Afternoon,55.26,15.41
+U7528,15,Canada,Apple Music,Hip-Hop,417,332,Bad Bunny,Premium,Afternoon,28.56,52.18
+U7529,25,UK,YouTube,Jazz,406,61,Bad Bunny,Premium,Afternoon,11.25,67.26
+U7530,15,Brazil,Tidal,Reggae,533,12,Bad Bunny,Premium,Morning,59.55,6.5
+U7531,15,Brazil,Deezer,Hip-Hop,260,328,Ed Sheeran,Free,Afternoon,26.41,39.27
+U7532,25,Australia,YouTube,Reggae,399,199,Ed Sheeran,Premium,Afternoon,81.96,41.95
+U7533,17,Australia,Deezer,EDM,389,209,Ed Sheeran,Free,Morning,55.87,59.01
+U7534,23,UK,Apple Music,Hip-Hop,526,132,Billie Eilish,Premium,Night,26.75,10.6
+U7535,15,Japan,Spotify,Pop,431,360,The Weeknd,Free,Morning,88.32,35.45
+U7536,16,Canada,YouTube,Classical,600,373,Taylor Swift,Free,Afternoon,53.72,63.9
+U7537,16,Canada,Apple Music,Rock,498,27,Post Malone,Premium,Night,23.25,44.91
+U7538,22,South Korea,Deezer,Hip-Hop,396,45,Ed Sheeran,Premium,Afternoon,51.38,61.23
+U7539,21,South Korea,Tidal,R&B,458,278,BTS,Premium,Night,86.74,32.3
+U7540,20,South Korea,Apple Music,EDM,401,302,BTS,Premium,Afternoon,43.94,74.0
+U7541,17,Canada,Apple Music,EDM,517,73,BTS,Free,Morning,44.03,10.8
+U7542,15,India,Deezer,Metal,308,80,Dua Lipa,Free,Night,46.9,11.84
+U7543,21,Germany,Amazon Music,R&B,357,342,Billie Eilish,Premium,Afternoon,32.42,44.63
+U7544,17,UK,Deezer,Classical,478,228,Bad Bunny,Free,Morning,22.96,40.31
+U7545,21,Japan,Amazon Music,R&B,551,60,BTS,Free,Afternoon,56.32,52.88
+U7546,22,UK,Spotify,Reggae,226,305,Bad Bunny,Premium,Morning,81.53,22.18
+U7547,24,Australia,Spotify,Hip-Hop,566,37,The Weeknd,Free,Night,68.86,21.95
+U7548,20,South Korea,Amazon Music,Hip-Hop,422,116,Adele,Free,Morning,17.71,61.18
+U7549,15,UK,Spotify,Pop,256,357,Taylor Swift,Premium,Afternoon,42.08,26.88
+U7550,18,South Korea,Amazon Music,Rock,150,112,The Weeknd,Free,Morning,10.44,59.54
+U7551,24,South Korea,Spotify,R&B,290,32,Adele,Premium,Night,34.65,53.05
+U7552,20,India,Deezer,Jazz,433,480,Ed Sheeran,Free,Night,63.55,11.25
+U7553,21,USA,YouTube,EDM,429,113,Dua Lipa,Free,Night,33.23,58.33
+U7554,20,Japan,YouTube,Pop,495,258,Ed Sheeran,Free,Afternoon,77.24,70.95
+U7555,16,South Korea,Amazon Music,R&B,383,413,BTS,Premium,Afternoon,48.2,66.24
+U7556,24,USA,Tidal,Reggae,330,495,BTS,Premium,Afternoon,63.53,5.66
+U7557,23,Brazil,Deezer,Hip-Hop,396,405,Dua Lipa,Premium,Night,80.7,45.47
+U7558,25,Australia,Apple Music,Hip-Hop,438,170,Adele,Free,Night,64.62,73.49
+U7559,24,Brazil,Tidal,Hip-Hop,457,428,Adele,Premium,Night,81.78,49.9
+U7560,18,Germany,Amazon Music,EDM,360,7,Bad Bunny,Free,Morning,74.64,26.77
+U7561,17,Japan,Amazon Music,Hip-Hop,521,164,Dua Lipa,Premium,Afternoon,55.37,19.59
+U7562,17,Canada,YouTube,EDM,376,100,Ed Sheeran,Premium,Morning,33.79,56.36
+U7563,25,Brazil,Tidal,R&B,352,265,Taylor Swift,Free,Morning,33.86,62.84
+U7564,21,India,Tidal,EDM,383,446,Drake,Free,Afternoon,80.02,73.43
+U7565,19,South Korea,Deezer,EDM,537,387,Ed Sheeran,Free,Morning,14.33,72.92
+U7566,25,USA,Tidal,Pop,422,500,Bad Bunny,Premium,Afternoon,85.31,30.44
+U7567,21,UK,Tidal,Country,369,69,Taylor Swift,Premium,Afternoon,36.17,50.28
+U7568,25,India,Tidal,EDM,523,377,Post Malone,Free,Morning,69.11,12.61
+U7569,25,Germany,Deezer,EDM,600,363,Taylor Swift,Premium,Afternoon,36.41,12.08
+U7570,15,Japan,Apple Music,Pop,455,229,The Weeknd,Premium,Afternoon,86.26,10.36
+U7571,18,India,Amazon Music,R&B,552,49,BTS,Free,Afternoon,12.94,74.53
+U7572,23,USA,Tidal,Metal,533,53,Ed Sheeran,Premium,Afternoon,38.27,16.43
+U7573,23,France,Amazon Music,Pop,377,457,Post Malone,Free,Afternoon,79.39,41.17
+U7574,16,South Korea,Tidal,Pop,438,148,Taylor Swift,Free,Morning,31.94,37.48
+U7575,18,Japan,YouTube,Pop,313,319,Drake,Free,Afternoon,32.06,29.35
+U7576,21,France,Tidal,R&B,416,473,Adele,Free,Morning,81.89,45.32
+U7577,23,Canada,Tidal,Country,376,247,Post Malone,Free,Afternoon,76.44,5.21
+U7578,16,Australia,Tidal,EDM,397,105,BTS,Free,Morning,18.48,33.51
+U7579,21,India,YouTube,EDM,364,243,Bad Bunny,Free,Morning,56.42,40.95
+U7580,18,France,YouTube,Classical,408,115,BTS,Premium,Night,27.88,65.24
+U7581,17,Australia,YouTube,Jazz,486,91,Taylor Swift,Free,Morning,27.22,57.57
+U7582,20,India,Amazon Music,Hip-Hop,424,406,Dua Lipa,Premium,Afternoon,59.23,68.72
+U7583,19,India,Spotify,Hip-Hop,258,173,Adele,Free,Morning,19.93,33.22
+U7584,21,Brazil,Spotify,EDM,364,343,Taylor Swift,Free,Afternoon,47.59,15.57
+U7585,18,Canada,Amazon Music,Classical,291,364,Taylor Swift,Premium,Night,30.48,35.08
+U7586,24,Australia,Amazon Music,Jazz,458,275,The Weeknd,Free,Morning,78.31,77.22
+U7587,15,France,YouTube,R&B,483,271,Billie Eilish,Premium,Morning,54.36,21.07
+U7588,24,France,Deezer,Metal,459,91,Post Malone,Premium,Afternoon,27.22,18.1
+U7589,15,France,YouTube,Hip-Hop,360,265,The Weeknd,Free,Morning,84.11,75.82
+U7590,23,India,Tidal,EDM,458,376,Post Malone,Premium,Morning,75.83,76.23
+U7591,18,Japan,Apple Music,Pop,390,98,The Weeknd,Free,Morning,31.24,16.19
+U7592,19,South Korea,YouTube,Metal,327,117,Ed Sheeran,Premium,Morning,86.88,62.7
+U7593,15,UK,Spotify,R&B,505,346,BTS,Free,Morning,31.43,37.23
+U7594,22,France,Apple Music,Hip-Hop,513,491,Post Malone,Free,Morning,33.42,41.91
+U7595,16,Brazil,YouTube,Pop,525,197,Taylor Swift,Premium,Morning,40.89,42.4
+U7596,22,Brazil,Apple Music,Jazz,377,415,Billie Eilish,Free,Afternoon,23.2,77.62
+U7597,22,Germany,YouTube,Jazz,547,92,Drake,Premium,Morning,64.96,18.85
+U7598,24,India,Tidal,R&B,388,285,Post Malone,Premium,Afternoon,54.59,62.97
+U7599,22,South Korea,Tidal,Hip-Hop,497,472,Post Malone,Premium,Night,81.55,5.43
+U7600,18,Japan,Tidal,Country,386,221,Post Malone,Free,Night,29.28,52.14
+U7601,23,France,Apple Music,Jazz,414,254,BTS,Premium,Afternoon,23.63,53.94
+U7602,24,Germany,YouTube,R&B,205,78,Ed Sheeran,Free,Afternoon,38.7,61.52
+U7603,18,Japan,Deezer,R&B,406,265,BTS,Free,Afternoon,21.7,74.44
+U7604,16,Japan,YouTube,Country,444,293,Drake,Free,Night,85.68,61.53
+U7605,24,UK,Deezer,Country,396,491,BTS,Free,Night,67.39,59.9
+U7606,16,Germany,Apple Music,R&B,600,101,Ed Sheeran,Free,Night,73.69,24.03
+U7607,21,USA,Apple Music,EDM,325,184,The Weeknd,Free,Afternoon,69.84,79.45
+U7608,17,Brazil,Tidal,EDM,381,324,Billie Eilish,Premium,Night,29.44,40.13
+U7609,16,South Korea,Spotify,Classical,349,472,Dua Lipa,Free,Afternoon,21.27,36.3
+U7610,23,Japan,YouTube,R&B,381,119,The Weeknd,Free,Morning,44.36,42.64
+U7611,16,UK,Tidal,Pop,533,348,Taylor Swift,Free,Afternoon,76.32,34.55
+U7612,22,Germany,Apple Music,Pop,575,440,Drake,Premium,Afternoon,36.45,49.52
+U7613,22,France,Tidal,Country,368,317,Dua Lipa,Premium,Afternoon,10.78,31.22
+U7614,15,Australia,Deezer,Metal,366,214,Dua Lipa,Free,Night,62.81,22.99
+U7615,16,UK,Tidal,Reggae,325,118,Post Malone,Free,Morning,26.02,74.59
+U7616,23,Japan,YouTube,EDM,559,145,The Weeknd,Premium,Night,53.43,74.58
+U7617,20,Germany,Amazon Music,Classical,541,26,Billie Eilish,Premium,Night,11.21,42.21
+U7618,16,Australia,Deezer,Metal,425,77,Taylor Swift,Premium,Morning,50.71,77.15
+U7619,25,Japan,Tidal,EDM,302,219,Post Malone,Free,Afternoon,41.5,36.17
+U7620,17,India,Tidal,Pop,311,71,Post Malone,Free,Morning,80.43,34.05
+U7621,15,France,Apple Music,Reggae,451,6,Adele,Free,Night,67.74,73.76
+U7622,25,France,Spotify,Pop,487,347,Adele,Free,Afternoon,12.9,52.46
+U7623,15,Australia,Apple Music,R&B,239,36,Adele,Premium,Afternoon,73.16,62.18
+U7624,21,India,Amazon Music,R&B,404,71,Post Malone,Premium,Afternoon,73.29,35.95
+U7625,25,Brazil,Amazon Music,R&B,589,298,BTS,Free,Morning,63.07,35.52
+U7626,21,Japan,Spotify,Hip-Hop,414,461,Taylor Swift,Premium,Night,84.34,11.25
+U7627,21,Japan,Amazon Music,Jazz,577,363,Bad Bunny,Free,Night,74.26,77.5
+U7628,19,Brazil,YouTube,Hip-Hop,497,17,Billie Eilish,Premium,Night,27.53,22.09
+U7629,16,UK,Deezer,Metal,332,84,The Weeknd,Free,Afternoon,40.53,42.07
+U7630,21,Japan,YouTube,Hip-Hop,407,371,Drake,Premium,Morning,38.0,13.59
+U7631,24,France,Tidal,Jazz,423,367,Ed Sheeran,Premium,Night,50.4,53.52
+U7632,16,India,Deezer,Classical,345,196,BTS,Free,Morning,86.29,34.31
+U7633,24,Brazil,Spotify,Hip-Hop,343,475,Drake,Free,Afternoon,59.25,62.57
+U7634,19,France,Apple Music,Hip-Hop,578,445,Billie Eilish,Premium,Morning,35.05,44.62
+U7635,20,France,Tidal,Classical,342,372,Post Malone,Premium,Morning,85.31,14.71
+U7636,16,France,Tidal,Pop,537,375,BTS,Free,Night,66.02,5.81
+U7637,21,Australia,Tidal,Hip-Hop,394,393,Bad Bunny,Premium,Morning,31.3,20.93
+U7638,17,USA,Spotify,Rock,433,75,Post Malone,Free,Night,82.51,59.32
+U7639,18,Brazil,Deezer,Country,488,351,Billie Eilish,Premium,Morning,37.55,67.13
+U7640,22,India,Deezer,Rock,378,470,Adele,Premium,Morning,51.3,30.6
+U7641,15,USA,Tidal,EDM,489,113,Post Malone,Free,Afternoon,48.34,45.19
+U7642,19,Germany,Apple Music,Reggae,241,8,Taylor Swift,Free,Morning,83.88,23.0
+U7643,21,UK,YouTube,Rock,477,181,The Weeknd,Premium,Morning,31.27,71.02
+U7644,16,Germany,Spotify,EDM,200,135,Ed Sheeran,Premium,Afternoon,36.67,77.38
+U7645,18,Australia,Spotify,EDM,413,475,Dua Lipa,Free,Morning,62.81,61.46
+U7646,18,UK,Tidal,EDM,516,223,Ed Sheeran,Premium,Night,80.92,11.67
+U7647,22,USA,Spotify,EDM,494,331,Taylor Swift,Premium,Morning,19.21,37.78
+U7648,25,USA,Amazon Music,R&B,312,491,Bad Bunny,Free,Afternoon,26.8,79.28
+U7649,24,South Korea,Amazon Music,Pop,324,395,Ed Sheeran,Premium,Afternoon,85.83,22.2
+U7650,17,South Korea,Deezer,R&B,370,375,Post Malone,Free,Night,72.18,55.28
+U7651,15,Brazil,Apple Music,Hip-Hop,453,485,Drake,Free,Night,37.7,75.38
+U7652,15,France,Apple Music,EDM,242,345,Drake,Free,Night,38.62,62.98
+U7653,21,France,YouTube,Pop,434,116,Taylor Swift,Free,Afternoon,47.57,50.66
+U7654,16,Australia,Tidal,Rock,465,364,Taylor Swift,Free,Morning,63.9,43.0
+U7655,17,Germany,Apple Music,Jazz,408,161,Drake,Premium,Afternoon,54.89,74.65
+U7656,24,India,Apple Music,EDM,485,166,Dua Lipa,Free,Afternoon,72.09,34.6
+U7657,24,South Korea,Amazon Music,Hip-Hop,456,323,Drake,Premium,Night,14.35,72.59
+U7658,24,Germany,Amazon Music,Hip-Hop,384,158,Drake,Free,Afternoon,75.52,37.32
+U7659,17,Japan,Deezer,Classical,251,13,Post Malone,Premium,Night,14.66,61.73
+U7660,21,UK,Tidal,Hip-Hop,448,500,Adele,Premium,Night,80.47,73.67
+U7661,21,South Korea,Apple Music,Classical,344,286,Billie Eilish,Free,Afternoon,13.48,46.29
+U7662,17,Brazil,YouTube,EDM,380,336,Taylor Swift,Free,Morning,20.24,28.24
+U7663,21,Australia,Deezer,Hip-Hop,481,405,Drake,Premium,Morning,24.43,8.82
+U7664,20,India,Spotify,Jazz,570,318,Ed Sheeran,Free,Morning,27.86,65.69
+U7665,19,Canada,Tidal,Rock,431,306,Dua Lipa,Premium,Night,42.15,51.64
+U7666,23,UK,Tidal,Pop,488,396,Taylor Swift,Premium,Night,62.44,24.73
+U7667,22,Germany,Deezer,Reggae,298,148,Adele,Premium,Morning,81.4,70.8
+U7668,20,Brazil,YouTube,Pop,458,415,Taylor Swift,Free,Morning,51.96,74.01
+U7669,22,Canada,YouTube,EDM,429,363,Post Malone,Free,Morning,52.6,71.53
+U7670,23,South Korea,Deezer,EDM,552,92,Adele,Premium,Afternoon,35.55,50.11
+U7671,21,Australia,YouTube,Rock,384,74,Post Malone,Premium,Morning,74.05,78.23
+U7672,17,Brazil,YouTube,Classical,412,440,Taylor Swift,Premium,Night,18.86,70.6
+U7673,23,South Korea,Amazon Music,Pop,536,448,Drake,Premium,Morning,34.1,12.82
+U7674,22,UK,Amazon Music,Country,426,497,Adele,Free,Morning,17.78,78.57
+U7675,25,South Korea,Apple Music,R&B,330,51,The Weeknd,Free,Afternoon,27.15,46.15
+U7676,16,South Korea,Spotify,Reggae,600,448,Post Malone,Premium,Afternoon,56.93,73.99
+U7677,19,India,Deezer,Classical,333,432,BTS,Free,Afternoon,20.09,62.02
+U7678,25,UK,Apple Music,Country,429,384,Taylor Swift,Premium,Night,18.07,53.56
+U7679,20,UK,Amazon Music,R&B,468,249,Bad Bunny,Free,Morning,76.07,29.5
+U7680,25,Canada,Deezer,EDM,460,255,Dua Lipa,Free,Afternoon,19.48,7.03
+U7681,15,South Korea,YouTube,EDM,417,215,Post Malone,Free,Afternoon,58.65,25.75
+U7682,15,Germany,Spotify,R&B,417,15,Dua Lipa,Premium,Night,38.17,56.43
+U7683,23,USA,Spotify,EDM,413,251,Taylor Swift,Premium,Night,81.7,69.72
+U7684,18,Japan,YouTube,Jazz,329,119,The Weeknd,Premium,Afternoon,66.6,5.18
+U7685,20,Brazil,Tidal,Pop,600,101,Adele,Free,Night,14.77,20.6
+U7686,19,Australia,Deezer,Metal,414,28,Bad Bunny,Free,Morning,81.63,55.47
+U7687,19,Australia,Tidal,Hip-Hop,492,229,Ed Sheeran,Premium,Afternoon,43.12,26.27
+U7688,25,Japan,Spotify,Reggae,403,24,Bad Bunny,Premium,Afternoon,33.87,15.63
+U7689,16,France,Amazon Music,Pop,401,425,Ed Sheeran,Free,Afternoon,63.82,11.14
+U7690,23,UK,YouTube,Pop,392,445,Billie Eilish,Free,Afternoon,67.44,52.83
+U7691,24,South Korea,Spotify,Classical,288,401,Dua Lipa,Premium,Night,34.27,49.61
+U7692,22,India,Spotify,Classical,420,151,BTS,Free,Afternoon,38.14,69.39
+U7693,19,Japan,Spotify,Jazz,396,82,The Weeknd,Premium,Night,22.52,28.61
+U7694,16,Brazil,Tidal,Reggae,546,253,Dua Lipa,Free,Afternoon,57.48,15.25
+U7695,22,UK,Amazon Music,Hip-Hop,321,337,The Weeknd,Premium,Morning,86.54,64.93
+U7696,20,Brazil,Apple Music,Metal,380,11,Bad Bunny,Premium,Night,43.34,79.1
+U7697,16,Germany,Spotify,EDM,350,429,Post Malone,Premium,Afternoon,89.69,32.03
+U7698,18,France,Deezer,Rock,572,220,Post Malone,Premium,Afternoon,24.13,69.89
+U7699,25,Australia,YouTube,EDM,352,410,Adele,Free,Night,73.68,62.18
+U7700,17,Canada,Apple Music,Pop,488,39,Taylor Swift,Free,Night,84.24,73.36
+U7701,16,India,Tidal,Rock,527,213,BTS,Premium,Afternoon,65.04,36.82
+U7702,22,South Korea,Amazon Music,Jazz,421,230,BTS,Free,Afternoon,18.76,12.6
+U7703,17,Germany,Tidal,Hip-Hop,304,25,Adele,Premium,Night,36.13,13.88
+U7704,25,Australia,Apple Music,Country,305,354,Taylor Swift,Premium,Night,16.87,62.23
+U7705,24,USA,Tidal,Rock,517,466,Drake,Free,Afternoon,58.14,69.74
+U7706,25,France,Tidal,Hip-Hop,315,271,Bad Bunny,Free,Night,89.84,39.27
+U7707,25,France,Deezer,R&B,472,198,Bad Bunny,Premium,Afternoon,39.99,9.47
+U7708,17,Australia,Deezer,Hip-Hop,446,319,Post Malone,Free,Morning,23.05,10.0
+U7709,17,Canada,YouTube,Pop,471,181,Taylor Swift,Free,Morning,31.5,49.89
+U7710,18,Germany,Deezer,R&B,480,180,The Weeknd,Free,Afternoon,55.67,73.89
+U7711,20,India,YouTube,Pop,346,380,Billie Eilish,Premium,Afternoon,55.52,34.96
+U7712,24,UK,Amazon Music,Pop,342,296,Dua Lipa,Premium,Afternoon,28.4,53.79
+U7713,23,India,Amazon Music,Jazz,503,132,BTS,Free,Morning,70.05,45.65
+U7714,22,Canada,Apple Music,Pop,375,204,Bad Bunny,Premium,Morning,17.06,71.72
+U7715,24,France,YouTube,Classical,174,418,BTS,Premium,Afternoon,59.84,67.42
+U7716,22,UK,Amazon Music,Classical,497,265,Bad Bunny,Free,Night,44.06,19.95
+U7717,19,South Korea,Spotify,Pop,337,39,Bad Bunny,Free,Afternoon,20.19,55.81
+U7718,19,Brazil,Deezer,Rock,479,429,Ed Sheeran,Free,Morning,60.75,68.55
+U7719,20,Germany,Spotify,Pop,567,371,Bad Bunny,Free,Afternoon,63.84,74.76
+U7720,15,Germany,Apple Music,R&B,437,134,Drake,Free,Afternoon,45.21,49.24
+U7721,23,Brazil,Deezer,Pop,530,483,The Weeknd,Free,Morning,73.84,18.19
+U7722,22,USA,Deezer,Reggae,450,476,BTS,Premium,Morning,50.75,46.86
+U7723,23,Brazil,YouTube,Hip-Hop,586,498,BTS,Premium,Night,32.87,54.93
+U7724,20,India,Deezer,R&B,334,189,Taylor Swift,Premium,Morning,86.28,25.43
+U7725,23,Germany,Amazon Music,Pop,434,462,Drake,Free,Afternoon,85.52,77.97
+U7726,25,UK,Apple Music,Hip-Hop,499,404,Ed Sheeran,Free,Afternoon,17.67,22.2
+U7727,21,Canada,Amazon Music,Rock,417,436,Adele,Premium,Night,85.68,73.34
+U7728,19,South Korea,Tidal,Rock,544,274,Post Malone,Free,Night,72.04,36.88
+U7729,16,Japan,Deezer,Reggae,394,140,Billie Eilish,Premium,Night,18.55,5.04
+U7730,23,Japan,Spotify,Pop,600,114,Drake,Premium,Morning,51.55,45.74
+U7731,24,France,Deezer,Pop,600,484,BTS,Premium,Morning,12.82,52.12
+U7732,22,Canada,Amazon Music,EDM,462,252,Ed Sheeran,Free,Afternoon,57.11,70.19
+U7733,24,Australia,Spotify,EDM,487,464,Taylor Swift,Free,Morning,84.65,45.54
+U7734,24,Australia,Deezer,Metal,548,278,The Weeknd,Free,Afternoon,39.47,12.06
+U7735,23,Japan,Amazon Music,Country,322,268,Dua Lipa,Premium,Night,50.69,74.5
+U7736,20,France,YouTube,Metal,310,37,Taylor Swift,Free,Night,28.22,47.4
+U7737,16,Germany,Tidal,Pop,554,202,Post Malone,Premium,Night,53.28,25.36
+U7738,15,India,YouTube,EDM,461,279,BTS,Premium,Afternoon,74.2,72.41
+U7739,17,Australia,YouTube,Jazz,413,55,Ed Sheeran,Free,Night,27.23,14.07
+U7740,19,South Korea,Tidal,EDM,436,82,Dua Lipa,Free,Afternoon,54.28,12.31
+U7741,23,Australia,Apple Music,R&B,208,296,Billie Eilish,Free,Morning,38.38,45.12
+U7742,20,USA,Amazon Music,Hip-Hop,417,125,BTS,Free,Afternoon,69.83,51.86
+U7743,15,Japan,Tidal,EDM,363,351,Bad Bunny,Premium,Night,66.16,43.32
+U7744,17,South Korea,Apple Music,Metal,522,231,Post Malone,Premium,Afternoon,65.9,74.67
+U7745,25,Australia,Apple Music,Hip-Hop,530,202,Drake,Free,Afternoon,40.23,24.71
+U7746,25,Australia,Tidal,Reggae,490,59,Drake,Premium,Night,57.94,79.26
+U7747,19,Germany,Tidal,Hip-Hop,473,204,Dua Lipa,Free,Morning,62.09,6.45
+U7748,23,France,YouTube,Pop,293,272,Ed Sheeran,Free,Night,64.46,13.89
+U7749,22,South Korea,Amazon Music,Hip-Hop,491,287,Post Malone,Free,Morning,56.02,18.92
+U7750,25,UK,Spotify,Hip-Hop,495,136,BTS,Free,Morning,79.34,10.97
+U7751,24,South Korea,YouTube,Rock,553,14,Taylor Swift,Premium,Night,29.92,37.86
+U7752,21,France,Amazon Music,Pop,600,468,BTS,Premium,Morning,14.48,69.89
+U7753,19,South Korea,Tidal,R&B,274,479,Taylor Swift,Premium,Night,86.99,66.55
+U7754,21,South Korea,Amazon Music,Metal,398,453,Ed Sheeran,Free,Night,14.88,60.85
+U7755,18,South Korea,Apple Music,EDM,364,145,Billie Eilish,Premium,Morning,82.23,5.56
+U7756,18,South Korea,Amazon Music,Hip-Hop,451,302,Drake,Premium,Night,58.98,69.92
+U7757,21,Japan,YouTube,EDM,436,71,Dua Lipa,Premium,Morning,83.49,34.73
+U7758,21,Canada,Deezer,Classical,413,453,Drake,Premium,Afternoon,55.2,59.87
+U7759,21,Japan,Apple Music,R&B,533,3,Ed Sheeran,Free,Night,75.68,59.51
+U7760,19,Australia,Tidal,Pop,330,236,Bad Bunny,Free,Night,67.7,18.31
+U7761,19,Australia,Deezer,Rock,336,429,Taylor Swift,Free,Afternoon,52.01,43.65
+U7762,15,Australia,Tidal,Rock,338,363,BTS,Free,Morning,39.07,74.45
+U7763,21,India,Apple Music,EDM,401,432,BTS,Free,Afternoon,10.25,24.73
+U7764,21,Brazil,YouTube,Pop,318,249,Bad Bunny,Free,Afternoon,30.08,58.62
+U7765,25,France,Apple Music,Reggae,430,48,Dua Lipa,Free,Afternoon,86.13,76.84
+U7766,20,South Korea,Amazon Music,Hip-Hop,419,4,Ed Sheeran,Free,Morning,32.05,32.04
+U7767,20,France,Amazon Music,Hip-Hop,360,77,Bad Bunny,Free,Afternoon,70.15,34.07
+U7768,15,Japan,Amazon Music,Pop,518,29,Ed Sheeran,Free,Afternoon,50.68,38.94
+U7769,17,Brazil,Deezer,Rock,429,224,BTS,Premium,Morning,34.69,65.67
+U7770,18,India,Amazon Music,EDM,536,26,Post Malone,Free,Afternoon,89.28,37.94
+U7771,19,Brazil,Spotify,Hip-Hop,416,93,Bad Bunny,Free,Afternoon,13.78,41.46
+U7772,18,France,Apple Music,EDM,433,210,Bad Bunny,Premium,Afternoon,56.57,21.67
+U7773,19,South Korea,Amazon Music,R&B,382,368,The Weeknd,Free,Night,46.93,79.12
+U7774,23,Japan,Apple Music,Hip-Hop,434,338,Billie Eilish,Premium,Afternoon,16.14,71.92
+U7775,16,India,Apple Music,Country,503,30,The Weeknd,Free,Morning,27.14,50.01
+U7776,18,Japan,Amazon Music,Hip-Hop,396,452,The Weeknd,Free,Afternoon,65.54,77.03
+U7777,16,India,YouTube,Hip-Hop,484,275,Bad Bunny,Free,Night,18.68,56.52
+U7778,18,India,Tidal,Reggae,358,175,Post Malone,Free,Afternoon,74.08,76.92
+U7779,22,USA,Deezer,Classical,507,192,Bad Bunny,Free,Afternoon,60.01,17.11
+U7780,15,UK,Apple Music,EDM,380,425,BTS,Premium,Afternoon,18.09,21.91
+U7781,18,USA,Tidal,Metal,516,233,Bad Bunny,Free,Morning,32.96,71.38
+U7782,15,Germany,YouTube,Rock,441,123,BTS,Premium,Morning,20.99,36.49
+U7783,25,UK,Spotify,EDM,579,213,Drake,Free,Afternoon,73.8,32.83
+U7784,22,Germany,Deezer,Metal,325,35,The Weeknd,Premium,Afternoon,52.64,61.57
+U7785,17,India,Apple Music,Jazz,295,77,The Weeknd,Premium,Morning,10.25,52.27
+U7786,17,India,Amazon Music,Hip-Hop,376,158,Post Malone,Premium,Night,53.44,30.8
+U7787,16,USA,Tidal,R&B,303,111,Post Malone,Premium,Afternoon,48.63,34.84
+U7788,20,India,Deezer,EDM,304,175,Adele,Premium,Afternoon,61.45,35.62
+U7789,23,South Korea,Spotify,Pop,494,33,Dua Lipa,Premium,Night,12.81,14.47
+U7790,21,Japan,Apple Music,Reggae,435,306,Bad Bunny,Free,Night,12.85,22.21
+U7791,24,France,Apple Music,Rock,389,58,Bad Bunny,Premium,Night,37.96,45.31
+U7792,18,UK,Apple Music,R&B,398,109,BTS,Free,Afternoon,65.08,63.63
+U7793,18,Japan,Tidal,R&B,378,489,Dua Lipa,Premium,Night,63.32,36.42
+U7794,20,France,Spotify,Rock,592,3,Billie Eilish,Free,Afternoon,32.27,33.75
+U7795,17,France,Tidal,Hip-Hop,365,140,Taylor Swift,Premium,Night,27.3,53.78
+U7796,25,UK,Tidal,Reggae,309,251,Adele,Free,Afternoon,64.65,16.79
+U7797,17,India,Spotify,R&B,511,154,Bad Bunny,Premium,Afternoon,12.19,33.55
+U7798,20,Japan,YouTube,R&B,415,161,Drake,Free,Morning,54.55,20.61
+U7799,20,Japan,Amazon Music,Rock,600,64,Bad Bunny,Premium,Night,43.94,53.87
+U7800,15,Australia,Apple Music,Hip-Hop,385,212,Adele,Free,Night,29.14,13.43
+U7801,20,Canada,Tidal,Pop,515,378,Bad Bunny,Free,Afternoon,51.63,38.58
+U7802,20,Germany,Amazon Music,EDM,538,294,BTS,Free,Afternoon,27.39,49.71
+U7803,17,Japan,Apple Music,Hip-Hop,385,463,Billie Eilish,Free,Morning,55.15,67.52
+U7804,16,Canada,YouTube,R&B,364,350,Ed Sheeran,Free,Morning,21.93,59.33
+U7805,15,India,Amazon Music,Metal,505,395,The Weeknd,Free,Night,42.46,75.71
+U7806,15,India,YouTube,Hip-Hop,490,216,Dua Lipa,Free,Afternoon,50.84,55.98
+U7807,20,India,Apple Music,EDM,301,307,Bad Bunny,Free,Night,12.56,31.19
+U7808,15,USA,Tidal,R&B,328,290,Dua Lipa,Premium,Afternoon,58.86,22.38
+U7809,25,Canada,Apple Music,Pop,194,407,Post Malone,Premium,Afternoon,70.02,9.24
+U7810,17,Brazil,Spotify,Country,492,251,Bad Bunny,Free,Afternoon,86.48,25.82
+U7811,22,USA,Spotify,EDM,410,203,Ed Sheeran,Free,Night,26.26,15.26
+U7812,22,South Korea,YouTube,Pop,420,36,Bad Bunny,Free,Night,26.71,32.69
+U7813,20,Japan,Amazon Music,Hip-Hop,274,430,Bad Bunny,Premium,Night,34.4,57.69
+U7814,24,India,YouTube,Country,331,218,Dua Lipa,Premium,Morning,81.25,56.9
+U7815,16,Australia,Deezer,Hip-Hop,390,400,BTS,Premium,Afternoon,42.56,28.86
+U7816,17,France,Apple Music,R&B,371,340,Taylor Swift,Free,Afternoon,34.15,43.14
+U7817,17,UK,Amazon Music,Pop,446,1,Billie Eilish,Free,Morning,69.29,21.26
+U7818,16,USA,Spotify,Hip-Hop,490,326,BTS,Free,Afternoon,13.06,42.72
+U7819,18,Japan,Tidal,Metal,600,244,Ed Sheeran,Free,Afternoon,53.91,43.25
+U7820,18,Canada,Spotify,Pop,433,120,Billie Eilish,Premium,Morning,46.02,27.59
+U7821,23,UK,Amazon Music,Pop,541,133,Billie Eilish,Free,Afternoon,59.99,24.46
+U7822,18,UK,Apple Music,Rock,356,319,Billie Eilish,Free,Afternoon,68.49,78.46
+U7823,24,Australia,Tidal,Metal,276,44,Bad Bunny,Free,Morning,36.01,45.28
+U7824,23,France,Amazon Music,EDM,402,304,Drake,Free,Night,60.91,47.15
+U7825,24,South Korea,Amazon Music,Pop,283,424,BTS,Premium,Afternoon,51.95,5.58
+U7826,16,USA,Amazon Music,Reggae,436,44,The Weeknd,Premium,Morning,20.73,18.64
+U7827,25,UK,Tidal,R&B,361,4,The Weeknd,Premium,Afternoon,80.53,31.74
+U7828,21,Japan,YouTube,Metal,249,31,Adele,Free,Morning,70.36,77.44
+U7829,25,USA,Deezer,Jazz,600,366,Billie Eilish,Premium,Night,83.72,18.14
+U7830,18,Germany,Amazon Music,Jazz,384,424,Post Malone,Free,Morning,67.63,27.74
+U7831,25,Australia,Deezer,EDM,279,495,Drake,Premium,Morning,29.6,79.25
+U7832,21,USA,YouTube,EDM,520,15,Taylor Swift,Free,Morning,44.45,41.08
+U7833,15,USA,Amazon Music,Jazz,366,242,Bad Bunny,Premium,Afternoon,40.96,28.88
+U7834,19,France,Tidal,Jazz,539,25,Bad Bunny,Free,Morning,12.88,52.57
+U7835,16,UK,Spotify,Reggae,365,186,The Weeknd,Premium,Afternoon,42.85,42.22
+U7836,25,India,Spotify,Rock,384,154,The Weeknd,Premium,Afternoon,37.66,76.8
+U7837,18,South Korea,Tidal,Hip-Hop,468,303,BTS,Free,Night,10.33,11.24
+U7838,17,India,Tidal,Rock,491,455,The Weeknd,Premium,Afternoon,77.76,64.28
+U7839,21,Brazil,Apple Music,R&B,508,403,Post Malone,Free,Night,21.53,25.93
+U7840,19,Japan,Deezer,EDM,426,32,Taylor Swift,Free,Afternoon,50.08,65.49
+U7841,16,UK,Apple Music,Classical,485,121,The Weeknd,Free,Night,72.77,68.57
+U7842,23,UK,YouTube,R&B,506,138,Bad Bunny,Premium,Night,58.36,68.68
+U7843,24,Australia,YouTube,Pop,454,126,Post Malone,Premium,Night,23.56,69.99
+U7844,23,South Korea,Deezer,Rock,421,177,The Weeknd,Free,Night,59.46,58.85
+U7845,21,Brazil,Amazon Music,R&B,298,304,Billie Eilish,Premium,Morning,70.61,15.68
+U7846,19,Japan,Tidal,Country,492,370,Bad Bunny,Premium,Afternoon,78.38,8.89
+U7847,20,Germany,YouTube,EDM,439,470,Billie Eilish,Premium,Morning,35.5,30.55
+U7848,20,India,YouTube,Rock,396,352,Adele,Free,Night,12.73,42.13
+U7849,16,South Korea,Tidal,Rock,556,150,Dua Lipa,Premium,Night,58.64,27.69
+U7850,15,Canada,YouTube,Rock,299,93,Drake,Premium,Night,28.07,60.66
+U7851,17,Brazil,Amazon Music,Pop,591,189,Post Malone,Premium,Afternoon,72.47,59.18
+U7852,19,Brazil,Spotify,Country,433,400,Dua Lipa,Premium,Morning,64.39,77.88
+U7853,16,UK,Tidal,Country,465,497,Ed Sheeran,Free,Afternoon,71.85,35.04
+U7854,16,UK,Apple Music,Rock,397,197,Taylor Swift,Premium,Morning,87.39,63.92
+U7855,24,USA,Apple Music,Rock,277,89,Ed Sheeran,Free,Afternoon,56.77,60.58
+U7856,19,France,Spotify,Pop,422,3,Dua Lipa,Free,Morning,82.34,79.15
+U7857,21,Australia,Apple Music,R&B,467,39,Taylor Swift,Premium,Night,61.35,63.01
+U7858,20,Canada,YouTube,EDM,499,319,Drake,Premium,Night,24.55,26.27
+U7859,23,France,Spotify,Jazz,416,295,Post Malone,Premium,Morning,73.94,6.15
+U7860,23,Japan,Spotify,Pop,227,322,Dua Lipa,Free,Afternoon,65.5,77.6
+U7861,18,India,Amazon Music,Jazz,289,13,Ed Sheeran,Premium,Night,88.23,58.7
+U7862,24,UK,Deezer,Hip-Hop,600,219,The Weeknd,Premium,Morning,29.49,65.94
+U7863,19,France,Amazon Music,R&B,331,91,Bad Bunny,Free,Afternoon,36.66,64.49
+U7864,24,Brazil,Apple Music,R&B,571,169,Dua Lipa,Premium,Afternoon,75.71,60.17
+U7865,19,USA,Apple Music,Hip-Hop,346,312,Post Malone,Premium,Night,15.05,61.35
+U7866,16,Germany,YouTube,EDM,418,138,Dua Lipa,Free,Afternoon,60.66,74.7
+U7867,23,Germany,Deezer,Metal,494,330,Drake,Premium,Morning,52.84,73.55
+U7868,15,France,Spotify,R&B,357,145,Billie Eilish,Free,Morning,23.52,33.44
+U7869,23,Brazil,Tidal,Pop,586,256,BTS,Premium,Afternoon,23.22,7.32
+U7870,15,Brazil,Tidal,EDM,442,230,Taylor Swift,Premium,Afternoon,74.81,7.9
+U7871,17,Germany,Amazon Music,EDM,479,192,Taylor Swift,Free,Morning,11.26,38.49
+U7872,21,Australia,Apple Music,R&B,410,64,Billie Eilish,Free,Night,69.74,67.62
+U7873,25,USA,Deezer,R&B,498,289,Billie Eilish,Premium,Morning,68.61,68.56
+U7874,19,South Korea,YouTube,Pop,585,496,Billie Eilish,Premium,Morning,61.97,35.33
+U7875,16,Brazil,Deezer,R&B,423,322,Ed Sheeran,Premium,Night,42.77,27.62
+U7876,17,South Korea,YouTube,Jazz,599,373,The Weeknd,Free,Afternoon,12.28,42.99
+U7877,24,Australia,Tidal,Classical,377,402,Drake,Premium,Night,74.14,67.43
+U7878,22,Germany,Amazon Music,Pop,508,20,Adele,Free,Night,20.07,52.73
+U7879,16,France,Amazon Music,Hip-Hop,481,397,Drake,Premium,Night,32.47,15.48
+U7880,19,France,Deezer,EDM,333,122,Billie Eilish,Free,Afternoon,85.73,32.16
+U7881,17,Germany,Deezer,Hip-Hop,455,333,Dua Lipa,Premium,Afternoon,34.16,46.65
+U7882,16,South Korea,Spotify,EDM,436,492,Ed Sheeran,Premium,Night,30.42,45.36
+U7883,24,Brazil,Deezer,Pop,354,448,Taylor Swift,Premium,Night,87.86,67.29
+U7884,21,South Korea,Tidal,Pop,469,208,Adele,Free,Night,16.89,74.9
+U7885,16,India,Tidal,R&B,449,420,Billie Eilish,Premium,Afternoon,22.87,12.53
+U7886,22,Australia,Apple Music,Hip-Hop,428,310,Ed Sheeran,Premium,Morning,45.07,21.83
+U7887,19,Japan,YouTube,Jazz,428,67,Bad Bunny,Free,Morning,73.01,34.41
+U7888,15,South Korea,Tidal,Pop,426,120,Ed Sheeran,Premium,Morning,80.74,27.23
+U7889,19,Brazil,Apple Music,Rock,400,479,Drake,Free,Morning,70.45,35.62
+U7890,17,Germany,Tidal,EDM,448,458,Billie Eilish,Premium,Night,88.08,8.05
+U7891,17,USA,YouTube,Classical,374,446,Adele,Free,Afternoon,11.37,9.95
+U7892,24,Japan,Tidal,Classical,600,193,Taylor Swift,Premium,Night,59.56,67.87
+U7893,22,Japan,Spotify,EDM,301,161,Drake,Premium,Night,19.32,12.69
+U7894,16,Brazil,Spotify,R&B,379,404,Post Malone,Premium,Morning,82.82,66.8
+U7895,24,Brazil,Spotify,Hip-Hop,387,11,Bad Bunny,Free,Afternoon,84.82,27.99
+U7896,21,Australia,Deezer,R&B,600,449,Taylor Swift,Free,Afternoon,34.25,28.19
+U7897,24,Australia,Deezer,Pop,310,302,Taylor Swift,Free,Afternoon,76.21,12.56
+U7898,23,Japan,Apple Music,EDM,475,317,Dua Lipa,Free,Afternoon,60.42,5.99
+U7899,18,Canada,Spotify,Hip-Hop,459,220,Ed Sheeran,Premium,Night,18.06,31.64
+U7900,20,South Korea,Tidal,Metal,467,490,The Weeknd,Premium,Afternoon,58.22,67.64
+U7901,20,Germany,Spotify,EDM,552,375,Drake,Premium,Afternoon,88.08,73.99
+U7902,22,South Korea,Spotify,R&B,551,27,Billie Eilish,Premium,Night,34.66,9.62
+U7903,17,France,Amazon Music,EDM,392,263,BTS,Free,Morning,10.11,7.32
+U7904,18,Australia,Amazon Music,Hip-Hop,453,430,Taylor Swift,Premium,Night,88.13,16.91
+U7905,17,USA,Tidal,Hip-Hop,258,39,Dua Lipa,Free,Afternoon,43.13,62.46
+U7906,18,Australia,Tidal,Country,444,369,Adele,Premium,Afternoon,44.48,20.36
+U7907,16,Germany,Tidal,Classical,360,123,Drake,Premium,Morning,67.01,22.31
+U7908,15,Australia,Tidal,Pop,417,254,BTS,Premium,Night,58.35,71.66
+U7909,25,South Korea,Apple Music,Jazz,275,442,Billie Eilish,Free,Night,34.17,70.61
+U7910,15,Germany,Amazon Music,EDM,473,247,Billie Eilish,Premium,Morning,18.02,55.26
+U7911,24,Brazil,Spotify,Pop,274,19,Drake,Free,Night,76.18,17.3
+U7912,15,South Korea,Deezer,Rock,449,11,Taylor Swift,Premium,Night,48.68,33.58
+U7913,23,India,Apple Music,Pop,318,369,BTS,Free,Morning,63.8,22.71
+U7914,18,UK,Deezer,Hip-Hop,354,466,Taylor Swift,Free,Afternoon,78.83,55.38
+U7915,20,UK,Apple Music,Jazz,545,146,Post Malone,Free,Night,11.44,63.49
+U7916,18,UK,Tidal,Hip-Hop,491,468,Taylor Swift,Free,Night,78.75,15.66
+U7917,20,Germany,Tidal,Country,544,227,Bad Bunny,Premium,Afternoon,70.14,72.34
+U7918,19,India,Tidal,R&B,583,30,Post Malone,Premium,Afternoon,85.74,39.71
+U7919,20,Germany,Spotify,Metal,362,266,Billie Eilish,Free,Morning,28.7,64.62
+U7920,19,India,Deezer,R&B,577,487,BTS,Free,Afternoon,35.8,8.87
+U7921,20,France,YouTube,Metal,296,126,Billie Eilish,Premium,Night,62.92,32.04
+U7922,24,India,YouTube,EDM,506,481,Bad Bunny,Premium,Night,84.06,6.11
+U7923,19,UK,Spotify,Rock,388,326,The Weeknd,Free,Afternoon,89.4,58.88
+U7924,18,South Korea,YouTube,Rock,347,199,Post Malone,Free,Afternoon,43.35,10.96
+U7925,16,USA,Tidal,Country,493,347,Ed Sheeran,Free,Night,53.14,30.37
+U7926,18,Australia,YouTube,Hip-Hop,525,201,Drake,Free,Morning,23.66,63.62
+U7927,16,UK,Deezer,Rock,522,43,BTS,Free,Night,65.52,61.16
+U7928,17,India,Spotify,Jazz,455,436,Billie Eilish,Premium,Night,76.98,53.02
+U7929,25,France,Spotify,EDM,448,187,The Weeknd,Premium,Night,73.89,57.04
+U7930,15,France,Tidal,Metal,485,283,The Weeknd,Free,Morning,37.68,53.84
+U7931,20,Japan,Spotify,EDM,464,373,Bad Bunny,Free,Morning,87.05,53.09
+U7932,24,USA,Tidal,Hip-Hop,486,42,BTS,Premium,Afternoon,19.64,31.22
+U7933,25,Germany,Amazon Music,R&B,454,361,Bad Bunny,Free,Night,49.52,7.11
+U7934,16,Brazil,YouTube,EDM,515,183,Drake,Free,Night,54.37,38.13
+U7935,16,France,Deezer,Pop,280,273,Taylor Swift,Free,Afternoon,52.93,8.41
+U7936,19,Canada,YouTube,Pop,423,229,Billie Eilish,Free,Morning,70.63,40.16
+U7937,21,France,Deezer,Hip-Hop,304,389,Post Malone,Premium,Afternoon,58.77,39.8
+U7938,25,South Korea,Spotify,Classical,461,94,BTS,Free,Morning,16.19,18.4
+U7939,17,South Korea,Apple Music,Country,591,54,Taylor Swift,Free,Afternoon,24.4,63.81
+U7940,16,South Korea,Spotify,Rock,390,206,Billie Eilish,Free,Night,52.58,57.81
+U7941,17,South Korea,YouTube,Pop,447,60,Adele,Premium,Morning,65.56,46.96
+U7942,24,Canada,Amazon Music,Rock,507,122,Bad Bunny,Premium,Night,51.14,74.43
+U7943,15,UK,YouTube,Metal,239,329,Drake,Premium,Afternoon,38.45,26.54
+U7944,19,India,Spotify,Jazz,385,410,Dua Lipa,Free,Afternoon,14.11,24.65
+U7945,16,UK,Amazon Music,Hip-Hop,470,347,The Weeknd,Premium,Night,72.87,18.76
+U7946,16,South Korea,YouTube,Pop,160,159,Ed Sheeran,Premium,Morning,49.78,45.83
+U7947,25,Germany,YouTube,Country,342,408,Bad Bunny,Premium,Night,53.11,20.4
+U7948,15,Brazil,YouTube,Metal,540,204,Post Malone,Premium,Afternoon,47.52,70.16
+U7949,18,USA,Amazon Music,Pop,530,91,Dua Lipa,Free,Morning,31.24,27.82
+U7950,25,USA,Spotify,Metal,471,379,The Weeknd,Premium,Night,32.12,41.81
+U7951,21,Australia,YouTube,Pop,519,259,Post Malone,Premium,Afternoon,15.1,44.71
+U7952,15,UK,Spotify,Pop,455,186,BTS,Premium,Night,66.61,28.07
+U7953,20,India,Spotify,Jazz,488,331,Bad Bunny,Premium,Afternoon,31.76,60.37
+U7954,25,Canada,YouTube,Rock,405,363,Drake,Premium,Morning,33.9,56.9
+U7955,19,Japan,Apple Music,EDM,446,112,Billie Eilish,Free,Morning,89.47,62.05
+U7956,20,Brazil,Deezer,Country,375,59,Ed Sheeran,Premium,Afternoon,40.87,50.44
+U7957,20,Japan,Apple Music,Metal,555,259,Drake,Premium,Night,50.86,39.51
+U7958,22,Germany,Deezer,Pop,580,26,Post Malone,Free,Afternoon,40.93,38.66
+U7959,17,Canada,Amazon Music,R&B,566,320,Bad Bunny,Free,Night,33.23,58.73
+U7960,24,Germany,Deezer,Classical,396,220,Dua Lipa,Free,Afternoon,10.49,33.27
+U7961,25,South Korea,YouTube,Rock,344,108,Billie Eilish,Premium,Morning,78.39,37.79
+U7962,16,Brazil,YouTube,Reggae,556,300,The Weeknd,Free,Afternoon,47.86,17.27
+U7963,24,Canada,Spotify,R&B,487,188,The Weeknd,Premium,Morning,67.59,55.97
+U7964,23,UK,Tidal,Pop,466,195,Ed Sheeran,Free,Afternoon,86.68,10.77
+U7965,23,Japan,Apple Music,Hip-Hop,375,109,Billie Eilish,Premium,Afternoon,10.25,79.28
+U7966,19,India,Apple Music,Metal,475,339,The Weeknd,Premium,Morning,64.0,15.78
+U7967,20,France,Amazon Music,Reggae,332,452,Drake,Free,Morning,19.51,33.72
+U7968,24,USA,Amazon Music,Pop,495,310,The Weeknd,Free,Afternoon,46.64,22.83
+U7969,16,India,Spotify,Pop,566,119,Bad Bunny,Premium,Afternoon,77.74,26.8
+U7970,24,UK,Deezer,Classical,590,417,Post Malone,Free,Morning,15.74,29.18
+U7971,25,USA,Spotify,Pop,502,61,Dua Lipa,Premium,Morning,89.16,58.87
+U7972,22,UK,Deezer,Pop,304,145,Adele,Premium,Night,56.47,18.25
+U7973,18,Germany,Spotify,Metal,454,18,Taylor Swift,Free,Afternoon,41.61,24.79
+U7974,21,USA,Deezer,Classical,600,425,Adele,Premium,Afternoon,11.58,12.59
+U7975,15,South Korea,Spotify,Metal,352,23,Post Malone,Premium,Afternoon,56.95,29.86
+U7976,25,France,Spotify,R&B,429,274,Bad Bunny,Free,Morning,49.6,75.58
+U7977,18,South Korea,Deezer,EDM,569,96,BTS,Premium,Afternoon,27.24,33.5
+U7978,15,USA,Amazon Music,Country,494,107,Billie Eilish,Free,Night,49.24,63.29
+U7979,23,Brazil,YouTube,Hip-Hop,600,305,Drake,Premium,Morning,11.04,39.62
+U7980,22,UK,Deezer,Hip-Hop,365,402,Taylor Swift,Free,Afternoon,89.95,38.72
+U7981,21,Australia,Amazon Music,Metal,341,9,Drake,Premium,Morning,36.58,66.79
+U7982,15,USA,Apple Music,R&B,551,80,BTS,Premium,Morning,48.42,7.01
+U7983,23,Japan,Tidal,Country,321,144,The Weeknd,Free,Afternoon,72.78,69.86
+U7984,22,UK,Apple Music,Pop,416,472,Ed Sheeran,Free,Afternoon,67.02,41.39
+U7985,23,South Korea,Apple Music,Reggae,429,30,Dua Lipa,Free,Afternoon,81.08,31.33
+U7986,24,Brazil,Amazon Music,R&B,533,90,Taylor Swift,Free,Afternoon,85.3,73.0
+U7987,17,Australia,Amazon Music,R&B,493,202,Post Malone,Free,Afternoon,25.15,30.49
+U7988,17,Canada,YouTube,Country,478,163,BTS,Premium,Morning,41.24,78.32
+U7989,25,South Korea,Tidal,EDM,397,25,Ed Sheeran,Free,Afternoon,64.94,75.22
+U7990,20,Germany,Amazon Music,Jazz,550,271,Adele,Premium,Afternoon,13.62,25.09
+U7991,19,Germany,Spotify,R&B,600,304,Dua Lipa,Free,Morning,67.35,30.54
+U7992,18,Canada,Deezer,Classical,501,89,Post Malone,Premium,Afternoon,10.41,65.9
+U7993,22,Australia,Spotify,Country,444,345,Drake,Premium,Afternoon,83.12,19.67
+U7994,23,South Korea,Spotify,R&B,312,29,Dua Lipa,Premium,Afternoon,67.45,59.89
+U7995,15,Canada,Spotify,Pop,374,366,The Weeknd,Free,Morning,55.24,14.69
+U7996,21,South Korea,YouTube,Hip-Hop,415,130,The Weeknd,Premium,Morning,44.32,20.42
+U7997,25,South Korea,YouTube,Reggae,384,113,Dua Lipa,Premium,Morning,89.03,42.53
+U7998,18,Australia,YouTube,Reggae,433,99,Bad Bunny,Free,Morning,68.92,60.93
+U7999,18,South Korea,Apple Music,Reggae,600,435,Taylor Swift,Free,Afternoon,74.58,60.45
+U8000,24,Canada,Apple Music,Pop,553,252,Ed Sheeran,Premium,Night,76.03,50.66
+U8001,15,Brazil,YouTube,EDM,420,346,Post Malone,Free,Night,11.77,25.41
+U8002,19,France,Apple Music,Jazz,320,102,Adele,Free,Afternoon,14.39,36.15
+U8003,20,India,Amazon Music,Jazz,562,29,Post Malone,Premium,Morning,25.88,23.46
+U8004,23,Japan,YouTube,Pop,430,20,BTS,Premium,Night,62.42,25.77
+U8005,16,South Korea,Tidal,R&B,271,221,Bad Bunny,Premium,Morning,59.92,29.24
+U8006,19,Australia,Amazon Music,Pop,503,164,The Weeknd,Premium,Afternoon,36.02,49.91
+U8007,16,Brazil,Amazon Music,Rock,532,384,Adele,Free,Morning,87.83,20.57
+U8008,23,Australia,Apple Music,Hip-Hop,205,395,Adele,Free,Afternoon,17.47,8.19
+U8009,21,France,Spotify,Pop,357,156,The Weeknd,Premium,Afternoon,72.13,56.93
+U8010,20,Australia,Tidal,Pop,425,217,Post Malone,Premium,Night,48.48,6.64
+U8011,19,Brazil,Amazon Music,Country,505,191,Billie Eilish,Free,Afternoon,43.51,77.8
+U8012,16,Germany,Spotify,Jazz,386,338,Ed Sheeran,Free,Afternoon,12.06,31.27
+U8013,25,France,YouTube,Country,356,315,Post Malone,Free,Morning,68.22,5.49
+U8014,22,France,YouTube,Rock,504,326,Billie Eilish,Free,Night,71.72,71.34
+U8015,18,India,Spotify,EDM,391,28,Post Malone,Free,Night,35.53,49.98
+U8016,19,South Korea,Amazon Music,EDM,486,169,Dua Lipa,Premium,Afternoon,51.36,66.3
+U8017,22,Japan,Spotify,R&B,329,484,Post Malone,Premium,Morning,58.52,37.62
+U8018,22,India,YouTube,EDM,307,171,Adele,Premium,Morning,39.42,31.56
+U8019,20,UK,Deezer,Jazz,507,88,Dua Lipa,Free,Morning,59.25,54.13
+U8020,18,France,Amazon Music,Classical,459,100,Dua Lipa,Free,Night,44.74,35.45
+U8021,22,Canada,Apple Music,Metal,523,14,Drake,Premium,Night,80.24,46.71
+U8022,22,Brazil,Amazon Music,Hip-Hop,384,391,Drake,Premium,Afternoon,67.48,25.83
+U8023,21,France,Spotify,Rock,359,3,The Weeknd,Premium,Afternoon,18.86,29.95
+U8024,15,USA,Tidal,Hip-Hop,564,299,Post Malone,Free,Afternoon,73.96,11.16
+U8025,20,UK,Apple Music,Pop,290,200,The Weeknd,Free,Night,37.01,63.6
+U8026,21,Japan,Deezer,Jazz,554,48,BTS,Premium,Morning,84.84,31.16
+U8027,25,Japan,Apple Music,Rock,560,443,Dua Lipa,Premium,Morning,58.27,78.12
+U8028,20,UK,YouTube,Jazz,517,371,Taylor Swift,Premium,Afternoon,12.23,24.48
+U8029,18,Brazil,Apple Music,Pop,370,410,Bad Bunny,Free,Afternoon,68.75,40.62
+U8030,21,Japan,Apple Music,Reggae,357,469,The Weeknd,Free,Afternoon,20.47,27.91
+U8031,16,Germany,Spotify,Reggae,415,457,Ed Sheeran,Free,Afternoon,80.18,57.04
+U8032,15,India,Apple Music,Rock,312,351,Ed Sheeran,Free,Night,85.86,65.62
+U8033,22,India,Amazon Music,Metal,344,267,Drake,Free,Morning,65.62,41.52
+U8034,25,Japan,Apple Music,Hip-Hop,496,349,The Weeknd,Premium,Afternoon,52.63,32.52
+U8035,24,Brazil,Deezer,Jazz,497,225,Dua Lipa,Free,Morning,58.17,60.85
+U8036,21,Japan,Tidal,Metal,335,91,BTS,Premium,Night,44.32,19.36
+U8037,15,India,Amazon Music,Classical,499,193,Bad Bunny,Free,Night,16.7,49.95
+U8038,25,USA,Spotify,Classical,478,234,The Weeknd,Premium,Morning,84.3,60.01
+U8039,19,USA,Spotify,Rock,578,24,Dua Lipa,Free,Morning,36.35,25.19
+U8040,18,Brazil,Amazon Music,Classical,489,424,Drake,Free,Morning,35.04,54.17
+U8041,24,Canada,Amazon Music,Jazz,536,455,Adele,Premium,Night,25.32,60.13
+U8042,23,France,Amazon Music,Pop,480,210,Drake,Premium,Afternoon,89.38,13.81
+U8043,23,Canada,Apple Music,Pop,528,249,Billie Eilish,Free,Morning,85.4,29.29
+U8044,18,UK,Apple Music,Classical,313,421,Adele,Premium,Morning,37.96,35.47
+U8045,25,India,Tidal,R&B,423,228,Post Malone,Free,Morning,30.81,63.19
+U8046,19,Brazil,Amazon Music,Rock,431,345,BTS,Premium,Night,74.43,47.56
+U8047,20,USA,YouTube,Country,412,258,Taylor Swift,Premium,Afternoon,43.82,38.71
+U8048,23,Brazil,Spotify,R&B,477,136,Ed Sheeran,Premium,Afternoon,87.41,28.9
+U8049,22,USA,Amazon Music,EDM,495,398,BTS,Free,Night,82.09,5.3
+U8050,16,Japan,Apple Music,EDM,472,97,Bad Bunny,Free,Night,70.75,6.52
+U8051,18,Japan,YouTube,R&B,418,113,BTS,Premium,Afternoon,17.21,23.03
+U8052,18,Japan,Spotify,Classical,365,346,Taylor Swift,Free,Morning,66.17,13.75
+U8053,25,Brazil,Tidal,Rock,539,355,Ed Sheeran,Premium,Night,88.97,13.97
+U8054,22,India,Apple Music,Rock,468,478,BTS,Free,Afternoon,39.87,50.2
+U8055,19,Australia,Tidal,Jazz,338,356,Taylor Swift,Free,Night,80.52,50.4
+U8056,23,Germany,YouTube,Jazz,417,13,Ed Sheeran,Free,Morning,42.66,8.36
+U8057,23,USA,Apple Music,Metal,269,425,Dua Lipa,Free,Night,87.7,49.54
+U8058,19,India,Apple Music,Pop,438,207,Drake,Free,Morning,62.29,15.93
+U8059,19,Canada,YouTube,Jazz,416,5,Bad Bunny,Free,Morning,17.74,33.29
+U8060,24,UK,YouTube,Rock,380,290,Ed Sheeran,Free,Night,48.33,79.22
+U8061,21,UK,Tidal,Pop,586,86,Taylor Swift,Free,Night,14.0,44.15
+U8062,16,Japan,Apple Music,R&B,325,208,Billie Eilish,Premium,Afternoon,41.61,7.56
+U8063,22,Germany,Tidal,Jazz,502,236,Billie Eilish,Premium,Morning,83.22,31.07
+U8064,21,USA,Tidal,Rock,600,38,Billie Eilish,Premium,Morning,28.59,55.31
+U8065,20,South Korea,YouTube,Classical,537,426,Drake,Premium,Night,86.04,21.84
+U8066,22,India,Tidal,Hip-Hop,432,256,The Weeknd,Free,Afternoon,18.01,77.32
+U8067,24,India,Tidal,Hip-Hop,327,483,Billie Eilish,Premium,Night,63.18,36.89
+U8068,18,South Korea,Amazon Music,EDM,306,233,BTS,Premium,Morning,87.25,6.58
+U8069,19,Australia,Spotify,EDM,396,298,Billie Eilish,Free,Afternoon,62.33,45.54
+U8070,17,Canada,Deezer,Jazz,370,407,Drake,Premium,Night,81.91,55.71
+U8071,22,Japan,Spotify,Metal,367,107,Post Malone,Premium,Night,89.27,39.19
+U8072,19,UK,Amazon Music,Jazz,404,455,Bad Bunny,Premium,Night,61.35,74.6
+U8073,18,USA,Deezer,Hip-Hop,425,93,BTS,Free,Night,72.58,72.64
+U8074,22,India,Spotify,EDM,481,498,Bad Bunny,Premium,Morning,12.58,15.42
+U8075,19,India,Amazon Music,Pop,317,320,Dua Lipa,Premium,Afternoon,44.19,11.0
+U8076,20,Japan,Spotify,R&B,370,260,The Weeknd,Premium,Night,33.07,28.42
+U8077,19,Germany,Tidal,Hip-Hop,420,106,Adele,Premium,Morning,75.93,50.6
+U8078,17,Australia,Deezer,Rock,416,285,Bad Bunny,Premium,Morning,64.21,50.11
+U8079,16,Australia,Deezer,Classical,600,277,Drake,Free,Night,59.15,25.37
+U8080,24,Germany,YouTube,R&B,457,492,Post Malone,Premium,Morning,84.52,76.32
+U8081,16,France,Apple Music,Hip-Hop,282,418,Adele,Free,Afternoon,17.13,28.05
+U8082,18,Germany,Spotify,EDM,475,242,BTS,Free,Night,86.3,65.31
+U8083,22,India,Amazon Music,R&B,487,195,BTS,Free,Morning,18.08,67.39
+U8084,16,Brazil,Amazon Music,Rock,423,194,Billie Eilish,Premium,Night,37.77,12.38
+U8085,22,Canada,Apple Music,Pop,320,190,Ed Sheeran,Premium,Night,60.42,22.44
+U8086,23,Australia,YouTube,Metal,600,7,Bad Bunny,Premium,Night,37.33,21.14
+U8087,22,South Korea,Deezer,Rock,333,19,The Weeknd,Free,Night,64.6,73.96
+U8088,18,Canada,Tidal,Rock,498,376,Taylor Swift,Premium,Morning,72.03,31.33
+U8089,15,Australia,Deezer,Hip-Hop,454,128,Drake,Premium,Night,76.28,67.73
+U8090,24,Canada,Amazon Music,EDM,492,206,Billie Eilish,Premium,Afternoon,24.36,40.85
+U8091,18,Japan,YouTube,EDM,597,350,Adele,Premium,Afternoon,24.58,39.29
+U8092,23,Japan,YouTube,Hip-Hop,488,304,Drake,Free,Morning,14.2,72.75
+U8093,17,India,YouTube,Rock,382,181,BTS,Free,Night,49.27,38.06
+U8094,16,Canada,Apple Music,Rock,540,377,Drake,Premium,Afternoon,21.02,60.86
+U8095,23,Japan,Apple Music,Metal,375,80,BTS,Premium,Afternoon,35.5,36.82
+U8096,25,USA,Tidal,Reggae,451,237,Bad Bunny,Free,Afternoon,77.23,12.64
+U8097,24,Japan,Tidal,Hip-Hop,312,53,Drake,Free,Afternoon,85.88,8.98
+U8098,23,France,Deezer,Pop,337,266,Post Malone,Premium,Morning,75.76,20.62
+U8099,17,India,Apple Music,Classical,440,48,Ed Sheeran,Free,Night,10.07,59.16
+U8100,25,France,YouTube,Reggae,470,471,Ed Sheeran,Free,Night,55.44,33.02
+U8101,22,France,Apple Music,Metal,273,330,Taylor Swift,Premium,Afternoon,23.35,39.05
+U8102,16,South Korea,Amazon Music,Pop,482,123,Post Malone,Free,Morning,40.07,12.64
+U8103,16,India,Amazon Music,Hip-Hop,357,307,The Weeknd,Free,Morning,44.24,51.72
+U8104,24,Australia,Deezer,Pop,557,175,Taylor Swift,Premium,Morning,85.43,65.25
+U8105,18,UK,YouTube,Metal,402,260,The Weeknd,Premium,Night,60.7,51.84
+U8106,23,Australia,Tidal,R&B,328,84,Adele,Free,Night,31.42,78.84
+U8107,16,UK,Amazon Music,Rock,442,251,Dua Lipa,Premium,Afternoon,61.42,6.23
+U8108,18,USA,Deezer,Rock,348,54,Adele,Free,Morning,86.14,6.18
+U8109,18,UK,Deezer,Hip-Hop,556,77,Dua Lipa,Free,Morning,14.75,42.5
+U8110,18,Japan,Tidal,R&B,435,293,Taylor Swift,Free,Afternoon,75.27,24.98
+U8111,22,South Korea,Spotify,Pop,421,251,Billie Eilish,Premium,Night,27.37,56.48
+U8112,25,India,Apple Music,R&B,491,147,BTS,Free,Afternoon,22.26,64.48
+U8113,25,Brazil,YouTube,Jazz,340,30,Ed Sheeran,Free,Night,81.9,12.68
+U8114,23,Brazil,Amazon Music,R&B,313,212,Taylor Swift,Premium,Afternoon,10.17,73.79
+U8115,17,UK,Apple Music,EDM,474,463,The Weeknd,Premium,Morning,69.28,7.24
+U8116,25,Australia,Amazon Music,Metal,331,355,Post Malone,Premium,Morning,17.0,56.62
+U8117,20,Brazil,Amazon Music,Jazz,330,30,BTS,Premium,Morning,59.44,33.83
+U8118,21,Canada,YouTube,Pop,514,469,Ed Sheeran,Free,Afternoon,59.67,55.05
+U8119,22,USA,Amazon Music,Hip-Hop,485,212,The Weeknd,Premium,Afternoon,79.02,12.32
+U8120,23,Canada,Amazon Music,R&B,316,288,The Weeknd,Free,Morning,75.8,75.27
+U8121,25,France,Spotify,Hip-Hop,376,1,Ed Sheeran,Premium,Afternoon,64.81,75.3
+U8122,21,USA,Amazon Music,Pop,349,156,Bad Bunny,Premium,Night,40.45,43.95
+U8123,21,Japan,Amazon Music,Pop,600,394,Dua Lipa,Free,Morning,23.33,43.21
+U8124,23,South Korea,Tidal,Hip-Hop,521,166,Adele,Free,Night,60.86,52.6
+U8125,17,South Korea,Apple Music,Rock,395,84,The Weeknd,Premium,Afternoon,49.76,48.5
+U8126,18,Japan,Apple Music,R&B,490,46,Bad Bunny,Premium,Morning,16.25,45.76
+U8127,21,Germany,Deezer,Hip-Hop,306,463,BTS,Free,Morning,86.44,49.18
+U8128,15,India,Deezer,Jazz,371,407,BTS,Free,Afternoon,35.16,69.39
+U8129,18,South Korea,Apple Music,Hip-Hop,445,22,Bad Bunny,Premium,Night,10.19,50.82
+U8130,22,Germany,Deezer,EDM,478,463,Adele,Premium,Night,82.13,19.69
+U8131,25,Australia,Spotify,Hip-Hop,426,411,Billie Eilish,Free,Night,56.17,73.53
+U8132,20,Australia,Spotify,Classical,459,180,Dua Lipa,Premium,Morning,68.64,21.19
+U8133,19,Germany,Apple Music,Reggae,442,329,BTS,Free,Morning,22.23,17.39
+U8134,19,Germany,Tidal,Rock,419,129,Drake,Free,Afternoon,42.38,79.77
+U8135,22,India,YouTube,Pop,407,125,Adele,Free,Morning,61.61,21.0
+U8136,20,USA,Amazon Music,Hip-Hop,395,358,Ed Sheeran,Premium,Morning,30.09,12.51
+U8137,15,UK,Apple Music,Pop,457,102,Bad Bunny,Free,Afternoon,66.12,47.14
+U8138,20,Canada,Deezer,Metal,474,178,The Weeknd,Free,Afternoon,28.7,67.03
+U8139,19,France,Deezer,Pop,454,179,Dua Lipa,Free,Night,26.74,9.56
+U8140,22,USA,Deezer,Reggae,323,76,Ed Sheeran,Free,Morning,10.95,41.75
+U8141,24,Japan,Spotify,R&B,340,415,Dua Lipa,Free,Morning,32.56,10.14
+U8142,25,France,Apple Music,Rock,473,337,Adele,Premium,Night,29.75,37.15
+U8143,21,Japan,Tidal,Metal,575,431,Post Malone,Premium,Afternoon,71.15,30.79
+U8144,18,Japan,Deezer,Pop,449,262,Ed Sheeran,Free,Afternoon,55.58,15.28
+U8145,19,UK,Deezer,Classical,396,88,Adele,Premium,Morning,24.24,74.82
+U8146,16,India,Apple Music,Pop,456,140,Bad Bunny,Premium,Night,55.45,52.61
+U8147,25,Japan,YouTube,Metal,327,177,Taylor Swift,Free,Night,28.05,68.22
+U8148,24,Australia,Deezer,Rock,559,471,Bad Bunny,Free,Morning,44.05,72.94
+U8149,24,Australia,Deezer,Pop,453,119,Post Malone,Premium,Afternoon,81.05,74.75
+U8150,18,South Korea,Amazon Music,Metal,371,347,Post Malone,Free,Afternoon,67.54,61.1
+U8151,18,France,YouTube,Pop,419,62,Post Malone,Free,Morning,62.09,28.02
+U8152,24,South Korea,Tidal,Pop,385,478,Billie Eilish,Free,Afternoon,32.53,67.16
+U8153,20,Australia,Spotify,Classical,560,324,Ed Sheeran,Premium,Morning,19.98,44.01
+U8154,22,Germany,YouTube,Rock,416,216,Post Malone,Premium,Morning,70.23,25.37
+U8155,20,Germany,Deezer,Metal,450,173,Bad Bunny,Free,Afternoon,55.43,33.93
+U8156,19,Germany,Spotify,R&B,490,178,Dua Lipa,Free,Night,59.82,27.59
+U8157,21,Brazil,Spotify,R&B,365,113,Taylor Swift,Premium,Morning,88.0,39.96
+U8158,23,UK,Tidal,Hip-Hop,453,300,Post Malone,Premium,Night,37.88,63.59
+U8159,18,UK,Tidal,Pop,461,433,Bad Bunny,Free,Afternoon,74.06,41.36
+U8160,23,USA,Tidal,Reggae,287,121,BTS,Free,Afternoon,54.72,25.09
+U8161,17,Brazil,Spotify,Pop,459,375,Drake,Free,Afternoon,28.83,11.55
+U8162,19,Germany,Amazon Music,Rock,431,284,Billie Eilish,Free,Afternoon,14.25,69.17
+U8163,25,South Korea,Spotify,Hip-Hop,447,387,Bad Bunny,Premium,Afternoon,59.28,36.3
+U8164,25,South Korea,Amazon Music,Hip-Hop,438,385,Dua Lipa,Premium,Afternoon,33.82,38.14
+U8165,25,USA,YouTube,R&B,460,20,The Weeknd,Premium,Morning,65.64,62.27
+U8166,18,South Korea,Amazon Music,Classical,562,11,Adele,Premium,Night,66.06,68.72
+U8167,24,Germany,Spotify,Classical,323,458,Ed Sheeran,Premium,Afternoon,46.44,43.33
+U8168,25,India,YouTube,Metal,402,78,Taylor Swift,Premium,Afternoon,52.92,52.42
+U8169,25,UK,Apple Music,Hip-Hop,498,288,Dua Lipa,Free,Afternoon,60.12,22.93
+U8170,15,Japan,Apple Music,Rock,481,377,Ed Sheeran,Free,Afternoon,47.49,75.12
+U8171,23,Canada,Spotify,Pop,479,252,Post Malone,Premium,Morning,80.18,47.59
+U8172,25,Australia,Apple Music,Jazz,600,4,Dua Lipa,Free,Afternoon,16.09,58.96
+U8173,23,USA,YouTube,Hip-Hop,493,6,Taylor Swift,Premium,Night,88.38,13.56
+U8174,17,USA,Tidal,Rock,542,335,Adele,Free,Night,12.7,52.76
+U8175,23,South Korea,YouTube,Hip-Hop,406,449,Adele,Free,Afternoon,26.66,32.67
+U8176,16,Brazil,Spotify,Classical,341,172,Taylor Swift,Free,Afternoon,66.66,38.75
+U8177,20,Brazil,Spotify,Classical,405,272,Ed Sheeran,Free,Afternoon,16.81,56.16
+U8178,21,Canada,YouTube,Metal,503,467,The Weeknd,Free,Afternoon,30.99,64.72
+U8179,20,Japan,Deezer,Pop,474,413,BTS,Free,Morning,22.33,31.2
+U8180,22,South Korea,YouTube,Reggae,473,271,Billie Eilish,Free,Morning,67.88,70.48
+U8181,17,Germany,Spotify,Hip-Hop,415,328,Ed Sheeran,Free,Night,56.32,21.42
+U8182,21,Canada,Tidal,Hip-Hop,399,481,Taylor Swift,Premium,Morning,15.18,47.21
+U8183,22,Japan,Deezer,Hip-Hop,418,399,Adele,Free,Morning,46.82,16.34
+U8184,21,Brazil,Deezer,Hip-Hop,504,208,Post Malone,Premium,Morning,26.69,26.69
+U8185,18,India,Spotify,Rock,515,347,Ed Sheeran,Free,Afternoon,87.41,72.15
+U8186,18,France,YouTube,Hip-Hop,339,165,Billie Eilish,Premium,Morning,18.65,5.87
+U8187,17,Australia,Tidal,EDM,507,461,BTS,Premium,Night,57.85,73.66
+U8188,20,Japan,Deezer,R&B,373,47,BTS,Premium,Night,48.55,29.63
+U8189,21,India,Tidal,Metal,480,113,Ed Sheeran,Premium,Morning,56.25,57.18
+U8190,18,Japan,YouTube,Jazz,417,174,Dua Lipa,Free,Night,86.51,11.88
+U8191,19,Japan,Apple Music,R&B,584,102,Ed Sheeran,Premium,Afternoon,37.31,53.09
+U8192,18,France,Amazon Music,Pop,395,298,Dua Lipa,Free,Afternoon,69.9,73.2
+U8193,17,USA,Apple Music,Classical,452,357,Post Malone,Premium,Afternoon,45.8,46.63
+U8194,22,India,Spotify,Pop,493,446,Taylor Swift,Free,Afternoon,62.86,32.16
+U8195,23,USA,Apple Music,Hip-Hop,352,251,Taylor Swift,Free,Night,39.26,64.51
+U8196,18,Japan,Deezer,Pop,428,311,Drake,Premium,Morning,28.18,58.45
+U8197,24,Japan,Apple Music,R&B,410,300,Post Malone,Premium,Night,16.71,13.83
+U8198,21,South Korea,Deezer,EDM,386,2,Adele,Premium,Night,18.16,54.92
+U8199,16,Japan,YouTube,R&B,393,355,Adele,Premium,Afternoon,86.75,54.84
+U8200,19,USA,Spotify,EDM,541,12,Drake,Premium,Night,73.07,61.39
+U8201,15,Japan,Deezer,Rock,378,274,Bad Bunny,Premium,Morning,29.61,28.72
+U8202,15,Brazil,Deezer,Rock,489,500,Post Malone,Premium,Afternoon,52.34,35.09
+U8203,18,USA,Tidal,Pop,465,394,Drake,Free,Night,67.14,76.99
+U8204,19,India,Tidal,EDM,302,254,Billie Eilish,Premium,Morning,38.21,48.0
+U8205,23,Australia,Amazon Music,R&B,484,160,Ed Sheeran,Premium,Night,45.21,43.13
+U8206,16,UK,Apple Music,Rock,301,419,Dua Lipa,Premium,Night,67.47,79.0
+U8207,24,Brazil,Deezer,Pop,495,430,Post Malone,Premium,Afternoon,28.21,22.21
+U8208,17,India,YouTube,R&B,387,185,Taylor Swift,Premium,Morning,52.11,34.84
+U8209,16,UK,Apple Music,Hip-Hop,436,54,Ed Sheeran,Premium,Night,26.82,61.98
+U8210,22,Australia,Spotify,Pop,312,292,Ed Sheeran,Free,Afternoon,10.27,58.48
+U8211,23,India,Tidal,Pop,447,318,Taylor Swift,Premium,Night,65.22,77.49
+U8212,21,USA,Amazon Music,Rock,523,468,Dua Lipa,Premium,Morning,66.58,54.07
+U8213,16,UK,Tidal,EDM,358,446,Post Malone,Premium,Morning,89.65,28.48
+U8214,16,Japan,Deezer,Jazz,377,115,Drake,Premium,Afternoon,24.5,34.82
+U8215,19,Brazil,Deezer,Hip-Hop,478,127,Bad Bunny,Premium,Night,69.16,11.73
+U8216,19,USA,Amazon Music,Classical,481,499,Billie Eilish,Free,Morning,85.83,74.27
+U8217,25,France,Deezer,Hip-Hop,204,164,Drake,Premium,Morning,61.57,14.65
+U8218,18,UK,Deezer,R&B,600,230,Drake,Premium,Night,87.04,45.92
+U8219,17,Germany,Deezer,Classical,485,153,Billie Eilish,Premium,Afternoon,89.55,35.1
+U8220,25,Brazil,YouTube,EDM,501,197,Drake,Premium,Morning,74.13,15.07
+U8221,16,USA,Amazon Music,Pop,421,283,Adele,Premium,Night,89.93,26.97
+U8222,15,France,YouTube,Rock,259,147,Adele,Premium,Night,60.07,52.51
+U8223,19,Japan,Deezer,Reggae,499,207,Drake,Free,Morning,49.77,7.34
+U8224,19,Australia,Amazon Music,Reggae,381,177,Ed Sheeran,Premium,Night,83.4,77.44
+U8225,21,UK,Amazon Music,Hip-Hop,487,54,Taylor Swift,Premium,Night,76.47,73.17
+U8226,24,Japan,Tidal,Jazz,414,394,The Weeknd,Premium,Afternoon,18.83,11.34
+U8227,25,USA,Apple Music,EDM,458,446,Taylor Swift,Free,Morning,34.23,70.12
+U8228,18,Germany,Apple Music,Hip-Hop,361,247,BTS,Premium,Night,30.86,29.64
+U8229,25,Canada,Amazon Music,R&B,517,103,Adele,Free,Morning,78.42,10.06
+U8230,21,France,Amazon Music,Rock,322,322,Dua Lipa,Free,Afternoon,28.67,27.96
+U8231,15,Canada,Spotify,Rock,600,268,Taylor Swift,Free,Morning,34.33,65.66
+U8232,25,India,YouTube,Metal,600,276,Bad Bunny,Premium,Night,51.51,54.93
+U8233,16,Australia,YouTube,EDM,590,298,Drake,Free,Afternoon,16.11,22.89
+U8234,21,USA,YouTube,R&B,556,359,Drake,Free,Afternoon,86.89,58.93
+U8235,23,UK,Tidal,EDM,427,21,Bad Bunny,Free,Afternoon,49.29,58.08
+U8236,17,Japan,Apple Music,Pop,546,50,Drake,Premium,Afternoon,25.25,60.71
+U8237,17,South Korea,Deezer,EDM,426,48,Billie Eilish,Free,Night,31.68,45.54
+U8238,20,South Korea,Deezer,Reggae,287,78,Dua Lipa,Premium,Morning,73.84,66.41
+U8239,24,Brazil,Apple Music,Rock,578,486,Billie Eilish,Free,Morning,60.72,53.1
+U8240,17,Australia,Amazon Music,Pop,542,366,Taylor Swift,Premium,Morning,47.18,14.4
+U8241,22,UK,Amazon Music,R&B,432,333,The Weeknd,Premium,Night,36.54,65.76
+U8242,19,UK,Deezer,Reggae,319,350,Drake,Free,Night,82.05,29.28
+U8243,16,South Korea,Deezer,Country,379,17,Taylor Swift,Premium,Afternoon,71.8,57.87
+U8244,22,Canada,Spotify,Rock,262,107,Post Malone,Free,Afternoon,67.45,55.63
+U8245,24,South Korea,YouTube,EDM,525,398,Bad Bunny,Premium,Night,45.69,30.19
+U8246,21,India,Tidal,R&B,283,232,Drake,Premium,Morning,88.48,17.12
+U8247,16,Australia,Apple Music,Classical,462,255,Billie Eilish,Free,Afternoon,66.8,57.11
+U8248,16,USA,YouTube,Metal,355,376,Ed Sheeran,Free,Afternoon,43.9,68.67
+U8249,19,South Korea,Spotify,Classical,299,38,Post Malone,Free,Afternoon,86.84,67.86
+U8250,20,Japan,YouTube,Rock,458,400,Drake,Free,Afternoon,81.65,51.98
+U8251,21,Germany,Amazon Music,Pop,403,341,Adele,Premium,Afternoon,69.2,22.05
+U8252,17,USA,Spotify,Rock,515,202,The Weeknd,Free,Afternoon,71.36,28.71
+U8253,20,USA,Apple Music,Pop,315,250,BTS,Free,Afternoon,43.9,61.59
+U8254,18,Australia,Deezer,Pop,363,38,Post Malone,Free,Night,50.59,35.81
+U8255,22,Canada,Spotify,Rock,208,103,Drake,Premium,Morning,25.34,59.93
+U8256,23,Brazil,Apple Music,R&B,227,124,Billie Eilish,Premium,Afternoon,57.63,28.21
+U8257,22,Germany,Amazon Music,Metal,600,439,Adele,Premium,Afternoon,39.6,5.47
+U8258,15,UK,Tidal,Classical,600,57,Dua Lipa,Free,Morning,37.8,50.26
+U8259,25,Canada,Deezer,Metal,444,146,Dua Lipa,Premium,Afternoon,85.85,50.06
+U8260,15,France,Deezer,Classical,357,66,Post Malone,Premium,Morning,23.2,52.06
+U8261,25,USA,Tidal,Jazz,407,143,Bad Bunny,Free,Night,76.39,25.11
+U8262,15,Japan,Spotify,Pop,518,6,Dua Lipa,Premium,Morning,32.53,65.82
+U8263,20,Australia,Apple Music,R&B,386,137,Billie Eilish,Free,Afternoon,12.31,41.56
+U8264,16,UK,Amazon Music,Pop,458,362,Billie Eilish,Premium,Afternoon,13.26,62.17
+U8265,16,Germany,Amazon Music,Pop,434,384,Post Malone,Premium,Night,44.34,50.83
+U8266,22,Brazil,Spotify,Pop,381,190,Billie Eilish,Premium,Afternoon,46.36,36.2
+U8267,23,Japan,YouTube,Metal,385,354,Dua Lipa,Free,Afternoon,35.63,55.97
+U8268,16,Germany,YouTube,Jazz,463,310,Adele,Premium,Morning,63.5,48.12
+U8269,25,Japan,Amazon Music,Reggae,342,452,The Weeknd,Premium,Afternoon,48.83,43.3
+U8270,18,Australia,Deezer,Reggae,478,403,Billie Eilish,Free,Night,15.95,53.64
+U8271,18,India,Tidal,Country,390,115,Ed Sheeran,Premium,Morning,37.86,11.44
+U8272,18,Germany,Amazon Music,Pop,447,295,Taylor Swift,Free,Afternoon,18.17,73.26
+U8273,20,France,Spotify,Metal,566,394,BTS,Free,Afternoon,15.05,30.13
+U8274,16,Australia,Tidal,Metal,419,153,Dua Lipa,Premium,Night,26.68,21.85
+U8275,19,Japan,Deezer,Metal,522,287,Billie Eilish,Free,Afternoon,66.05,62.88
+U8276,17,South Korea,Deezer,Pop,265,201,Dua Lipa,Free,Morning,65.68,22.34
+U8277,15,India,Spotify,Pop,390,155,BTS,Free,Afternoon,78.91,79.67
+U8278,19,Germany,Amazon Music,Country,438,100,Ed Sheeran,Premium,Afternoon,70.51,36.53
+U8279,22,Japan,Amazon Music,Hip-Hop,600,18,BTS,Free,Afternoon,52.84,27.24
+U8280,23,USA,Amazon Music,EDM,249,375,Adele,Free,Afternoon,35.02,9.65
+U8281,18,Brazil,Deezer,Rock,426,410,Adele,Premium,Afternoon,10.48,8.13
+U8282,18,South Korea,Spotify,Pop,573,326,Post Malone,Free,Night,61.77,12.13
+U8283,23,India,Tidal,Pop,360,121,Ed Sheeran,Premium,Night,33.19,5.38
+U8284,22,USA,Tidal,Reggae,415,10,The Weeknd,Premium,Night,30.02,29.53
+U8285,24,South Korea,Spotify,Metal,467,316,Ed Sheeran,Premium,Afternoon,87.98,28.28
+U8286,24,Brazil,Amazon Music,Country,453,100,Post Malone,Premium,Afternoon,23.95,37.25
+U8287,24,Japan,Deezer,Hip-Hop,584,275,Adele,Free,Afternoon,12.61,22.47
+U8288,25,South Korea,YouTube,Hip-Hop,478,486,Drake,Free,Afternoon,85.94,9.7
+U8289,19,Brazil,Tidal,EDM,561,3,Taylor Swift,Free,Morning,34.49,10.34
+U8290,19,Germany,Spotify,Rock,401,289,Post Malone,Free,Afternoon,41.48,18.66
+U8291,18,France,Spotify,Pop,365,498,Ed Sheeran,Premium,Afternoon,16.49,28.74
+U8292,17,France,Deezer,Classical,414,168,Drake,Premium,Night,42.33,16.1
+U8293,23,Australia,YouTube,Reggae,325,408,BTS,Premium,Afternoon,87.77,32.38
+U8294,22,South Korea,Deezer,Rock,481,415,Drake,Free,Night,65.52,74.16
+U8295,23,Germany,YouTube,EDM,398,244,Ed Sheeran,Premium,Night,47.91,24.62
+U8296,16,Brazil,Deezer,EDM,371,154,Dua Lipa,Premium,Morning,34.61,17.63
+U8297,20,Germany,Deezer,Pop,482,341,Ed Sheeran,Premium,Afternoon,39.29,54.85
+U8298,17,South Korea,YouTube,Hip-Hop,326,310,The Weeknd,Premium,Afternoon,58.9,41.81
+U8299,24,Brazil,Apple Music,Rock,508,239,Ed Sheeran,Premium,Morning,30.37,8.54
+U8300,17,Canada,Spotify,EDM,390,97,Adele,Free,Night,22.17,64.08
+U8301,16,Brazil,Deezer,Rock,545,373,Billie Eilish,Free,Afternoon,65.7,58.64
+U8302,21,Australia,Apple Music,Metal,398,106,Bad Bunny,Premium,Night,79.55,78.29
+U8303,24,India,Deezer,Hip-Hop,495,68,BTS,Free,Night,82.12,75.36
+U8304,25,Canada,Apple Music,Pop,452,34,Taylor Swift,Free,Morning,77.31,48.81
+U8305,16,India,Deezer,Pop,506,224,Drake,Premium,Morning,52.45,56.44
+U8306,18,UK,Amazon Music,Pop,445,61,Bad Bunny,Premium,Night,73.1,35.71
+U8307,16,USA,Deezer,Rock,277,168,Ed Sheeran,Free,Afternoon,84.1,71.63
+U8308,18,South Korea,Spotify,Classical,531,121,Post Malone,Free,Morning,11.89,46.46
+U8309,20,USA,Deezer,Metal,427,230,BTS,Premium,Afternoon,42.98,29.41
+U8310,18,Australia,Apple Music,R&B,510,389,Drake,Premium,Morning,26.34,5.71
+U8311,15,Australia,Tidal,EDM,501,226,Taylor Swift,Free,Night,89.73,48.98
+U8312,20,Brazil,Amazon Music,Pop,362,279,Taylor Swift,Premium,Night,84.36,44.4
+U8313,15,Brazil,Tidal,EDM,348,72,Dua Lipa,Free,Morning,74.17,65.88
+U8314,17,India,Apple Music,EDM,497,57,Dua Lipa,Premium,Night,33.68,19.02
+U8315,15,Australia,YouTube,Metal,406,489,Adele,Free,Night,86.16,66.15
+U8316,15,USA,Spotify,Rock,524,310,Dua Lipa,Premium,Afternoon,12.36,6.15
+U8317,19,South Korea,Apple Music,Hip-Hop,418,8,Ed Sheeran,Premium,Night,25.06,49.04
+U8318,24,Brazil,Amazon Music,Hip-Hop,532,283,Bad Bunny,Premium,Afternoon,59.35,34.76
+U8319,23,France,Tidal,Pop,475,6,Adele,Premium,Afternoon,73.44,29.86
+U8320,16,Brazil,Deezer,Country,462,39,Dua Lipa,Free,Afternoon,80.68,37.49
+U8321,15,Canada,Deezer,Pop,399,187,Drake,Free,Night,34.05,21.77
+U8322,18,France,Apple Music,Pop,457,329,Bad Bunny,Free,Morning,41.27,18.76
+U8323,22,France,Apple Music,Hip-Hop,548,311,Dua Lipa,Free,Afternoon,46.39,65.37
+U8324,23,UK,YouTube,Classical,430,396,The Weeknd,Free,Afternoon,12.18,22.08
+U8325,24,UK,Apple Music,Rock,485,90,Billie Eilish,Free,Night,79.11,60.27
+U8326,18,Germany,Deezer,R&B,439,96,Drake,Premium,Afternoon,37.05,58.34
+U8327,16,Brazil,Spotify,EDM,447,267,Taylor Swift,Free,Afternoon,25.96,7.5
+U8328,15,France,YouTube,Pop,599,435,Billie Eilish,Free,Night,42.74,71.07
+U8329,16,UK,Deezer,Metal,549,362,Dua Lipa,Premium,Night,66.84,64.19
+U8330,15,South Korea,Deezer,Hip-Hop,443,335,Dua Lipa,Premium,Afternoon,79.67,64.7
+U8331,24,Germany,YouTube,Pop,455,48,BTS,Free,Afternoon,27.24,65.68
+U8332,17,South Korea,YouTube,Rock,368,440,Drake,Premium,Afternoon,23.82,48.69
+U8333,24,Australia,Deezer,Pop,419,493,Adele,Free,Morning,85.49,79.49
+U8334,21,France,YouTube,Pop,464,292,Taylor Swift,Premium,Night,54.07,18.43
+U8335,20,Brazil,Tidal,Classical,516,169,The Weeknd,Free,Morning,39.27,10.42
+U8336,20,Germany,Apple Music,Rock,506,332,Ed Sheeran,Premium,Afternoon,25.96,57.81
+U8337,24,Japan,YouTube,Hip-Hop,330,322,Adele,Premium,Morning,89.61,27.04
+U8338,15,USA,Tidal,EDM,528,465,Dua Lipa,Free,Afternoon,67.53,50.61
+U8339,16,France,Amazon Music,Jazz,427,56,Post Malone,Premium,Morning,27.44,34.37
+U8340,19,India,Apple Music,Pop,341,258,Ed Sheeran,Free,Morning,17.32,30.01
+U8341,19,Germany,YouTube,Pop,562,355,Post Malone,Premium,Night,25.96,71.98
+U8342,21,Japan,Apple Music,R&B,574,175,Drake,Free,Morning,29.83,15.65
+U8343,23,Germany,Amazon Music,R&B,460,421,Taylor Swift,Premium,Morning,18.9,19.17
+U8344,21,India,Spotify,Reggae,502,33,Post Malone,Premium,Morning,28.39,55.08
+U8345,17,India,Deezer,EDM,508,53,BTS,Premium,Afternoon,19.36,63.69
+U8346,18,USA,Tidal,Pop,568,396,The Weeknd,Free,Afternoon,40.23,67.41
+U8347,23,Japan,YouTube,Rock,504,63,Taylor Swift,Free,Morning,48.9,22.33
+U8348,17,Germany,Apple Music,R&B,309,210,Post Malone,Free,Morning,46.43,71.15
+U8349,20,France,Spotify,Pop,600,141,Adele,Premium,Night,76.33,50.71
+U8350,20,France,Spotify,Rock,536,345,Dua Lipa,Premium,Afternoon,30.33,66.73
+U8351,23,India,Apple Music,Hip-Hop,387,6,Bad Bunny,Premium,Night,80.96,10.14
+U8352,22,Germany,YouTube,Metal,337,179,Billie Eilish,Premium,Night,82.64,31.76
+U8353,20,Japan,Deezer,Metal,483,494,Adele,Free,Night,86.78,44.36
+U8354,18,Japan,Apple Music,EDM,409,185,Bad Bunny,Premium,Night,24.49,48.27
+U8355,19,Canada,Amazon Music,Reggae,466,300,Drake,Premium,Morning,29.67,12.43
+U8356,19,USA,Deezer,Reggae,506,495,Billie Eilish,Premium,Night,59.91,45.39
+U8357,17,Canada,Deezer,Pop,381,304,Taylor Swift,Premium,Morning,21.29,54.9
+U8358,21,Australia,Apple Music,EDM,329,378,Ed Sheeran,Premium,Afternoon,16.87,32.12
+U8359,17,India,Tidal,R&B,472,480,Billie Eilish,Premium,Morning,15.91,42.55
+U8360,22,Japan,Tidal,Pop,384,309,Bad Bunny,Premium,Morning,58.49,26.94
+U8361,23,USA,Spotify,EDM,449,417,The Weeknd,Free,Night,74.37,70.28
+U8362,25,USA,Tidal,Hip-Hop,307,255,Adele,Premium,Night,30.72,49.93
+U8363,16,India,Deezer,Reggae,411,408,Taylor Swift,Free,Night,84.67,46.34
+U8364,23,USA,Apple Music,EDM,503,321,Taylor Swift,Premium,Night,73.35,75.82
+U8365,15,Brazil,YouTube,Classical,493,170,Taylor Swift,Premium,Morning,16.21,54.86
+U8366,18,UK,Spotify,EDM,360,280,BTS,Premium,Afternoon,42.59,25.98
+U8367,16,South Korea,YouTube,Pop,324,168,Ed Sheeran,Free,Night,15.46,53.13
+U8368,16,France,Tidal,Metal,436,199,Ed Sheeran,Free,Morning,83.21,77.11
+U8369,16,Canada,Deezer,Pop,488,146,Taylor Swift,Free,Night,69.42,6.77
+U8370,15,Germany,Spotify,Pop,473,246,Drake,Premium,Night,64.92,51.99
+U8371,24,France,Tidal,EDM,386,174,Adele,Free,Night,64.62,16.76
+U8372,15,Japan,Amazon Music,R&B,463,314,Billie Eilish,Premium,Night,32.83,66.23
+U8373,19,Brazil,YouTube,EDM,578,185,Billie Eilish,Free,Night,84.68,53.04
+U8374,22,Germany,YouTube,Pop,454,246,Dua Lipa,Premium,Morning,83.81,75.26
+U8375,25,Canada,Apple Music,EDM,280,71,BTS,Premium,Morning,69.16,55.21
+U8376,24,UK,Amazon Music,Hip-Hop,454,194,Bad Bunny,Premium,Morning,47.52,6.29
+U8377,16,UK,Amazon Music,Pop,600,178,Drake,Premium,Night,13.79,43.27
+U8378,25,Canada,YouTube,Rock,313,481,Ed Sheeran,Free,Morning,12.28,72.77
+U8379,22,India,YouTube,Pop,438,224,The Weeknd,Premium,Morning,21.07,22.42
+U8380,16,South Korea,Spotify,Hip-Hop,413,11,Bad Bunny,Free,Afternoon,57.66,11.22
+U8381,19,France,Tidal,R&B,444,155,Post Malone,Free,Morning,73.84,58.98
+U8382,25,UK,Deezer,Jazz,453,365,Drake,Free,Morning,85.87,42.68
+U8383,19,Germany,Amazon Music,Hip-Hop,543,83,The Weeknd,Free,Night,24.04,8.57
+U8384,17,Japan,Amazon Music,EDM,443,82,Billie Eilish,Premium,Morning,32.05,25.99
+U8385,24,Australia,Tidal,Hip-Hop,556,187,Post Malone,Free,Afternoon,14.35,29.5
+U8386,25,Canada,Spotify,Reggae,424,179,Bad Bunny,Premium,Morning,89.11,55.08
+U8387,25,Brazil,Amazon Music,Hip-Hop,402,241,Billie Eilish,Free,Night,72.47,40.37
+U8388,25,South Korea,Deezer,Hip-Hop,371,18,Billie Eilish,Premium,Morning,48.46,41.53
+U8389,24,UK,Spotify,EDM,262,361,The Weeknd,Premium,Night,56.05,65.49
+U8390,19,USA,Apple Music,Hip-Hop,461,107,Adele,Free,Night,54.98,25.88
+U8391,17,Brazil,YouTube,Pop,600,356,Taylor Swift,Free,Night,30.36,55.44
+U8392,21,Japan,Deezer,Pop,479,283,Dua Lipa,Free,Night,24.85,32.56
+U8393,17,Japan,Deezer,R&B,500,102,Post Malone,Free,Morning,33.77,36.37
+U8394,20,UK,Amazon Music,R&B,396,235,Taylor Swift,Free,Morning,29.78,46.69
+U8395,22,UK,Tidal,R&B,412,19,Ed Sheeran,Premium,Afternoon,54.61,57.17
+U8396,25,USA,YouTube,Classical,529,351,BTS,Free,Night,34.67,75.88
+U8397,18,Brazil,Tidal,EDM,600,152,The Weeknd,Premium,Afternoon,68.31,25.17
+U8398,17,India,Tidal,Country,576,192,Taylor Swift,Free,Afternoon,55.44,12.78
+U8399,23,Brazil,YouTube,Jazz,511,79,Adele,Free,Morning,52.59,37.16
+U8400,15,South Korea,Spotify,Classical,438,183,Taylor Swift,Premium,Morning,86.09,46.0
+U8401,21,Canada,Apple Music,Jazz,455,198,Post Malone,Premium,Morning,35.8,22.1
+U8402,23,Canada,Tidal,EDM,363,113,Drake,Premium,Night,60.82,71.78
+U8403,21,India,Deezer,Hip-Hop,297,490,Dua Lipa,Premium,Night,10.02,64.91
+U8404,19,Germany,YouTube,EDM,328,140,Adele,Free,Morning,68.95,42.02
+U8405,24,Canada,Amazon Music,Pop,440,91,The Weeknd,Premium,Afternoon,50.21,38.75
+U8406,19,Australia,Apple Music,Rock,407,275,Adele,Free,Afternoon,26.68,8.06
+U8407,22,India,Spotify,Pop,295,160,Post Malone,Premium,Night,10.14,45.26
+U8408,20,India,Amazon Music,Pop,431,227,Taylor Swift,Premium,Night,66.55,49.68
+U8409,15,Canada,Tidal,Country,405,363,Billie Eilish,Free,Night,63.02,71.86
+U8410,20,France,Tidal,R&B,324,40,Taylor Swift,Premium,Afternoon,63.23,42.58
+U8411,15,Brazil,Tidal,Rock,400,255,Drake,Free,Night,45.0,16.8
+U8412,25,Japan,Amazon Music,EDM,405,11,The Weeknd,Free,Morning,61.14,18.5
+U8413,21,Canada,Deezer,Rock,376,22,Billie Eilish,Free,Afternoon,55.71,16.99
+U8414,19,India,Deezer,Country,523,47,Adele,Free,Night,29.12,75.38
+U8415,20,Germany,Spotify,R&B,254,81,Post Malone,Premium,Afternoon,51.51,64.5
+U8416,21,Germany,Spotify,R&B,246,175,Taylor Swift,Free,Afternoon,51.17,66.85
+U8417,17,Australia,YouTube,Rock,435,468,Adele,Premium,Night,75.89,68.02
+U8418,18,USA,Apple Music,EDM,444,454,Dua Lipa,Free,Night,44.69,12.17
+U8419,19,Brazil,Spotify,Jazz,473,52,Ed Sheeran,Premium,Night,44.89,57.66
+U8420,17,France,Spotify,Reggae,384,496,Drake,Premium,Afternoon,88.74,57.82
+U8421,23,USA,Apple Music,EDM,348,318,Billie Eilish,Premium,Night,81.55,21.86
+U8422,16,Brazil,Deezer,EDM,434,277,BTS,Free,Afternoon,29.4,41.8
+U8423,24,Canada,Spotify,EDM,393,397,BTS,Free,Night,82.82,54.68
+U8424,18,South Korea,Apple Music,EDM,582,243,Post Malone,Free,Morning,21.05,72.29
+U8425,21,Japan,Apple Music,Reggae,404,133,Adele,Free,Night,78.27,13.28
+U8426,16,South Korea,Amazon Music,Jazz,430,265,Dua Lipa,Free,Morning,24.68,71.91
+U8427,19,Brazil,Spotify,EDM,600,363,Ed Sheeran,Free,Night,44.06,74.17
+U8428,23,Germany,Apple Music,EDM,416,342,Dua Lipa,Premium,Morning,88.7,74.26
+U8429,17,Australia,Apple Music,EDM,488,85,Dua Lipa,Free,Morning,17.78,5.36
+U8430,16,Japan,Apple Music,Pop,496,470,Taylor Swift,Premium,Morning,77.18,21.57
+U8431,20,India,Spotify,Rock,504,143,Dua Lipa,Premium,Night,49.58,56.84
+U8432,16,USA,YouTube,Classical,463,410,Ed Sheeran,Premium,Afternoon,18.9,29.13
+U8433,18,USA,Spotify,R&B,453,156,Bad Bunny,Premium,Night,86.19,9.58
+U8434,19,South Korea,YouTube,Hip-Hop,445,32,Adele,Premium,Morning,53.94,62.21
+U8435,21,Brazil,Spotify,Jazz,380,499,Post Malone,Free,Night,80.44,7.14
+U8436,22,France,Spotify,Jazz,466,295,Dua Lipa,Free,Morning,79.52,38.45
+U8437,22,Brazil,Apple Music,Hip-Hop,600,108,Adele,Premium,Morning,11.19,76.06
+U8438,24,Australia,Amazon Music,R&B,550,1,Drake,Free,Morning,31.2,38.01
+U8439,15,South Korea,YouTube,R&B,464,65,Dua Lipa,Free,Night,36.96,73.38
+U8440,18,India,Tidal,Metal,516,85,Taylor Swift,Free,Afternoon,52.79,35.67
+U8441,15,UK,Amazon Music,Pop,352,463,Ed Sheeran,Premium,Night,15.77,31.0
+U8442,15,USA,Amazon Music,Hip-Hop,410,89,Billie Eilish,Free,Night,41.13,13.05
+U8443,17,USA,Amazon Music,Rock,525,81,Ed Sheeran,Free,Morning,75.17,31.85
+U8444,21,Japan,Spotify,Pop,576,419,Post Malone,Premium,Afternoon,23.87,30.27
+U8445,24,India,Apple Music,EDM,362,440,The Weeknd,Premium,Afternoon,66.1,68.48
+U8446,23,South Korea,Tidal,Classical,389,105,Drake,Premium,Afternoon,46.83,73.98
+U8447,22,Brazil,YouTube,Pop,600,326,Dua Lipa,Free,Night,15.67,6.64
+U8448,23,Australia,Spotify,Rock,444,268,Taylor Swift,Premium,Afternoon,24.2,12.37
+U8449,16,South Korea,Spotify,Reggae,600,289,Adele,Free,Night,21.3,53.24
+U8450,24,South Korea,Spotify,Rock,455,156,Post Malone,Premium,Afternoon,59.58,41.35
+U8451,24,Japan,Spotify,Rock,458,376,BTS,Premium,Morning,17.0,27.26
+U8452,16,India,Apple Music,Rock,406,441,The Weeknd,Free,Night,75.84,24.49
+U8453,20,Germany,Apple Music,Hip-Hop,525,363,Billie Eilish,Free,Morning,74.53,21.85
+U8454,24,South Korea,Amazon Music,Pop,564,452,BTS,Free,Night,16.42,44.4
+U8455,20,Germany,Deezer,R&B,337,56,Adele,Free,Afternoon,81.05,6.31
+U8456,24,Germany,Amazon Music,EDM,402,329,BTS,Premium,Afternoon,86.72,60.41
+U8457,25,South Korea,Spotify,Hip-Hop,522,500,Drake,Free,Morning,13.5,27.53
+U8458,20,France,Tidal,Pop,423,268,Taylor Swift,Premium,Night,86.02,37.01
+U8459,15,France,Spotify,Metal,388,471,Post Malone,Premium,Morning,32.37,44.52
+U8460,18,South Korea,Amazon Music,Pop,531,175,Dua Lipa,Free,Morning,63.18,20.85
+U8461,17,Brazil,Apple Music,Jazz,540,449,Bad Bunny,Free,Night,24.0,71.27
+U8462,20,France,Deezer,EDM,392,470,Taylor Swift,Free,Night,75.39,56.15
+U8463,21,Australia,Apple Music,R&B,455,312,Bad Bunny,Premium,Afternoon,77.35,70.26
+U8464,20,France,YouTube,Hip-Hop,320,353,Bad Bunny,Free,Afternoon,88.26,40.65
+U8465,17,Germany,Amazon Music,Pop,350,262,The Weeknd,Premium,Afternoon,89.39,37.43
+U8466,18,Australia,Amazon Music,Rock,447,159,Ed Sheeran,Free,Afternoon,16.09,22.78
+U8467,22,South Korea,Amazon Music,Jazz,438,269,Post Malone,Premium,Night,62.64,45.86
+U8468,15,Japan,Apple Music,Hip-Hop,343,482,Post Malone,Free,Morning,31.86,49.48
+U8469,17,USA,Deezer,EDM,367,8,Drake,Free,Night,20.06,36.49
+U8470,24,USA,Spotify,EDM,334,103,Post Malone,Free,Night,21.92,15.9
+U8471,16,South Korea,Apple Music,Hip-Hop,478,250,Dua Lipa,Premium,Morning,84.91,25.48
+U8472,19,USA,Deezer,Rock,248,170,Drake,Free,Morning,64.69,6.07
+U8473,17,India,Deezer,Pop,339,312,Ed Sheeran,Free,Afternoon,14.06,28.93
+U8474,16,USA,YouTube,Rock,258,181,BTS,Premium,Afternoon,88.73,48.55
+U8475,19,USA,Spotify,Pop,475,330,Billie Eilish,Premium,Night,74.62,76.67
+U8476,20,Brazil,Apple Music,Rock,264,54,Bad Bunny,Free,Afternoon,34.75,18.34
+U8477,16,Germany,Spotify,EDM,438,167,The Weeknd,Free,Afternoon,47.68,9.16
+U8478,15,France,Spotify,Rock,591,347,Billie Eilish,Free,Night,68.12,27.22
+U8479,16,Canada,YouTube,EDM,594,236,Drake,Premium,Night,64.08,16.76
+U8480,22,France,Amazon Music,Country,263,357,Bad Bunny,Free,Afternoon,47.05,57.16
+U8481,24,France,Deezer,Rock,463,319,Taylor Swift,Premium,Afternoon,51.0,5.43
+U8482,16,Germany,YouTube,Classical,341,165,BTS,Free,Morning,13.48,78.56
+U8483,18,UK,Deezer,Hip-Hop,322,215,Drake,Free,Night,50.06,69.17
+U8484,18,Germany,Tidal,EDM,424,483,Bad Bunny,Free,Night,37.23,41.8
+U8485,18,Japan,Apple Music,Pop,552,482,Taylor Swift,Free,Afternoon,32.82,74.06
+U8486,17,France,Spotify,EDM,492,18,Post Malone,Premium,Afternoon,31.58,52.1
+U8487,15,France,Amazon Music,R&B,367,353,BTS,Free,Night,61.92,79.52
+U8488,20,France,Tidal,Metal,502,246,Post Malone,Free,Afternoon,44.35,25.87
+U8489,18,USA,Tidal,Rock,222,1,Billie Eilish,Premium,Afternoon,44.07,79.76
+U8490,18,Canada,Tidal,R&B,363,318,The Weeknd,Free,Morning,22.75,18.52
+U8491,17,Brazil,Spotify,Hip-Hop,357,12,Bad Bunny,Free,Morning,86.94,31.5
+U8492,25,France,Deezer,Pop,442,160,Billie Eilish,Premium,Night,27.93,75.14
+U8493,21,Brazil,Deezer,Classical,416,346,Bad Bunny,Premium,Afternoon,42.5,32.79
+U8494,19,Canada,Apple Music,Hip-Hop,422,407,Drake,Premium,Afternoon,25.23,20.74
+U8495,17,Australia,Apple Music,Pop,418,207,Drake,Premium,Night,66.25,9.46
+U8496,23,India,Spotify,Country,437,405,Ed Sheeran,Free,Morning,44.9,16.17
+U8497,24,USA,Deezer,Reggae,486,420,Taylor Swift,Premium,Night,43.1,31.64
+U8498,15,Canada,Amazon Music,R&B,449,224,Post Malone,Premium,Night,80.0,36.59
+U8499,25,UK,Deezer,EDM,408,87,Billie Eilish,Free,Afternoon,70.76,45.68
