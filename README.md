@@ -1,6 +1,6 @@
 # 🎵 Music Habits Age Predictor
 
-Programa en Python que analiza los hábitos musicales de una persona, le muestra su perfil musical y estima su edad usando una **regresion lineal simple** calculada a partir de una base de datos de 5,000 usuarios de plataformas de streaming (`database.csv`).
+Es un programa en python que analiza los hábitos musicales de una persona, le muestra su perfil musical y estima su edad usando una **regresion lineal simple** calculada a partir de una base de datos de 7,500 usuarios de plataformas de streaming (`database.csv`).
 
 ## Contexto
 
@@ -8,27 +8,25 @@ Hoy casi todas las personas escuchan musica todos los días: en el transporte, m
 
 Este proyecto busca hacer algo parecido pero desde la consola: el usuario responde un cuestionario sobre cuántas horas escucha música, en qué momentos la escucha y qué tan seguido escucha 16 géneros distintos. Con esas respuestas el programa calcula datos curiosos, encuentra su perfil musical, estima su edad comparándolo con miles de personas y le muestra recomendaciones que dejaron otros usuarios.
 
-## ¿Por qué se hizo este proyecto?
+## ¿Por que se hizo este proyecto?
 
-- Para aplicar en un solo programa todo lo visto en el curso de Fundamentos de Programación: operadores, condicionales, ciclos, listas, matrices, cadenas, archivos y funciones.
-- Porque la música es algo que le interesa a casi todo el mundo (y mi favorito en especial), así que el programa es facil de probar y entretenido de usar.
-- Para entender, de forma muy basica, como funciona un modelo que "aprende" de datos (la regresión lineal), programandolo a mano y sin librerías externas.
+Para aplicar en un solo programa todo lo visto en el curso de Fundamentos de Programación: operadores, condicionales, ciclos, listas, matrices, cadenas, archivos y funciones. Ademas porque la música es algo que le interesa a casi todo el mundo (y mi favorito en especial), así que el programa es facil de probar y entretenido de usar y tambien para entender, de forma muy basica, como funciona un modelo que "aprende" de datos (la regresión lineal), programandolo a mano y sin librerías externas.
 
-## ¿Para qué sirve?
+## ¿Para que sirve?
 
-- Le da al usuario un resumen de sus habitos musicales (que parte de su día y de su año pasa escuchando musica).
-- Le dice qué perfil musical tiene segun los generos que mas escucha.
-- Muestra como se puede usar una base de datos real para hacer una estimacion (la edad) con matematicas sencillas.
-- Funciona como una pequeña comunidad: cada usuario deja una recomendación de su género favorito que los siguientes usuarios pueden leer.
+1. Le da al usuario un resumen de sus habitos musicales (que parte de su día y de su año pasa escuchando musica).
+2. Le dice qué perfil musical tiene segun los generos que mas escucha.
+3. Muestra como se puede usar una base de datos real para hacer una estimacion (la edad) con matematicas sencillas.
+4. Funciona como una pequeña comunidad: cada usuario deja una recomendación de su género favorito que los siguientes usuarios pueden leer.
 
 ## Requisitos
 
 - **Python 3.8 o superior**.
 - **No necesita instalar ninguna librería.** Solo se usa el módulo `time`, que ya viene incluido con Python.
 
-## Instalación y ejecución
+## Instalacion y ejecucion
 
-1. Clona este repositorio:
+1. Clona este repositorio primero en la linea de comandos:
    ```
    git clone https://github.com/JuanJuarez-ia/TEC-Fundamentos-de-Programacion.git
    ```
