@@ -1,3 +1,8 @@
+# Explicacion de funciones externas utilizadas y referencias al API oficial de Python:
+# time.sleep(segundos): Pausa la ejecucion del programa durante los segundos indicados para simular el tiempo de procesamiento en consola
+#   Referencia API: https://docs.python.org/3/library/time.html#time.sleep
+# round(numero, ndigits): Redondea valores flotantes
+#   Referencia API: https://docs.python.org/3/library/functions.html#round
 import time
 
 ARCHIVO_DATOS = "database.csv"
