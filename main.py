@@ -3,8 +3,8 @@ import analiticas
 
 
 def pedir_entero(mensaje, minimo, maximo):
-    valido = False
     numero = 0
+    valido = False
     while not valido:
         texto = input(mensaje).strip()
         if texto.isdigit():
@@ -19,19 +19,30 @@ def pedir_entero(mensaje, minimo, maximo):
 
 
 def pedir_si_no(mensaje):
-    valido = False
+    opciones_si = ["yes", "y", "si", "s", "SI", "yeah"]
+    opciones_no = ["no", "n", "not"]
     resultado = 0
+    valido = False
     while not valido:
+        # strip quita espacios y lower pasa todo a minusculas
         texto = input(mensaje).strip().lower()
-        if texto in ["yes", "y", "si", "s"]:
+        if texto in opciones_si:
             resultado = 1
             valido = True
-        elif texto in ["no", "n"]:
+        elif texto in opciones_no:
             resultado = 0
             valido = True
         else:
             print("Responde solo Yes o No, por favor.")
     return resultado
+
+
+def mostrar_menu_generos():
+    print("\nDe la siguiente lista, escribe el NUMERO de tu genero favorito:")
+    print("1. Clasica   2. Country   3. EDM       4. Folk")
+    print("5. Gospel    6. Hip hop   7. Jazz      8. K pop")
+    print("9. Latina    10. Lofi     11. Metal    12. Pop")
+    print("13. R&B      14. Rap      15. Rock     16. Videojuegos")
 
 
 def respuestas_user():
@@ -46,7 +57,8 @@ def respuestas_user():
     respuestas.append(pedir_si_no(
         "Escuchas musica en idiomas no nativos al tuyo? Yes/No: "))
 
-    print("\nEn las siguientes preguntas podras responder del 1 al 4 siendo 1 'NUNCA' y 4 'SIEMPRE'")
+    print("\nEn las siguientes preguntas podras responder del 1 al 4 "
+          "siendo 1 'NUNCA' y 4 'SIEMPRE'")
 
     generos_musicales = [
         "clasica", "country", "EDM", "folk", "gospel", "hip hop",
@@ -58,30 +70,34 @@ def respuestas_user():
         mensaje = f"Que tan frecuente escuchas musica {genero}? (1-4): "
         respuestas.append(pedir_entero(mensaje, 1, 4))
 
-    print("\nDe la siguiente lista, escribe el NUMERO de tu genero favorito:")
-    print("1. Clasica   2. Country   3. EDM       4. Folk")
-    print("5. Gospel    6. Hip hop   7. Jazz      8. K pop")
-    print("9. Latina    10. Lofi     11. Metal    12. Pop")
-    print("13. R&B      14. Rap      15. Rock     16. Videojuegos")
-
+    mostrar_menu_generos()
     fav_genre = pedir_entero(
         "\nCual es tu genero favorito? (Ingresa el numero): ", 1, 16)
 
     return respuestas, fav_genre
 
 
-acabar = False
-
-while acabar == False:
-    lista, fav_genre = respuestas_user()
-
-    print("\nProcesando tus respuestas...")
-    for i in range(3, 0, -1):
+def cuenta_regresiva(segundos):
+    for i in range(segundos, 0, -1):
         print(f"Cargando analiticas en {i}...")
         time.sleep(1)
 
-    analiticas.informe(lista, fav_genre)
 
+def quiere_salir():
     continuar = input("\nDesea continuar? y/n: ").strip().lower()
     if continuar == "n" or continuar == "no":
-        acabar = True
+        return True
+    return False
+
+acabar = False
+while not acabar:
+    lista, fav_genre = respuestas_user()
+
+    print("\nProcesando tus respuestas...")
+    cuenta_regresiva(3)
+
+    analiticas.informe(lista, fav_genre)
+
+    acabar = quiere_salir()
+
+print("Muchas graaciaass por usar Music Habits Age Predictor")
