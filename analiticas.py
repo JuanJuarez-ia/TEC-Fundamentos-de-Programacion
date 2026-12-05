@@ -1,5 +1,7 @@
-# Explicacion de funciones externas utilizadas y referencias al API oficial de Python:
-# time.sleep(segundos): Pausa la ejecucion del programa durante los segundos indicados para simular el tiempo de procesamiento en consola
+# Explicacion de funciones externas utilizadas y referencias al API
+# oficial de Python:
+# time.sleep(segundos): Pausa la ejecucion del programa durante los
+#   segundos indicados para simular el tiempo de procesamiento en consola
 #   Referencia API: https://docs.python.org/3/library/time.html#time.sleep
 # round(numero, ndigits): Redondea valores flotantes
 #   Referencia API: https://docs.python.org/3/library/functions.html#round
@@ -104,11 +106,11 @@ def entrenar_regresion(x, y):
     return pendiente, intercepto
 
 
-def predecir_edad(pendiente, intercepto, minutos): 
+def predecir_edad(pendiente, intercepto, minutos):
     return pendiente * minutos + intercepto
 
 
-def estimar_edad(horas, fav_genre): 
+def estimar_edad(horas, fav_genre):
     genero_bd = GENEROS_BD[fav_genre - 1]
     minutos, edades = cargar_datos(ARCHIVO_DATOS, genero_bd)
 
@@ -124,12 +126,12 @@ def estimar_edad(horas, fav_genre):
     return round(edad), len(edades)
 
 
-def mostrar_recomendaciones(generofav): 
+def mostrar_recomendaciones(generofav):
     encontradas = 0
     try:
         with open(ARCHIVO_RECOMENDACIONES, "r", encoding="utf-8") as archivo:
-            for linea in archivo: 
-                if linea.startswith(generofav + ":"): 
+            for linea in archivo:
+                if linea.startswith(generofav + ":"):
                     partes = linea.strip().split(":", 1)
                     print("- " + partes[1].strip())
                     encontradas = encontradas + 1
@@ -139,13 +141,13 @@ def mostrar_recomendaciones(generofav):
         print("Aun no hay recomendaciones registradas para este genero.")
 
 
-def guardar_recomendacion(generofav): 
+def guardar_recomendacion(generofav):
     propuesta = ""
     while propuesta == "":
         propuesta = input("\nDeja una recomendacion de cancion o artista "
                           "para este genero: ").strip()
         if propuesta == "":
-            print("La recomendacion no puede estar vacia.") 
+            print("La recomendacion no puede estar vacia.")
     with open(ARCHIVO_RECOMENDACIONES, "a", encoding="utf-8") as archivo:
         archivo.write(f"\n{generofav}: {propuesta}")
     print("Gracias! Tu recomendacion fue guardada.")
@@ -172,7 +174,7 @@ def informe(ans, fav_genre):
     generofav = GENEROS[fav_genre - 1]
     print(f"\nTu genero favorito es {generofav}!")
 
-    # estimacion de edad con regresion lineal 
+    # estimacion de edad con regresion lineal
     edad, personas = estimar_edad(horas, fav_genre)
     print("\n--- Estimacion de tu edad ---")
     if personas == 0:
