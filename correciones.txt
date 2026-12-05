@@ -1,0 +1,7 @@
+- Plantea una situación problema que le permite aplicar y demostrar sus conocimientos de programación (avance 1)
+- Usa operadores aritméticos de manera correcta y útil (avance 2)
+- Aplica estrucutras de decisión (condicionales) para resolver un problema (avance 4)
+- Aplica  estrucutras de repetición (ciclos) para resolver un problema de manera eficiente (avance 5)
+- Usa la forma más a apropiada al problema para guardar los datos (listas) (avance 6)
+- Usa la forma más a apropiada al problema para guardar los datos (matrices) (avance 7)
+- Separa el código en funciones pequeñas reusables, haciendo uso correcto de paso por parametros y return (avance 3)
