@@ -89,6 +89,7 @@ def quiere_salir():
         return True
     return False
 
+
 acabar = False
 while not acabar:
     lista, fav_genre = respuestas_user()
